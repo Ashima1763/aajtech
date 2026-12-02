@@ -42,6 +42,13 @@ def nice_date(d: str) -> str:
     return datetime.strptime(d, "%Y-%m-%d").strftime("%-d %b %Y")
 
 
+def cover_image(slug: str) -> str:
+    for name in ("slide-1.jpg", "cover.jpg"):
+        if (ROOT / "media" / slug / name).exists():
+            return f"media/{slug}/{name}"
+    return ""
+
+
 def load_posts() -> list[dict]:
     posts = []
     for f in sorted((ROOT / "posts").glob("*.json")):
@@ -53,7 +60,8 @@ def load_posts() -> list[dict]:
     return posts
 
 
-def page(title: str, desc: str, url: str, body: str, root: str, kind: str = "website") -> str:
+def page(title: str, desc: str, url: str, body: str, root: str, kind: str = "website", image: str = "") -> str:
+    og_img = (f'<meta property="og:image" content="{esc(image)}">\n<meta name="twitter:image" content="{esc(image)}">\n' if image else "")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -67,8 +75,8 @@ def page(title: str, desc: str, url: str, body: str, root: str, kind: str = "web
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{esc(url)}">
 <meta property="og:site_name" content="{TITLE}">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
+<meta name="twitter:card" content="{"summary_large_image" if image else "summary"}">
+{og_img}<link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{TITLE}" href="{root}feed.xml">
 <link rel="stylesheet" href="{root}assets/style.css">
 </head>
@@ -143,11 +151,14 @@ def build_article(p: dict, posts: list[dict]) -> str:
     others = [q for q in posts if q["slug"] != p["slug"]][:3]
     more = "".join(card(q, root) for q in others)
     label = "60-second roundup" if p.get("type") == "reel" else p.get("category", "Tech News")
+    img = cover_image(p["slug"])
+    hero = (f'<img class="heroimg" src="{root}{img}" alt="{esc(plain(p["headline"]))}" width="1080" height="1350">' if img
+            else f'<div class="hero" aria-hidden="true"><span>{esc(p.get("emoji", "⚡"))}</span></div>')
     body = f"""<article class="art">
 <div class="meta"><span class="pill">{esc(label)}</span><time datetime="{esc(p['date'])}">{nice_date(p['date'])}</time></div>
 <h1>{marks(p['headline'])}</h1>
 <p class="lede">{esc(p.get('sub', ''))}</p>
-<div class="hero" aria-hidden="true"><span>{esc(p.get('emoji', '⚡'))}</span></div>
+{hero}
 {''.join(secs)}
 <section class="sources"><h2>Sources</h2><ul>{srcs}</ul></section>
 <aside class="cta"><p><strong>{marks(p.get('question', 'What do you think?'))}</strong></p>
@@ -157,7 +168,7 @@ def build_article(p: dict, posts: list[dict]) -> str:
 {f'<h2 class="sec">More stories</h2><section class="grid">{more}</section>' if more else ''}"""
     desc = plain(p.get("sub") or p["headline"])
     url = f"{SITE}articles/{p['slug']}.html"
-    return page(f"{plain(p['headline'])} — {TITLE}", desc, url, body, root, "article")
+    return page(f"{plain(p['headline'])} — {TITLE}", desc, url, body, root, "article", SITE + img if img else "")
 
 
 def build_feed(posts: list[dict]) -> str:

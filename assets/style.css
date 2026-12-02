@@ -54,3 +54,4 @@ blockquote cite{display:block;margin-top:8px;font-size:15px;font-style:normal;co
 .foot{margin-top:70px;border-top:1px solid var(--line);padding:30px 0 50px;color:var(--grey);font-size:15px}
 .foot .fine{font-size:13px}
 @media (max-width:600px){body{font-size:16px}.card.big{padding:24px}.hero{height:170px}.hero span{font-size:84px}}
+.heroimg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto 30px;border-radius:22px;border:1px solid var(--line)}

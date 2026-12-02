@@ -40,7 +40,70 @@
   ],
   "question": "Would you trust AI running *from space?*",
   "sources": [
-    {"name": "Reuters, via Investing.com — Nvidia debuts supercomputer for space data centers (1 Dec 2026)", "url": "https://www.investing.com/news/stock-market-news/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo-5057842"},
-    {"name": "Bloomberg — Nvidia Touts Space Computers, US Production at DC Event (1 Dec 2026)", "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo"}
-  ]
+    {
+      "name": "Reuters, via Investing.com — Nvidia debuts supercomputer for space data centers (1 Dec 2026)",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo-5057842"
+    },
+    {
+      "name": "Bloomberg — Nvidia Touts Space Computers, US Production at DC Event (1 Dec 2026)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo"
+    }
+  ],
+  "carousel": {
+    "category": "AI News",
+    "date": "1 Dec 2026",
+    "emoji": "🛰️",
+    "headline": "NVIDIA just unveiled an AI *supercomputer built for space*",
+    "sub": "“Kyber Galaxy” is designed with SpaceX and set to launch in 2027",
+    "source": "Reuters",
+    "sources": "Reuters, Bloomberg",
+    "slides": [
+      {
+        "type": "stats",
+        "tag": "What is it?",
+        "title": "Meet *Kyber Galaxy*",
+        "stats": [
+          [
+            "1/3",
+            "the size & weight of NVIDIA’s AI racks on Earth"
+          ],
+          [
+            "~0.5 t",
+            "about as heavy as a typical satellite payload"
+          ],
+          [
+            "2027",
+            "planned launch, designed with SpaceX"
+          ]
+        ]
+      },
+      {
+        "type": "points",
+        "tag": "Why orbit?",
+        "title": "AI data centres… *in the sky?*",
+        "points": [
+          "More computing power to keep up with exploding AI demand on Earth",
+          "Process satellite images and data right where it’s collected"
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "What NVIDIA said",
+        "quote": "We just need to bring more infrastructure online here on Earth and out in space.",
+        "by": "Ian Buck, NVIDIA"
+      },
+      {
+        "type": "points",
+        "tag": "The catch",
+        "title": "Experts say it’s still *years away*",
+        "points": [
+          "Radiation can damage chips",
+          "Space debris",
+          "Cooling chips in a vacuum is hard",
+          "Costs are still unclear"
+        ]
+      }
+    ],
+    "question": "Would you trust AI running *from space?*"
+  }
 }
