@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Aaj Tech template sync</title></head>
+<body style="font:16px system-ui;padding:24px">Syncing Aaj Tech templates…
+<script>
+fetch('aajlib.js', {cache: 'no-store'}).then(r => r.text()).then(t => {
+  const target = window.opener || (window.parent !== window ? window.parent : null);
+  if (target) target.postMessage({aajlib: t}, 'https://www.instagram.com');
+  document.body.textContent = 'Templates sent (' + t.length + ' bytes). You can close this tab.';
+  setTimeout(() => window.close(), 800);
+});
+</script>
+</body></html>
