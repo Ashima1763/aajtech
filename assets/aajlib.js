@@ -1,5 +1,5 @@
 function AAJLIB(){
-const VERSION='2.0';
+const VERSION='2.1';
 const BG='#07070C',WHITE='#FFFFFF',SAF='#FF8A1F',SOFT='#C9C9D6',GREY='#8A8A9A',CARD='#14141C',LINE='rgba(255,255,255,0.14)',BLUE='#3B5BFF';
 const FF='"SF Pro Display", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif';
 const EF='"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';
@@ -94,7 +94,7 @@ function reelFrame(x,d,t,D){const W=1080,H=1920;const items=d.items||[];const IN
  const da=clamp((lt-1.5)/0.5,0,1);x.globalAlpha=a*da;x.fillStyle=SOFT;x.font=F(600,44);wrap(x,it.detail||'',60,r.y+34,960,58,'center');x.restore();
  x.fillStyle='rgba(255,255,255,0.15)';rr(x,60,1780,960,14,7);x.fill();x.fillStyle=SAF;rr(x,60,1780,Math.max(14,960*clamp(lt/per,0,1)),14,7);x.fill();x.fillStyle=GREY;x.font=F(700,28);x.textAlign='center';x.fillText('FOLLOW @AAJ__TECH FOR DAILY TECH NEWS',540,1860);x.textAlign='left';}
 function slideBg(s){if(s.__bg)return s.__bg;const W=1080,H=1920,b=cv(W,H),x=b.getContext('2d');x.fillStyle=BG;x.fillRect(0,0,W,H);x.filter='blur(40px) brightness(0.45)';x.drawImage(s,(W-W*1.8)/2,0,W*1.8,H);x.filter='none';s.__bg=b;return b;}
-function slideshowFrame(x,slides,t,D){const W=1080,H=1920;const n=slides.length;const per=D/n;const i=Math.min(n-1,Math.floor(t/per));const lt=t-i*per;const s=slides[i];const z=1+0.04*(lt/per);const sw=W*z,sh=W*1.25*z;x.drawImage(slideBg(s),0,0);x.drawImage(s,(W-sw)/2,(H-sh)/2,sw,sh);const fa=clamp(lt/0.3,0,1);if(fa<1){x.fillStyle='rgba(7,7,12,'+(1-fa)+')';x.fillRect(0,0,W,H);}}
+function slideshowFrame(x,slides,t,D){const W=1080,H=1920;const n=slides.length;const per=D/n;const i=Math.min(n-1,Math.floor(t/per));const lt=t-i*per;const s=slides[i];const z=1+0.04*(lt/per);const sw=W*z,sh=W*1.25*z;x.drawImage(slideBg(s),0,0);x.drawImage(s,(W-sw)/2,(H-sh)/2,sw,sh);const fa=i===0?1:clamp(lt/0.3,0,1);if(fa<1){x.fillStyle='rgba(7,7,12,'+(1-fa)+')';x.fillRect(0,0,W,H);}}
 function record(c,draw,D,musicOn){const ac=new AudioContext();const dest=ac.createMediaStreamDestination();const t0=ac.currentTime+0.25;if(musicOn!==false)music(ac,dest,t0,D);
  const vs=c.captureStream(30);const ms=new MediaStream([...vs.getVideoTracks(),...dest.stream.getAudioTracks()]);const types=['video/mp4;codecs="avc1.42E01E,mp4a.40.2"','video/mp4;codecs=avc1','video/mp4'];const mime=types.find(t=>MediaRecorder.isTypeSupported(t));
  const rec=new MediaRecorder(ms,{mimeType:mime,videoBitsPerSecond:8000000,audioBitsPerSecond:128000});const chunks=[];rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data);};
