@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-02",
+  "time": "17:00",
+  "slot": "launch",
+  "type": "post",
+  "category": "AI News",
+  "emoji": "🛰️",
+  "headline": "NVIDIA just unveiled an AI *supercomputer built for space*",
+  "sub": "Called Kyber Galaxy, it was designed with SpaceX and is set to launch in 2027.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "NVIDIA unveiled Kyber Galaxy, a compact supercomputer for data centres in orbit, on 1 December 2026, ahead of its GTC developer conference in Washington.",
+        "It is a redesigned version of the Vera Rubin NVL72 rack, which NVIDIA began shipping to customers earlier this year. NVIDIA worked with SpaceX on the design."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*About one-third* the size and weight of the racks NVIDIA deploys on Earth",
+        "*About 0.5 metric tons*, roughly the size of a typical satellite payload",
+        "*2027*: when NVIDIA says it will launch into space"
+      ]
+    },
+    {
+      "heading": "Why put AI in orbit?",
+      "paragraphs": [
+        "NVIDIA says orbital data centres can add AI computing capacity to meet demand on Earth, and can sit right next to satellites that collect huge amounts of data, speeding up analysis of satellite imagery."
+      ],
+      "quote": "We just need to bring more infrastructure online here on Earth and out in space.",
+      "by": "Ian Buck, NVIDIA (via Reuters)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "Experts quoted by Reuters say space-based data centres are still years away. The economics are unclear, and there are real technical risks: radiation, space debris, getting rid of heat in a vacuum, and latency."
+      ]
+    }
+  ],
+  "question": "Would you trust AI running *from space?*",
+  "sources": [
+    {"name": "Reuters, via Investing.com — Nvidia debuts supercomputer for space data centers (1 Dec 2026)", "url": "https://www.investing.com/news/stock-market-news/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo-5057842"},
+    {"name": "Bloomberg — Nvidia Touts Space Computers, US Production at DC Event (1 Dec 2026)", "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo"}
+  ]
+}
