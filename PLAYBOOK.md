@@ -68,7 +68,7 @@ Tools: mcp__remote-devices__Claude_Browser__* (load all with ToolSearch query "m
 
 Load the chrome-browser skill first if listed; tools mcp__claude-in-chrome__*. If several Chrome browsers are connected, ask Ashima which to use (she used "Browser 2" on 2 Dec 2026). Open a new tab (never reuse her tabs).
 
-1. Go to https://www.linkedin.com/company/aajtech/admin/page-posts/published/ (if that URL changed, open linkedin.com/company/aajtech and use the admin view). Make sure the composer posts **as the Aaj Tech page**, not as Ashima.
+1. Go to https://www.linkedin.com/company/144215026/admin/page-posts/published/ (the Aaj Tech page's admin view; public URL linkedin.com/company/aajtech, page id 144215026). Make sure the composer posts **as the Aaj Tech page**, not as Ashima.
 2. Start a post. Carousel: add a **document** (the "+"/more menu → "Add a document"), upload `media/<slug>/carousel.pdf` with the file_upload tool (origin https://www.linkedin.com), document title = headline without asterisks; text = captions.linkedin. Reel slot: text post with the roundup (6 numbered one-liners) + roundup article URL (no video).
 3. Post, then confirm it appears in the page's posts. If LinkedIn shows a CAPTCHA, login, or anything unexpected, stop and tell Ashima.
 
