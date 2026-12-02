@@ -59,7 +59,7 @@ Tools: mcp__remote-devices__Claude_Browser__* (load all with ToolSearch query "m
 
 ## Step 5 — Facebook Page + Threads (vidIQ, cloud)
 
-1. `vidiq_social_account_list` → platformAccountIds for FACEBOOK_PAGES ("Aaj Tech") and THREADS (aaj__tech) with canPublish true. If one is missing/inactive, skip it and tell Ashima to reconnect it in vidIQ.
+1. `vidiq_social_account_list` → confirm canPublish for FACEBOOK_PAGES "Aaj Tech" (platformAccountId `1459283680601824`) and THREADS aaj__tech (platformAccountId `40920248877589275`), both connected on 2 Dec 2026. If one is missing/inactive, skip it and tell Ashima to reconnect it in vidIQ.
 2. Carousel: `vidiq_upload_image` for each slide using its public URL `https://ashima1763.github.io/aajtech/media/<slug>/slide-N.jpg` (fileName `aajtech-<slug>-N.jpg`) → imageIds (upload each once; reuse ids). Reel: `vidiq_video_upload` with url `…/media/<slug>/reel.mp4` → uploadId.
 3. `vidiq_social_post_draft_create`: carousel → destinations FACEBOOK_PAGES (text = captions.facebook) and THREADS (text = captions.threads), media = the images in order. Reel → FACEBOOK_PAGES only, media = the video, text = captions.facebook; and a separate text-only THREADS draft with a ≤480-char roundup + roundup article URL.
 4. Ashima's "go" for this item is the approval: `vidiq_social_post_publish` with the postId and revision; check status until published. Never publish anything she didn't approve; never post to X (costs credits).
