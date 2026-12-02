@@ -12,13 +12,13 @@ The scheduled "Aaj Tech" runs follow this file. Each run is one **slot**:
 
 | Platform | Carousel post | Reel | Story | How |
 |---|---|---|---|---|
-| Instagram @aaj__tech | ✅ as a music slideshow reel of the slides | ✅ reel | ✅ | Built-in browser of the Claude desktop app |
+| Instagram @aaj__tech | ✅ carousel photo post (no audio) | ✅ reel | ✅ | Built-in browser of the Claude desktop app |
 | Facebook Page "Aaj Tech" | ✅ multi-image post | ✅ video (reel) | via Instagram story auto-share, if Ashima turned it on in Accounts Center | vidIQ API |
 | Threads @aaj__tech | ✅ multi-image post | ❌ text roundup + link instead | — | vidIQ API |
 | LinkedIn page "Aaj Tech" | ✅ PDF document carousel | ❌ text roundup + link instead | — | Claude in Chrome |
 | Website ashima1763.github.io/aajtech | ✅ article | ✅ roundup article | — | git push (GitHub Pages) |
 
-Brand (v2, since 2 Dec 2026): dark cinematic style inspired by top AI news pages — near-black #07070C, glowing saffron/blue art, huge ALL-CAPS white headlines with saffron *keywords*, logo "aaj." + TECH, "SWIPE FOR MORE". English. Clear, punchy, factual. Audience: tech-curious Indians, 18–35. Ashima wants **background music on every Instagram post**, so carousel slots go to Instagram as a music slideshow reel (the slides auto-advancing, ~25 s).
+Brand (v2, since 2 Dec 2026): dark cinematic style inspired by top AI news pages — near-black #07070C, glowing saffron/blue art, huge ALL-CAPS white headlines with saffron *keywords*, logo "aaj." + TECH, "SWIPE FOR MORE". English. Clear, punchy, factual. Audience: tech-curious Indians, 18–35. **Carousel slots go to Instagram as a normal carousel photo post (no audio)** — Ashima decided this on 2 Dec 2026; Instagram's website can't add music to photo posts and she does not want them turned into reels. Only the 7 PM slot is a reel (with the template's own music).
 
 ---
 
@@ -29,11 +29,7 @@ Brand (v2, since 2 Dec 2026): dark cinematic style inspired by top AI news pages
 - Avoid topics already on the site in the last 3 days: list `posts/` in the repo (WebFetch https://ashima1763.github.io/aajtech/ shows the latest) and, after "go", aajlog in the browser.
 - Carousel slots: one story + a backup. The midnight post must differ from today's 1 PM post and, ideally, its category. Reel slot: 6 stories (≥2 AI, ≥1 Indian startup/business, ≥1 gadget/app, + big tech; ≤2 may repeat today's carousels).
 
-## Step 2 — Ping Ashima, then wait
-
-PushNotification (if available) **and** SendUserMessage with the headline(s), a one-line summary and the source, ending: "Open the Claude desktop app on your computer and reply **go** to publish everywhere (Instagram + story, Facebook, Threads, LinkedIn, website). Reply **skip** to skip, or name a different story." End the turn. Her "go" approves publishing exactly that item on all platforms. "skip" → acknowledge and stop. A swap → research, confirm in one line, publish on her next yes.
-
-## Step 3 — Write the post file (cloud)
+## Step 2 — Prepare the full draft (cloud, nothing published yet)
 
 1. Attach the repo: add_repo owner "Ashima1763", repo "aajtech", access "push"; clone exactly as that tool instructs; work in the clone. Follow `CLAUDE.md` for commits (author Ashima Pandey, **no attribution or trailer lines**).
 2. Create `posts/YYYY-MM-DD-<slug>.json` with the site fields from `CLAUDE.md` **plus**:
@@ -43,8 +39,13 @@ PushNotification (if available) **and** SendUserMessage with the headline(s), a 
    - Reel slot: `"type":"reel"`, `"items"` (6 × {cat, emoji, headline ≤12 words with *highlight*, detail ≤12 words}) and `"reel": {date, sources, items}` (same items).
    - `"captions"`: `instagram` (hook + 2–3 short fact paragraphs + question + "Follow @aaj__tech for aaj ki tech news, every day ⚡" + "Full story: link in bio 🔗" + "Source: …" + 10–15 hashtags), `facebook` (same without the hashtag wall, ending with the article URL), `threads` (≤ 480 characters including the article URL, 1–2 hashtags), `linkedin` (professional tone, 3–5 short lines, why it matters for builders/business, article URL, 3 hashtags).
    - Article URL = `https://ashima1763.github.io/aajtech/articles/<file name without .json>.html`.
-3. `node tools/render.mjs posts/<file>.json` → `media/<slug>/` (slides + story + carousel.pdf, or reel.mp4 + cover + story). Read `media/<slug>/slide-1.jpg` (or cover.jpg) to check it visually; fix overflow by shortening text and re-render.
-4. `python3 tools/prune_media.py && python3 build.py`, commit `Add article: <headline>`, push. Poll the article URL with WebFetch until it is live (GitHub Pages takes ~1–2 minutes).
+3. `node tools/render.mjs posts/<file>.json` → `media/<slug>/` (slides + story + carousel.pdf, or reel.mp4 + cover + story). Read the images to check them; fix overflow by shortening text and re-render. **Do not commit or push yet.**
+
+## Step 3 — Show Ashima the finished draft, then wait
+
+She wants to see the final draft before anything goes out. Send (SendUserFile) the actual slides (`slide-1.jpg` … for carousels; `cover.jpg` and `reel.mp4` for the reel), plus a PushNotification (if available) and a SendUserMessage containing the Instagram caption and one line listing where it will go. End with: "Open the Claude desktop app on your computer and reply **go** to publish exactly this everywhere (Instagram post + story, Facebook, Threads, LinkedIn, website). Reply **skip** to skip, or tell me what to change." End the turn. Her "go" approves exactly this draft. Any change she asks for → apply it, re-render, and show the new draft again before publishing. Never publish, replace or delete anything she hasn't seen and approved.
+
+After "go": `python3 tools/prune_media.py && python3 build.py`, commit `Add article: <headline>`, push, and poll the article URL with WebFetch until it is live (~1–2 minutes).
 
 ## Step 4 — Instagram feed + story (built-in browser on her computer)
 
@@ -54,9 +55,9 @@ Tools: mcp__remote-devices__Claude_Browser__* (load all with ToolSearch query "m
   `const src=localStorage.getItem('aajlib');const u=URL.createObjectURL(new Blob(['window.AAJ=('+src+')();'],{type:'text/javascript'}));await new Promise((res,rej)=>{const s=document.createElement('script');s.src=u;s.onload=res;s.onerror=()=>rej(new Error('blocked'));document.head.appendChild(s);});AAJ.VERSION` If `aajlib` is missing, tell her the templates need rebuilding (ask Claude in the original "Aaj Tech" chat) and continue with the other platforms.
 - Read `aajlog` (JSON) from localStorage; skip a topic already posted in the last 3 days (use the backup and get a fresh yes).
 - **Template version check (every run):** `AAJ.VERSION` must equal the `VERSION` in the repo's `assets/aajlib.js`. If it is older or missing, install the repo copy: one javascript_tool call whose text is the full file content followed by `;localStorage.setItem('aajlib', AAJLIB.toString()); window.AAJ=AAJLIB(); AAJ.VERSION` (the site relay/clipboard routes are blocked by Instagram).
-- **Carousel slot → music slideshow reel:** resize_window 1280×900 → https://www.instagram.com/aaj__tech/ → load AAJ → `window.__slides=AAJ.carousel(<carousel object>); window.__reel=null; AAJ.slideshow(window.__slides).then(b=>window.__reel=b)` (≈27 s; poll `window.__aajReelProgress`) → `window.__reelFile=new File([window.__reel],'aajtech_<date>_<slot>.mp4',{type:'video/mp4'})` → open Create: `(document.querySelector('svg[aria-label="Post"]')||document.querySelector('svg[aria-label="New post"]')).closest('a,[role=link],[role=button],div').click()` (if a small menu appears, click "Post") → `AAJ.inject(AAJ.dialogInput(), [window.__reelFile])` → OK on "Video posts are now shared as reels" → aspect button (bottom-left) → **9:16** → Next → **cover**: render `const c=AAJ.cv(1080,1920); AAJ.slideshowFrame(c.getContext('2d'),window.__slides,1.5,27)`, `AAJ.inject(<the dialog's image/jpeg,image/png file input>, await AAJ.toFiles([c],'cover'))` (the "Select From Computer" cover input) → make sure "Sound on" stays on → Next → caption → Share → wait for "Your reel has been shared" (can take ~1 min).
+- **Carousel slot → carousel photo post:** resize_window 1280×900 → https://www.instagram.com/aaj__tech/ → load AAJ → `files=await AAJ.toFiles(AAJ.carousel(<carousel object>),'aajtech_<date>_<slot>')` → open Create: `(document.querySelector('svg[aria-label="Post"]')||document.querySelector('svg[aria-label="New post"]')).closest('a,[role=link],[role=button],div').click()` (if a small menu appears, click "Post") → `AAJ.inject(AAJ.dialogInput(), files)` → aspect button (bottom-left) → **4:5** → Next → Next → caption (verify via `div[role=dialog] [contenteditable=true]`) → Share → wait for "Your post has been shared". **Never turn a post into a reel.**
 - **Reel:** same page, don't navigate during recording: `window.__reel=null; AAJ.reel(<reel object>).then(b=>window.__reel=b)`; poll `window.__aajReelProgress` until done (~61 s); `new File([window.__reel],'aajtech_reel_<date>.mp4',{type:'video/mp4'})` → Create → inject → OK on "shared as reels" notice → aspect **Original/9:16** → Next → Next → caption → Share → wait for "Your reel has been shared".
-- **Story:** resize_window preset mobile → https://www.instagram.com/ → reload AAJ → story canvas: carousel slot `AAJ.story(AAJ.carousel(c)[0],{label:'NEW REEL',line1:'Watch it on our page 👆'})`; reel `AAJ.story(AAJ.cover({category:'Tech news in 60s',date,emoji:'⚡',headline:"Today's *top tech stories* in 60 seconds",sub:'…'},1),{label:'NEW REEL',line1:'Watch the reel on our page 👆'})` → story input = `AAJ.storyInput() || [...document.querySelectorAll('input[type=file]')].find(i=>/avif/.test(i.accept))` (when a story is already live the "Your story" label moves; the avif-accepting input still works) → `AAJ.inject(input, [file])` → page goes to /create/story/ → click "Add to Your Story" → wait → resize_window preset desktop.
+- **Story:** resize_window preset mobile → https://www.instagram.com/ → reload AAJ → story canvas: carousel slot `AAJ.story(AAJ.carousel(c)[0],{label:'NEW POST'})`; reel `AAJ.story(AAJ.cover({category:'Tech news in 60s',date,emoji:'⚡',headline:"Today's *top tech stories* in 60 seconds",sub:'…'},1),{label:'NEW REEL',line1:'Watch the reel on our page 👆'})` → story input = `AAJ.storyInput() || [...document.querySelectorAll('input[type=file]')].find(i=>/avif/.test(i.accept))` (when a story is already live the "Your story" label moves; the avif-accepting input still works) → `AAJ.inject(input, [file])` → page goes to /create/story/ → click "Add to Your Story" → wait → resize_window preset desktop.
 - Append to aajlog.posts {date, slot, type, topic, headline, sources, platforms:[…], posted_at} and save.
 
 ## Step 5 — Facebook Page + Threads (vidIQ, cloud)
