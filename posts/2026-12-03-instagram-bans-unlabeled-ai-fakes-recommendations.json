@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-03",
+  "time": "13:05",
+  "slot": "1pm",
+  "type": "post",
+  "category": "Apps",
+  "emoji": "🏷️",
+  "headline": "Instagram just banned *unlabeled AI fakes* from recommendations",
+  "sub": "Realistic AI photos, videos and audio now need a label, or they lose reach.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Instagram announced on 2 December 2026 that realistic AI-generated content posted without an AI label will no longer be eligible to appear in recommendations, starting immediately.",
+        "The rule now covers photorealistic images too, not just realistic video and audio. Creators who keep posting unlabeled realistic AI content risk their whole profile, and all of its posts, being dropped from recommendations."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "points": [
+        "*Label it yourself*: labeled AI posts keep their reach, and Instagram says the label alone is not penalised",
+        "*Detected without a label*: the creator is told the post's reach is limited",
+        "*Two ways back*: add the AI label, or request a review if Instagram got it wrong",
+        "*Not covered*: cartoons, animation, clearly stylised art and minor AI edits"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "AI images are getting harder to tell apart from real photos. Instagram has labeled AI content since 2024 using creator disclosures and industry signals such as C2PA and IPTC, but not everyone discloses and those signals are often missing. Tying the label to reach gives creators a strong reason to disclose.",
+        "Instagram will also warn creators before they publish if their file already carries AI signals, and it recently added a label for photos and videos it can confirm came from a camera."
+      ],
+      "quote": "if someone could reasonably mistake AI-generated content for a real photo, video, or audio recording, it needs a label",
+      "by": "Instagram (official announcement)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "Instagram admits its detection can make mistakes and miss content that should be labeled. The Verge points out that Instagram has both failed to label AI content and wrongly labeled real photos in the past.",
+        "On Facebook, Meta is also replacing the \"AI creator\" label with \"AI-generated Page\" for Pages that post AI-generated people, TechCrunch reports."
+      ]
+    }
+  ],
+  "question": "Should *every* AI photo carry a label?",
+  "sources": [
+    {
+      "name": "Instagram for Creators — Evolving Our Approach to Labeling AI-Generated Content on Instagram (2 Dec 2026)",
+      "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+    },
+    {
+      "name": "TechCrunch — Instagram cracks down on undisclosed realistic AI-generated content (2 Dec 2026)",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+    },
+    {
+      "name": "The Verge — Instagram bans 'unlabeled realistic AI content' from recommendations (2 Dec 2026)",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+    }
+  ],
+  "carousel": {
+    "category": "Tech News",
+    "date": "2 Dec 2026",
+    "emoji": "🏷️",
+    "headline": "Instagram just banned *unlabeled AI fakes* from recommendations",
+    "sub": "Realistic AI photos, videos and audio now need a label",
+    "source": "Instagram",
+    "sources": "Instagram, TechCrunch, The Verge",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What changed",
+        "title": "No label? *No reach.*",
+        "points": [
+          "Unlabeled realistic AI posts can't be recommended",
+          "Now covers AI photos, not just video and audio",
+          "Repeat offenders: the whole profile can be hidden"
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "The rule",
+        "quote": "if someone could reasonably mistake AI-generated content for a real photo, video, or audio recording, it needs a label",
+        "by": "Instagram"
+      },
+      {
+        "type": "points",
+        "tag": "For creators",
+        "title": "How to *stay safe*",
+        "points": [
+          "Add the AI label: it isn't penalised",
+          "Flagged by mistake? Request a review",
+          "Cartoons and minor edits don't need a label"
+        ]
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Detection *isn't perfect*",
+        "body": "Instagram admits its systems can miss AI content and make mistakes. It has wrongly labeled real photos before.",
+        "red": true
+      }
+    ],
+    "question": "Should *every* AI photo carry a label?"
+  },
+  "captions": {
+    "instagram": "Instagram just changed the rules for AI content 🏷️🤖\n\nFrom 2 December, realistic AI-generated photos, videos and audio posted without an AI label can't appear in recommendations. Keep doing it, and your whole profile can be hidden from recommendations.\n\nLabeling is the fix: Instagram says the AI label itself doesn't hurt reach, and you can request a review if you're flagged by mistake. Cartoons, animation and minor AI edits don't need a label.\n\nThe catch? Instagram admits its detection can miss AI content and make mistakes.\n\nShould every AI photo carry a label? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Instagram, TechCrunch, The Verge\n\n#AajTech #Instagram #AI #AIGenerated #GenerativeAI #Meta #ContentCreators #CreatorTips #SocialMedia #Deepfake #TechNews #AINews #InstagramUpdate #TechNewsIndia",
+    "facebook": "Instagram just changed the rules for AI content 🏷️🤖\n\nFrom 2 December, realistic AI-generated photos, videos and audio posted without an AI label can't appear in recommendations. Creators who keep doing it can have their whole profile hidden from recommendations.\n\nLabeling is the fix: Instagram says the AI label itself doesn't hurt reach, and creators can request a review if flagged by mistake. Cartoons, animation and minor AI edits don't need a label. The catch: Instagram admits its detection isn't perfect.\n\nShould every AI photo carry a label?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-03-instagram-bans-unlabeled-ai-fakes-recommendations.html",
+    "threads": "Instagram just banned unlabeled AI fakes from recommendations 🏷️\n\nRealistic AI photos, videos and audio now need a label, or they won't be recommended. Repeat offenders can have their whole profile hidden. Cartoons and minor edits are exempt.\n\nShould every AI photo carry a label?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-03-instagram-bans-unlabeled-ai-fakes-recommendations.html\n\n#AI #Instagram",
+    "linkedin": "Instagram has tied AI disclosure directly to reach.\n\nSince 2 December, realistic AI-generated photos, videos and audio without an AI label are no longer eligible for recommendations, and profiles that repeatedly skip the label can lose recommendation eligibility altogether.\n\nFor brands and creators using generative AI, labeling is now a distribution decision, not just a transparency one. Instagram says the label itself carries no penalty, and flagged posts can go to review.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-03-instagram-bans-unlabeled-ai-fakes-recommendations.html\n\n#GenerativeAI #SocialMediaMarketing #Instagram"
+  }
+}
