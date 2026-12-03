@@ -69,7 +69,7 @@ Tools: mcp__remote-devices__Claude_Browser__* (load all with ToolSearch query "m
 
 ## Step 6 — LinkedIn page (Claude in Chrome)
 
-Load the chrome-browser skill first if listed; tools mcp__claude-in-chrome__*. If several Chrome browsers are connected, ask Ashima which to use (she used "Browser 2" on 2 Dec 2026). Open a new tab (never reuse her tabs).
+Load the chrome-browser skill first if listed; tools mcp__claude-in-chrome__*. Always use the Chrome browser named **"Browser 2"** for Aaj Tech (Ashima, 3 Dec 2026): find it by name with list_connected_browsers and select_browser; never use Browser 1 and don't ask. If Browser 2 isn't connected, tell her and skip this step. Open a new tab (never reuse her tabs).
 
 1. Go to https://www.linkedin.com/company/144215026/admin/page-posts/published/ (the Aaj Tech page's admin view; public URL linkedin.com/company/aajtech, page id 144215026). Make sure the composer posts **as the Aaj Tech page**, not as Ashima.
 2. Start a post. Carousel: add a **document** (the "+"/more menu → "Add a document"), upload `media/<slug>/carousel.pdf` with the file_upload tool (origin https://www.linkedin.com), document title = headline without asterisks; text = captions.linkedin. Reel slot: text post with the roundup (6 numbered one-liners) + roundup article URL (no video).
