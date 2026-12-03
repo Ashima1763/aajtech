@@ -1,0 +1,35 @@
+{
+  "date": "3 Dec 2026",
+  "end": 71.6,
+  "scenes": [
+    {"start": 0, "end": 4.24, "label": "TECH NEWS IN 60s", "src": "", "headline": "6 tech stories you need *today* ⚡",
+     "visual": {"type": "hook", "emojis": ["🌐","🔬","💳","🇨🇳","⌚","🛒"]}},
+    {"start": 4.24, "end": 13.04, "label": "01 / 06 · AI", "src": "Google via The Decoder", "headline": "Google's new AI translates *live speech* in 70+ languages",
+     "visual": {"type": "counter", "emoji": "🌐", "from": 0, "to": 70, "prefix": "", "suffix": "+", "chips": ["languages · Gemini 4 Live Translate", "Starts in under 2 seconds"]}},
+    {"start": 13.04, "end": 24.86, "label": "02 / 06 · AI", "src": "TechCrunch", "headline": "Jeff Dean's AI startup just raised a *$1.2B seed*",
+     "visual": {"type": "counter", "emoji": "🔬", "from": 0, "to": 1.2, "dec": 1, "prefix": "$", "suffix": "B", "chips": ["Seed round · Discovery Loop", "Led by Radical + Khosla Ventures"],
+                "phase2": {"at": 9.0, "chips": ["AI for scientific research", "43 people on staff so far"]}}},
+    {"start": 24.86, "end": 38.06, "label": "03 / 06 · STARTUPS", "src": "Entrackr", "headline": "Razorpay moves closer to its *IPO*",
+     "visual": {"type": "funding", "max": 3400, "bars": [{"label": "FRESH ISSUE", "v": 2700, "val": "₹2,700 Cr"}, {"label": "H1 REVENUE", "v": 2408, "val": "₹2,408 Cr"}],
+                "badge": "Updated IPO papers filed with SEBI", "badgeAt": 1.4, "chips": ["H1 FY27 = six months to Sept 2026"], "chipAt": 9.5}},
+    {"start": 38.06, "end": 47.48, "label": "04 / 06 · BIG TECH", "src": "Reuters", "headline": "China's tech giants reportedly *shift away* from Nvidia",
+     "visual": {"type": "shift", "tags": ["Tencent", "Alibaba", "ByteDance"], "from": {"emoji": "🇺🇸", "label": "Nvidia"}, "to": {"emoji": "🇨🇳", "label": "Chinese chips"},
+                "badge": "REPORTEDLY · part of 2027 budgets", "badgeAt": 4.0}},
+    {"start": 47.48, "end": 57.02, "label": "05 / 06 · GADGETS", "src": "404 Media via Digital Trends", "headline": "Apple Watch's Siri Recap summarised *strangers' chats*",
+     "visual": {"type": "watch", "title": "SIRI RECAP", "lines": ["Nearby chat…", "Next table…", "Summary saved"], "badge": "Off by default · in beta testing", "badgeAt": 7.3}},
+    {"start": 57.02, "end": 65.56, "label": "06 / 06 · BIG TECH", "src": "Entrackr", "headline": "Flipkart just named a *new CEO*",
+     "visual": {"type": "handover", "emoji": "🛒", "out": {"name": "Kalyan Krishnamurthy", "sub": "CEO for a decade"}, "in": {"name": "Rohit Bhagat", "sub": "Executive chair + CEO · late Feb 2027"}, "badge": "Ex-BlackRock, Barclays, BCG", "badgeAt": 4.5}},
+    {"start": 65.56, "end": 71.6, "label": "YOUR TURN", "src": "", "headline": "Which story *surprised you* the most?",
+     "visual": {"type": "outro"}}
+  ],
+  "captions": [
+    [0.08,"Six tech stories"],[0.90,"you need today"],[1.80,"in 60 seconds."],[3.40,"Let's go!"],
+    [4.24,"Number one."],[4.94,"Google's Gemini 4"],[6.40,"Live Translate"],[7.32,"now translates"],[8.28,"live speech"],[9.06,"in over 70"],[10.00,"languages,"],[11.04,"starting in"],[11.56,"under two seconds."],
+    [13.04,"Number two."],[14.12,"Former Google"],[14.80,"chief scientist"],[15.68,"Jeff Dean's startup,"],[17.10,"Discovery Loop,"],[18.30,"just raised"],[18.80,"a massive"],[19.50,"$1.2 billion"],[20.96,"seed round"],[22.04,"to use AI"],[23.10,"for scientific"],[23.90,"research."],
+    [24.86,"Number three."],[25.98,"Razorpay has filed"],[27.02,"updated IPO papers"],[28.48,"with SEBI."],[29.72,"It plans a"],[30.36,"₹2,700 crore"],[31.94,"rupee fresh issue,"],[33.16,"and earned"],[33.98,"₹2,408 crore"],[35.92,"in revenue"],[36.36,"in just six months."],
+    [38.06,"Number four."],[39.24,"China's Tencent,"],[40.46,"Alibaba"],[41.18,"and ByteDance"],[41.88,"are reportedly"],[42.62,"moving part of"],[43.50,"their Nvidia budgets"],[44.40,"to Chinese chips"],[45.52,"after new US curbs."],
+    [47.48,"Number five."],[48.68,"In tests,"],[49.66,"Apple Watch's new"],[50.56,"Siri Recap"],[51.46,"summarised"],[52.24,"conversations"],[52.78,"of strangers nearby."],[54.80,"Apple says"],[55.38,"it's off by default."],
+    [57.02,"And number six."],[58.48,"Flipkart has"],[59.02,"a new CEO!"],[60.24,"Rohit Bhagat"],[61.10,"takes over"],[61.74,"in February,"],[62.28,"after Kalyan"],[63.34,"Krishnamurthy's"],[64.14,"decade at the top."],
+    [65.56,"Which one"],[65.92,"surprised you"],[66.52,"the most?"],[67.10,"Comment below"],[67.94,"and follow"],[68.76,"Aaj Tech"],[69.28,"for daily tech news!"],[70.6,""]
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-03",
+  "time": "19:05",
+  "slot": "7pm",
+  "type": "reel",
+  "category": "Tech News",
+  "emoji": "⚡",
+  "headline": "Tech news in 60 seconds: Google's *live translator*, a $1.2B seed and Flipkart's new CEO",
+  "sub": "Six tech and startup stories from 2–3 December 2026, in one minute.",
+  "sections": [
+    {"heading": "Today's six stories", "paragraphs": [
+      "Google's faster voice AI, a record seed round for AI-driven science, Razorpay's next step to the stock market, China's big tech firms reportedly turning away from Nvidia, an Apple Watch privacy worry and a new boss at Flipkart. Here is what happened, in short."
+    ]}
+  ],
+  "items": [
+    {"cat": "AI", "emoji": "🌐", "headline": "Google's Gemini 4 Live Translate translates *live speech* in 70+ languages", "detail": "Google says it starts translating in under two seconds, nearly halving the wait, and is rolling out worldwide in Google Translate on Android and iOS. The new Gemini 4 Live voice model gives a first reply in 0.39 seconds."},
+    {"cat": "AI", "emoji": "🔬", "headline": "Jeff Dean's Discovery Loop raised a *$1.2 billion* seed round", "detail": "Google's former chief scientist announced the round, led by Radical Ventures and Khosla Ventures with Alphabet among the backers. The startup, now 43 people, plans to use AI to run research experiments."},
+    {"cat": "Startups", "emoji": "💳", "headline": "Razorpay filed updated *IPO papers* with SEBI", "detail": "The fintech plans a fresh issue of ₹2,700 crore plus an offer for sale, and reported ₹2,408 crore in revenue for H1 FY27, with gross profit up 26.5% to ₹923 crore."},
+    {"cat": "Big Tech", "emoji": "🇨🇳", "headline": "Tencent, Alibaba and ByteDance reportedly *shift Nvidia budgets* to Chinese chips", "detail": "Reuters, citing four sources, says part of their 2027 Nvidia budgets is moving to domestic chips after new US curbs. Tencent may move up to half of its Nvidia budget."},
+    {"cat": "Gadgets", "emoji": "⌚", "headline": "Apple Watch's Siri Recap summarised *strangers' conversations* in tests", "detail": "404 Media found the beta feature summarising nearby chats the wearer wasn't part of. Apple's Siri Recap and Live Rewind are off by default."},
+    {"cat": "Big Tech", "emoji": "🛒", "headline": "Flipkart named Rohit Bhagat its *new CEO*", "detail": "He becomes executive chair and CEO from late February 2027, succeeding Kalyan Krishnamurthy, who leaves after a decade. Bhagat previously worked at BlackRock, Barclays and BCG."}
+  ],
+  "question": "Which story *surprised you* the most?",
+  "sources": [
+    {"name": "The Decoder — Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate (2 Dec 2026)", "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"},
+    {"name": "TechCrunch — Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed (2 Dec 2026)", "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"},
+    {"name": "Entrackr — Razorpay files updated IPO papers; posts Rs 2,408 Cr revenue in H1 FY27 (3 Dec 2026)", "url": "https://entrackr.com/news/razorpay-files-updated-ipo-papers-posts-rs-2408-cr-revenue-in-h1-fy27-12861598"},
+    {"name": "Reuters via Investing.com — Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say (2 Dec 2026)", "url": "https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309"},
+    {"name": "Digital Trends — Apple Watch's new AI features quietly capture bystander conversations (3 Dec 2026)", "url": "https://www.digitaltrends.com/wearables/apple-watchs-new-ai-features-quietly-captures-bystander-conversations-raises-privacy-alarms/"},
+    {"name": "Entrackr — Flipkart appoints Rohit Bhagat as executive chair and CEO (3 Dec 2026)", "url": "https://entrackr.com/news/flipkart-appoints-rohit-bhagat-as-executive-chair-and-ceo-12861720"}
+  ],
+  "captions": {
+    "instagram": "6 tech stories you need today, in 60 seconds ⚡\n\n1️⃣ 🌐 Google's Gemini 4 Live Translate translates live speech in 70+ languages, starting in under 2 seconds\n2️⃣ 🔬 Jeff Dean's startup Discovery Loop raised a $1.2B seed round to use AI for science\n3️⃣ 💳 Razorpay filed updated IPO papers with SEBI: ₹2,700 Cr fresh issue, ₹2,408 Cr revenue in H1 FY27\n4️⃣ 🇨🇳 Tencent, Alibaba and ByteDance are reportedly moving part of their Nvidia budgets to Chinese chips\n5️⃣ ⌚ In tests, Apple Watch's Siri Recap summarised strangers' conversations nearby (it's off by default)\n6️⃣ 🛒 Flipkart named Rohit Bhagat its new CEO from late Feb 2027\n\nWhich one surprised you the most? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: The Decoder, TechCrunch, Entrackr, Reuters, Digital Trends\nVoiceover is AI-generated.\n\n#AajTech #TechNews #AINews #TechNewsIndia #Google #GeminiAI #Razorpay #IPO #Flipkart #Nvidia #AppleWatch #Startups #IndianStartups #ArtificialIntelligence #Reels",
+    "facebook": "6 tech stories you need today, in 60 seconds ⚡\n\n1. Google's Gemini 4 Live Translate translates live speech in 70+ languages, starting in under 2 seconds\n2. Jeff Dean's startup Discovery Loop raised a $1.2B seed round to use AI for science\n3. Razorpay filed updated IPO papers with SEBI: ₹2,700 Cr fresh issue, ₹2,408 Cr revenue in H1 FY27\n4. Tencent, Alibaba and ByteDance are reportedly moving part of their Nvidia budgets to Chinese chips\n5. In tests, Apple Watch's Siri Recap summarised strangers' conversations nearby (it's off by default)\n6. Flipkart named Rohit Bhagat its new CEO from late Feb 2027\n\nWhich one surprised you the most? Voiceover is AI-generated.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-03-tech-news-in-60-seconds.html",
+    "threads": "Tech news in 60 seconds ⚡\n\n1. Google's Gemini 4 Live Translate: live speech in 70+ languages\n2. Jeff Dean's Discovery Loop raised a $1.2B seed\n3. Razorpay filed updated IPO papers with SEBI\n4. China's giants reportedly move Nvidia budgets to local chips\n5. Apple Watch's Siri Recap summarised strangers' chats in tests\n6. Flipkart named Rohit Bhagat CEO\n\nWhich surprised you most?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-03-tech-news-in-60-seconds.html\n\n#TechNews",
+    "linkedin": "Six tech and startup stories from today, in brief:\n\n1. Google launched Gemini 4 Live Translate: live speech translation in 70+ languages, starting in under 2 seconds.\n2. Jeff Dean's Discovery Loop raised a $1.2B seed round to use AI for scientific research.\n3. Razorpay filed updated IPO papers with SEBI: ₹2,700 Cr fresh issue, ₹2,408 Cr revenue in H1 FY27.\n4. Tencent, Alibaba and ByteDance are reportedly redirecting part of their 2027 Nvidia budgets to Chinese chips (Reuters).\n5. In 404 Media's tests, Apple Watch's Siri Recap summarised bystanders' conversations; the feature is off by default.\n6. Flipkart named Rohit Bhagat executive chair and CEO from late February 2027.\n\nFor builders: real-time voice AI keeps getting faster, and Google says translation accuracy improved even for tricky pairs like English and Hindi.\n\nFull roundup: https://ashima1763.github.io/aajtech/articles/2026-12-03-tech-news-in-60-seconds.html\n\n#TechNews #ArtificialIntelligence #Startups"
+  }
+}
