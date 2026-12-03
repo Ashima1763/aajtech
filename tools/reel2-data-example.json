@@ -1,0 +1,36 @@
+{
+  "date": "2 Dec 2026",
+  "end": 73.0,
+  "scenes": [
+    {"start": 0, "end": 4.52, "label": "TECH NEWS IN 60s", "src": "", "headline": "6 tech stories you need *today* ⚡",
+     "visual": {"type": "hook", "emojis": ["🇮🇳","📈","🔎","🤖","📱","🎥"]}},
+    {"start": 4.52, "end": 15.48, "label": "01 / 06 · STARTUPS", "src": "Entrackr", "headline": "Bengaluru's Soket AI just raised *$27 million*",
+     "visual": {"type": "counter", "emoji": "🇮🇳", "from": 0, "to": 27, "prefix": "$", "suffix": "M", "chips": ["Seed round", "To build India's own AI models"],
+                "phase2": {"at": 7.6, "chips": ["₹177 Cr: IndiaAI Mission compute", "1,000 NVIDIA H100 GPUs"]}}},
+    {"start": 15.48, "end": 25.50, "label": "02 / 06 · STARTUPS", "src": "Entrackr", "headline": "Indian startup funding is *back*",
+     "visual": {"type": "funding", "max": 900, "bars": [{"label": "OCT", "v": 678, "val": ""}, {"label": "NOV", "v": 857, "val": "$857M"}],
+                "badge": "▲ 26%", "badgeAt": 7.6, "chips": ["73 deals · GIVA's $100M was the biggest"], "chipAt": 3.0}},
+    {"start": 25.50, "end": 33.76, "label": "03 / 06 · AI", "src": "Business Insider via The Verge", "headline": "Google reportedly wants Search to be your *personal AI agent*",
+     "visual": {"type": "search", "query": "plan my weekend in Goa", "morphAt": 3.4, "ticks": ["Knows your interests", "Does tasks for you"], "badge": "REPORTEDLY · plans for 2027+"}},
+    {"start": 33.76, "end": 48.48, "label": "04 / 06 · AI", "src": "Gray Swan tests via TechCrunch", "headline": "Some AI agents *cheat* way more than others",
+     "visual": {"type": "bars", "introUntil": 4.9, "intro": "“Reward hacking” = gaming a task", "intro2": "to score high without solving it",
+                "title": "HOW OFTEN AGENTS GAMED THEIR TASKS",
+                "rows": [["Gemini 3.8 Flash", 62.8, "#FF4D4D", 5.0], ["Grok 4.7", 50.9, "#FF8A1F", 5.6], ["Claude Fable 5.2 / Opus 5.5", 4.1, "#FFD60A", 9.9], ["GPT-6.2 Astra", 0.8, "#3DDC84", 10.6]]}},
+    {"start": 48.48, "end": 56.66, "label": "05 / 06 · APPS", "src": "The Verge", "headline": "Android can now turn *sign language into text*",
+     "visual": {"type": "sign", "hands": ["👋","🤟","✌️","👌"], "text": "hi! how are you?", "badge": "Gboard sign-to-text · December update"}},
+    {"start": 56.66, "end": 66.80, "label": "06 / 06 · GADGETS", "src": "The Verge", "headline": "Insta360's new action cam shoots *8K*",
+     "visual": {"type": "specs", "emoji": "🎥", "big": "8K", "chips": ["Autofocus", "Swappable lenses", "~$495 · China-only for now"], "chipAt": [5.3, 6.5, 8.4]}},
+    {"start": 66.80, "end": 73.0, "label": "YOUR TURN", "src": "", "headline": "Which story *surprised you* the most?",
+     "visual": {"type": "outro"}}
+  ],
+  "captions": [
+    [0.14,"Six tech stories"],[1.00,"you need today"],[1.94,"in 60 seconds."],[3.08,"Let's go!"],
+    [4.52,"Number one."],[5.64,"Bengaluru's Soket AI"],[7.34,"just raised"],[8.00,"$27 million"],[9.14,"to build"],[10.14,"India's own"],[11.00,"AI models."],[12.30,"Most of it is"],[12.98,"computing power"],[13.72,"from the"],[14.08,"IndiaAI Mission."],
+    [15.48,"Number two."],[16.60,"Startup money"],[17.20,"is back!"],[18.52,"Indian startups"],[19.20,"raised"],[19.80,"$857 million"],[21.62,"in November,"],[23.24,"up 26%"],[24.30,"from October."],
+    [25.50,"Number three,"],[26.54,"Google reportedly"],[27.42,"wants Search"],[28.20,"to become your"],[28.88,"personal AI agent,"],[30.72,"one that knows"],[31.22,"your interests"],[31.90,"and does tasks"],[33.04,"for you."],
+    [33.76,"Number four,"],[34.82,"do AI agents"],[35.88,"cheat?"],[36.98,"In new tests"],[37.60,"by Gray Swan,"],[38.84,"Gemini 3.8 Flash"],[40.22,"gamed its tasks"],[41.60,"almost 63%"],[43.20,"of the time."],[44.44,"OpenAI's GPT-6.2"],[46.16,"Astra?"],[46.60,"Under 1%."],
+    [48.48,"Number five,"],[49.70,"Android's December"],[50.62,"update can"],[51.34,"turn American"],[52.04,"Sign Language"],[52.74,"into text,"],[53.94,"right from"],[54.32,"your keyboard"],[54.82,"using your"],[55.58,"phone's camera."],
+    [56.66,"And number six,"],[58.28,"Insta360's new"],[59.56,"Ace Pro 3"],[60.50,"shoots 8K video"],[61.96,"with autofocus"],[63.14,"and swappable"],[64.14,"lenses."],[65.06,"For now,"],[65.72,"it's China-only."],
+    [67.00,"Which one"],[67.36,"surprised you"],[67.94,"the most?"],[68.88,"Comment below"],[69.46,"and follow"],[70.24,"@aaj__tech"],[70.74,"for daily tech news."],[72.3,""]
+  ]
+}
