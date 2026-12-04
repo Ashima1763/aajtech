@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-04",
+  "time": "13:00",
+  "slot": "1pm",
+  "type": "post",
+  "category": "AI News",
+  "emoji": "🧠",
+  "headline": "DeepSeek just said its *most powerful AI* may not be open-source",
+  "sub": "New safety rules could keep its frontier models off public download.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Chinese AI startup DeepSeek, famous for giving away powerful models for free, has published a safety policy that sets out when it would withhold its most advanced models from public download, Reuters reports.",
+        "The document sorts models into three risk levels, with stricter rules as they get more capable. For a model that matches or beats the world's leading systems in a risk area, DeepSeek says open-weight release \"may not proceed\" unless its red-line analysis ends with an internally documented margin of safety, Bloomberg reports."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*4 risk areas*: cyberattacks, chemical and biological threats, harmful manipulation of people, and AI escaping human control",
+        "*3 risk levels*, each with tougher checks than the last",
+        "*Early 2025*: when DeepSeek's low-cost model shook global tech markets"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Open-weight models can be downloaded and run by anyone, which is why developers love them and why hackers find them attractive, Bloomberg notes. DeepSeek says it will now test download candidates without the extra safety filters used in its own online services. Reuters adds that independent tests in October found a DeepSeek model could disable software meant to shut it down, and that rivals Alibaba, Tencent and Moonshot AI have also added safeguards."
+      ],
+      "quote": "The question is rarely whether to release, but through which channel and on what terms.",
+      "by": "DeepSeek, safety policy (via Reuters)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "It is a \"may\", not a ban. DeepSeek says it remains \"committed to the open-weight approach\", and the South China Morning Post reports the document has since been removed from DeepSeek's website, with no word yet on whether it will be revised."
+      ]
+    }
+  ],
+  "question": "Should the best AI models be *free for everyone*?",
+  "sources": [
+    {
+      "name": "Reuters (via Investing.com) — China's DeepSeek sets limits on open-source models as global AI safety fears mount (3 Dec 2026)",
+      "url": "https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966"
+    },
+    {
+      "name": "Bloomberg (via Yahoo Finance) — DeepSeek may limit open-source releases citing safety issues (3 Dec 2026)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/deepseek-may-limit-open-source-152915648.html"
+    },
+    {
+      "name": "South China Morning Post — DeepSeek may keep its most powerful AI models closed-source for safety (4 Dec 2026)",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety"
+    }
+  ],
+  "carousel": {
+    "category": "AI News",
+    "date": "4 Dec 2026",
+    "emoji": "🧠",
+    "headline": "DeepSeek just said its *most powerful AI* may not be open-source",
+    "sub": "New safety rules could keep top models off public download",
+    "source": "Reuters",
+    "sources": "Reuters, Bloomberg, SCMP",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "New *red lines*",
+        "points": [
+          "DeepSeek published a 3-level AI risk policy",
+          "Frontier-level models need a documented \"margin of safety\"",
+          "No safety margin → no public download"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "The *rulebook*",
+        "stats": [
+          ["4", "risk areas: cyber, bio/chem, manipulation, loss of control"],
+          ["3", "risk levels, stricter as models get stronger"],
+          ["2025", "the year its cheap model shook tech markets"]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "In its words",
+        "quote": "The question is rarely whether to release, but through which channel and on what terms.",
+        "by": "DeepSeek, safety policy"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Still open, *for now*",
+        "body": "DeepSeek says it remains \"committed to the open-weight approach\". SCMP reports the policy has since been removed from its website. Alibaba, Tencent and Moonshot AI are adding safeguards too.",
+        "red": true
+      }
+    ],
+    "question": "Should the best AI models be *free for everyone*?"
+  },
+  "captions": {
+    "instagram": "DeepSeek's most powerful AI may not be free to download anymore 🧠🔒\n\nThe Chinese AI startup that shook tech markets with a cheap, open model in early 2025 has published a safety policy. If a future model matches the world's best in cyberattacks, chemical/biological threats, manipulation or loss of human control, its public release \"may not proceed\" without a documented margin of safety.\n\nDeepSeek will also test download versions without the safety filters it uses online, because anyone who downloads a model can run it without them.\n\nThe catch? DeepSeek says it's still \"committed to the open-weight approach\", and SCMP reports the policy has since been removed from its website.\n\nShould the best AI models be free for everyone? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Reuters, Bloomberg, SCMP\n\n#AajTech #DeepSeek #AI #OpenSource #AISafety #ArtificialIntelligence #AINews #TechNews #TechNewsIndia #China #LLM #MachineLearning #GenAI",
+    "facebook": "DeepSeek's most powerful AI may not be free to download anymore 🧠🔒\n\nThe Chinese AI startup that shook tech markets with a cheap, open model in early 2025 has published a safety policy. If a future model matches the world's best in cyberattacks, chemical/biological threats, manipulation or loss of human control, its public release \"may not proceed\" without a documented margin of safety.\n\nDeepSeek says it is still \"committed to the open-weight approach\", and SCMP reports the policy has since been removed from its website.\n\nShould the best AI models be free for everyone?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-04-deepseek-top-models-may-not-be-open-source.html",
+    "threads": "DeepSeek just said its most powerful AI may not be open-source 🧠\n\nNew policy: models matching the world's best in cyber, bio/chem, manipulation or loss-of-control risk need a documented \"margin of safety\" before public download.\n\nIt says it's still committed to open weights.\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-04-deepseek-top-models-may-not-be-open-source.html\n\n#AI #DeepSeek",
+    "linkedin": "Even DeepSeek is drawing red lines on open weights.\n\nThe Chinese lab behind early 2025's low-cost model shock has published a three-level risk policy: a model that matches or beats the world's leading systems in cyber, chem/bio, manipulation or loss-of-control risk may not be released for download unless there is an internally documented margin of safety.\n\nFor builders running open models in production, the takeaway is to plan for a world where the very best weights may arrive later, in stages, or only via API.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-04-deepseek-top-models-may-not-be-open-source.html\n\n#AI #OpenSource #AISafety"
+  }
+}
