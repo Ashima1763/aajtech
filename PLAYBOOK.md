@@ -82,7 +82,7 @@ Load the chrome-browser skill first if listed; tools mcp__claude-in-chrome__*. A
 
 ## Step 7 — Report
 
-One short message to Ashima: what went live where (Instagram post/reel + story, Facebook, Threads, LinkedIn, website article link), and anything that failed with the reason.
+One short PushNotification (+ SendUserMessage and SendUserFile of slide-1/cover) to Ashima: what went live where (Instagram post/reel + story, Facebook, Threads, LinkedIn, website article link), and anything that failed with the reason.
 
 ## 1 PM only — daily insights review
 
