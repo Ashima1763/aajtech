@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-04",
+  "time": "12:00",
+  "slot": "midnight",
+  "type": "post",
+  "category": "Big Tech",
+  "emoji": "🔐",
+  "headline": "Big Tech and the NSA just sounded an *encryption alarm* over AI",
+  "sub": "OpenAI, Google, Apple and others say: move to post-quantum encryption as soon as possible.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "On Wednesday, 2 December, the US National Security Agency said unspecified discoveries by leading AI companies pose \"a significant threat\" to cryptographic systems that protect sensitive information.",
+        "Late that night, OpenAI, Anthropic, Google, Microsoft, Apple, Amazon, Oracle and Cloudflare issued a rare joint statement urging organisations to move to post-quantum cryptography, encryption designed to resist future quantum computers, \"as soon as possible\"."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*8 companies* co-signed the joint statement, NBC News reports",
+        "*About 10%*: bitcoin's drop to near a two-year low, to around $55,300",
+        "*13%+*: the jump in CrowdStrike and Palo Alto Networks shares on Thursday",
+        "*2031*: the US and UK target for moving to quantum-resistant encryption; the EU aims to protect high-risk systems by the end of 2030"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Encryption protects card payments, banking, messaging and government systems. On 30 November, Anthropic said unreleased Claude models had found a theoretical method affecting the maths behind two US post-quantum standards, but said it cannot be used for practical attacks today. The Financial Times reportedly says the newer flaws were found by OpenAI and Anthropic and do not affect RSA, Reuters notes."
+      ],
+      "quote": "Do not ignore this. Do not underestimate it.",
+      "by": "Matthew Prince, Cloudflare CEO (via Reuters)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "Nobody has said exactly what was found. A second US statement, co-signed by the White House's cyber office and CISA, says recent advances \"do not present an immediate and widespread threat\", and Britain says there is no imminent risk to everyday encryption. Former NSA official Rob Joyce told people not to panic. For ordinary users, the UK government's advice is simple: keep your devices up to date."
+      ]
+    }
+  ],
+  "question": "Should AI hunt for *encryption flaws*?",
+  "sources": [
+    {
+      "name": "Reuters (via Investing.com) — NSA and Big Tech sound alarm over AI threat to encryption (3 Dec 2026)",
+      "url": "https://www.investing.com/news/stock-market-news/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-as-soon-as-possible-5063298"
+    },
+    {
+      "name": "AP (via PBS News) — Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount (3 Dec 2026)",
+      "url": "https://www.pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount"
+    },
+    {
+      "name": "NBC News — Tech giants issue urgent call to advance encryption over AI advances (3 Dec 2026)",
+      "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556"
+    },
+    {
+      "name": "CNBC — Anthropic says cryptography standards are vulnerable, but it poses no immediate threat (1 Dec 2026)",
+      "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+    }
+  ],
+  "carousel": {
+    "category": "Big Tech",
+    "date": "4 Dec 2026",
+    "emoji": "🔐",
+    "headline": "Big Tech and the NSA just sounded an *encryption alarm* over AI",
+    "sub": "Switch to post-quantum encryption as soon as possible, they say",
+    "source": "Reuters",
+    "sources": "Reuters, AP, NBC News, CNBC",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "A *rare* warning",
+        "points": [
+          "NSA: AI-lab discoveries are a \"significant threat\" to encryption",
+          "8 tech giants issued a joint late-night statement",
+          "Their ask: move to post-quantum encryption ASAP"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "The *shockwave*",
+        "stats": [
+          ["8", "companies signed, incl. OpenAI, Google, Apple"],
+          ["~10%", "bitcoin's fall, to near a 2-year low"],
+          ["13%+", "jump in CrowdStrike & Palo Alto shares"]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "The warning",
+        "quote": "Do not ignore this. Do not underestimate it.",
+        "by": "Matthew Prince, Cloudflare CEO"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Not broken, *yet*",
+        "body": "Nobody has said what was found. Another US statement says there's no immediate, widespread threat. For you: just keep your phone and apps updated.",
+        "red": true
+      }
+    ],
+    "question": "Should AI hunt for *encryption flaws*?"
+  },
+  "captions": {
+    "instagram": "Big Tech just sounded an encryption alarm 🔐⚠️\n\nThe US NSA says unspecified discoveries by leading AI companies are a \"significant threat\" to the encryption protecting sensitive data. Hours later, OpenAI, Anthropic, Google, Microsoft, Apple, Amazon, Oracle and Cloudflare told organisations to move to post-quantum encryption \"as soon as possible\".\n\nThe shockwave: bitcoin fell about 10% to near a two-year low, while cybersecurity stocks jumped 13%+.\n\nThe catch? Nobody has said what was found, and a second US statement says there's no immediate, widespread threat. For you: keep your phone and apps updated.\n\nShould AI hunt for encryption flaws? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Reuters, AP, NBC News, CNBC\n\n#AajTech #Encryption #CyberSecurity #AI #QuantumComputing #PostQuantum #NSA #OpenAI #Anthropic #Google #Apple #TechNews #AINews #TechNewsIndia",
+    "facebook": "Big Tech just sounded an encryption alarm 🔐⚠️\n\nThe US NSA says unspecified discoveries by leading AI companies are a \"significant threat\" to the encryption protecting sensitive data. Hours later, OpenAI, Anthropic, Google, Microsoft, Apple, Amazon, Oracle and Cloudflare told organisations to move to post-quantum encryption \"as soon as possible\".\n\nBitcoin fell about 10% to near a two-year low, while cybersecurity stocks jumped 13%+. The catch: nobody has said what was found, and a second US statement says there's no immediate, widespread threat. For everyday users, the advice is simple: keep your devices updated.\n\nShould AI hunt for encryption flaws?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-04-big-tech-nsa-encryption-alarm-ai.html",
+    "threads": "Big Tech and the NSA just sounded an encryption alarm 🔐\n\nThe NSA says AI-lab discoveries are a \"significant threat\" to encryption. OpenAI, Google, Apple and 5 others now urge a switch to post-quantum encryption ASAP. Bitcoin fell ~10%.\n\nNo details yet, and no immediate threat, officials say.\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-04-big-tech-nsa-encryption-alarm-ai.html\n\n#CyberSecurity #AI",
+    "linkedin": "AI has just moved the post-quantum deadline closer.\n\nThe NSA says unspecified discoveries by leading AI companies pose \"a significant threat\" to cryptographic systems, and OpenAI, Anthropic, Google, Microsoft, Apple, Amazon, Oracle and Cloudflare jointly urged organisations to migrate to post-quantum cryptography as soon as possible.\n\nNo practical attack has been disclosed and US officials say there is no immediate, widespread threat. But for anyone building fintech, payments or SaaS, a crypto inventory and a post-quantum migration plan just became this quarter's work, not 2031's.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-04-big-tech-nsa-encryption-alarm-ai.html\n\n#CyberSecurity #PostQuantum #AI"
+  }
+}
