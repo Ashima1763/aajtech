@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-05",
+  "time": "19:05",
+  "slot": "7pm",
+  "type": "reel",
+  "category": "Tech News",
+  "emoji": "⚡",
+  "headline": "Tech news in 60 seconds: Nvidia's *smuggling admission*, Cognition at $78B and TSMC's $100B bet",
+  "sub": "Six tech and startup stories from 3–5 December 2026, in one minute.",
+  "sections": [
+    {"heading": "Today's six stories", "paragraphs": [
+      "Nvidia's CEO under fire in the US Senate, a giant new valuation for an AI coding startup, a warning from an Infosys co-founder, a strong week for Indian startup funding, Apple's favourite apps of 2026 and another $100 billion from TSMC."
+    ], "quote": "We could be entering the dark ages of internet with frequent outages a daily phenomenon.", "by": "Kris Gopalakrishnan, Infosys co-founder (via India Today)"}
+  ],
+  "items": [
+    {"cat": "Big Tech", "emoji": "🕵️", "headline": "Nvidia CEO Jensen Huang told US senators chips were *smuggled into China*", "detail": "At a Senate Banking Committee hearing, Huang said he believed computers containing Nvidia chips were being smuggled into China, but that Nvidia had not sold restricted chips to any customer it believed was diverting them. Senators from both parties grilled him."},
+    {"cat": "AI", "emoji": "🤖", "headline": "AI coding startup Cognition raised over $3B at a *$78B valuation*", "detail": "The maker of the Devin coding agent says the round was led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. Its revenue run-rate grew from nearly $900M in September to over $1.4B."},
+    {"cat": "AI", "emoji": "🌐", "headline": "Infosys co-founder Kris Gopalakrishnan warns of the internet's *dark ages*", "detail": "In a post on X, he said organisations will scramble to patch years of old code as AI exposes hidden bugs, so outages could become a daily thing, though he added that this too will pass."},
+    {"cat": "Startups", "emoji": "🚀", "headline": "Indian startups raised about *$219M* this week, up 49%", "detail": "Inc42 counted 18 deals from 30 November to 4 December, up from $147M the week before. Spacetech startup Astrobase's $75M Series A, led by Peak XV Partners to build reusable rockets, was the biggest."},
+    {"cat": "Apps", "emoji": "📱", "headline": "Apple named (Not Boring) Camera its *iPhone App of the Year*", "detail": "In its 2026 App Store Awards, Things 3 won Mac App of the Year, and Hearing Buddy, which makes live captions entirely on the device, got a Cultural Impact award."},
+    {"cat": "Big Tech", "emoji": "🏭", "headline": "TSMC will invest *$100 billion more* in the US", "detail": "CEO C.C. Wei announced it at the groundbreaking of the fifth phase of its Arizona campus, taking TSMC's US total to $365B. Its Arizona operations will have 12 chip fabrication and packaging plants plus an R&D centre, and 18,000 new TSMC jobs."}
+  ],
+  "question": "Which story *surprised you* the most?",
+  "sources": [
+    {"name": "Reuters — Takeaways from Nvidia CEO Jensen Huang's grilling by US senators (3 Dec 2026)", "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"},
+    {"name": "Cognition — Cognition at $78B: Building and Securing the World's Software (3 Dec 2026)", "url": "https://cognition.com/blog/cognition-at-78b"},
+    {"name": "India Today — Infosys cofounder warns AI could push internet into dark ages, outages will happen daily (5 Dec 2026)", "url": "https://www.indiatoday.in/technology/news/story/infosys-cofounder-warns-ai-could-push-internet-into-dark-ages-outages-will-happen-daily-3054715-2026-12-05"},
+    {"name": "Inc42 — From Astrobase To Secret Alchemist: Indian Startups Raised About $219 Mn This Week (5 Dec 2026)", "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"},
+    {"name": "9to5Mac — Here are the winners of the 2026 App Store Awards (3 Dec 2026)", "url": "https://9to5mac.com/2026/12/03/2026-app-store-awards-winners/"},
+    {"name": "Reuters — TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion (4 Dec 2026)", "url": "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/"}
+  ],
+  "captions": {
+    "instagram": "6 tech stories you need today, in 60 seconds ⚡\n\n1️⃣ 🕵️ Nvidia CEO Jensen Huang told US senators he believes computers with Nvidia chips were smuggled into China\n2️⃣ 🤖 AI coding startup Cognition raised over $3B at a $78B valuation\n3️⃣ 🌐 Infosys co-founder Kris Gopalakrishnan warns AI could bring the \"dark ages of internet\" with daily outages\n4️⃣ 🚀 Indian startups raised about $219M this week, up 49%. Biggest deal: Astrobase's $75M for reusable rockets\n5️⃣ 📱 Apple named (Not Boring) Camera its iPhone App of the Year\n6️⃣ 🏭 TSMC will invest another $100B in the US, taking its total to $365B\n\nWhich one surprised you the most? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Reuters, Cognition, India Today, Inc42, 9to5Mac\n\n#AajTech #TechNews #AINews #TechNewsIndia #Nvidia #TSMC #Cognition #Infosys #Apple #AppStore #Startups #IndianStartups #SpaceTech #ArtificialIntelligence #Reels",
+    "facebook": "6 tech stories you need today, in 60 seconds ⚡\n\n1. Nvidia CEO Jensen Huang told US senators he believes computers with Nvidia chips were smuggled into China\n2. AI coding startup Cognition raised over $3B at a $78B valuation\n3. Infosys co-founder Kris Gopalakrishnan warns AI could bring the \"dark ages of internet\" with daily outages\n4. Indian startups raised about $219M this week, up 49%. Biggest deal: Astrobase's $75M for reusable rockets\n5. Apple named (Not Boring) Camera its iPhone App of the Year\n6. TSMC will invest another $100B in the US, taking its total to $365B\n\nWhich one surprised you the most?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-05-tech-news-in-60-seconds.html",
+    "threads": "Tech news in 60 seconds ⚡\n\n1. Nvidia's Huang told US senators chips were smuggled into China\n2. Cognition raised $3B+ at a $78B valuation\n3. Infosys co-founder warns of the internet's \"dark ages\"\n4. Indian startups raised $219M this week, up 49%\n5. Apple's iPhone App of the Year: (Not Boring) Camera\n6. TSMC adds $100B more in the US\n\nWhich surprised you most?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-05-tech-news-in-60-seconds.html\n\n#TechNews",
+    "linkedin": "Six tech and startup stories from this week, in brief:\n\n1. Nvidia CEO Jensen Huang told a US Senate committee he believes computers with Nvidia chips were smuggled into China (Reuters).\n2. AI coding startup Cognition raised over $3B at a $78B valuation; its revenue run-rate passed $1.4B.\n3. Infosys co-founder Kris Gopalakrishnan warned AI could usher in \"the dark ages of internet\" as it exposes bugs in legacy code.\n4. Indian startups raised about $219M across 18 deals this week, up 49% (Inc42); Astrobase's $75M Series A led.\n5. Apple named (Not Boring) Camera its iPhone App of the Year.\n6. TSMC will invest another $100B in the US, taking its total to $365B.\n\nFor builders: AI is finding old bugs faster than teams can patch them, so legacy code is now a real business risk.\n\nFull roundup: https://ashima1763.github.io/aajtech/articles/2026-12-05-tech-news-in-60-seconds.html\n\n#TechNews #ArtificialIntelligence #Startups"
+  }
+}

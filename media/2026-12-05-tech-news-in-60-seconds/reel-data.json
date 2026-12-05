@@ -1,0 +1,445 @@
+{
+ "date": "5 Dec 2026",
+ "end": 67.8,
+ "scenes": [
+  {
+   "label": "TECH NEWS IN 60s",
+   "src": "",
+   "headline": "6 tech stories you need *today* ⚡",
+   "visual": {
+    "type": "hook",
+    "emojis": [
+     "🕵️",
+     "🤖",
+     "🌐",
+     "🚀",
+     "📱",
+     "🏭"
+    ]
+   },
+   "start": 0,
+   "end": 4.45
+  },
+  {
+   "label": "01 / 06 · BIG TECH",
+   "src": "Reuters",
+   "headline": "Nvidia's CEO says chips were *smuggled into China*",
+   "visual": {
+    "type": "shift",
+    "tags": [
+     "US Senate hearing",
+     "Under oath"
+    ],
+    "from": {
+     "emoji": "🇺🇸",
+     "label": "Nvidia chips"
+    },
+    "to": {
+     "emoji": "🇨🇳",
+     "label": "China"
+    },
+    "badge": "Huang: computers with Nvidia chips were smuggled in",
+    "badgeAt": 3.6
+   },
+   "start": 4.45,
+   "end": 13.8
+  },
+  {
+   "label": "02 / 06 · AI",
+   "src": "Cognition",
+   "headline": "AI coding startup Cognition is now worth *$78 billion*",
+   "visual": {
+    "type": "counter",
+    "emoji": "🤖",
+    "from": 0,
+    "to": 78,
+    "prefix": "$",
+    "suffix": "B",
+    "chips": [
+     "Valuation · maker of Devin",
+     "Raised over $3 billion"
+    ],
+    "phase2": {
+     "at": 4.6,
+     "chips": [
+      "Revenue run-rate: $1.4B+",
+      "Up from ~$900M in September"
+     ]
+    }
+   },
+   "start": 13.8,
+   "end": 22.15
+  },
+  {
+   "label": "03 / 06 · AI",
+   "src": "India Today",
+   "headline": "Infosys co-founder warns of the internet's *dark ages*",
+   "visual": {
+    "type": "specs",
+    "emoji": "",
+    "big": "  404",
+    "chips": [
+     "“Dark ages of internet”",
+     "Outages could be daily",
+     "AI is exposing old bugs"
+    ],
+    "chipAt": [
+     1.2,
+     3.6,
+     6.0
+    ]
+   },
+   "start": 22.15,
+   "end": 32.5
+  },
+  {
+   "label": "04 / 06 · STARTUPS",
+   "src": "Inc42",
+   "headline": "Indian startup funding *jumped 49%* this week",
+   "visual": {
+    "type": "funding",
+    "max": 260,
+    "bars": [
+     {
+      "label": "LAST WEEK",
+      "v": 147,
+      "val": "$147M"
+     },
+     {
+      "label": "THIS WEEK",
+      "v": 219,
+      "val": "$219M"
+     }
+    ],
+    "badge": "▲ 49%",
+    "badgeAt": 4.0,
+    "chips": [
+     "Biggest: Astrobase $75M · reusable rockets"
+    ],
+    "chipAt": 6.4
+   },
+   "start": 32.5,
+   "end": 42.85
+  },
+  {
+   "label": "05 / 06 · APPS",
+   "src": "Apple via 9to5Mac",
+   "headline": "Apple's iPhone App of the Year is a *camera app*",
+   "visual": {
+    "type": "specs",
+    "emoji": "🏆",
+    "big": "#1",
+    "chips": [
+     "iPhone: (Not Boring) Camera",
+     "Mac: Things 3",
+     "Cultural Impact: Hearing Buddy"
+    ],
+    "chipAt": [
+     1.4,
+     5.3,
+     6.6
+    ]
+   },
+   "start": 42.85,
+   "end": 51.2
+  },
+  {
+   "label": "06 / 06 · BIG TECH",
+   "src": "Reuters",
+   "headline": "TSMC is putting *$100 billion more* into the US",
+   "visual": {
+    "type": "counter",
+    "emoji": "🏭",
+    "from": 0,
+    "to": 100,
+    "prefix": "$",
+    "suffix": "B",
+    "chips": [
+     "Extra US investment",
+     "Total in the US: $365B"
+    ],
+    "phase2": {
+     "at": 5.0,
+     "chips": [
+      "12 chip plants + R&D in Arizona",
+      "18,000 new TSMC jobs"
+     ]
+    }
+   },
+   "start": 51.2,
+   "end": 58.55
+  },
+  {
+   "label": "YOUR TURN",
+   "src": "",
+   "headline": "Which story *surprised you* the most?",
+   "visual": {
+    "type": "outro"
+   },
+   "start": 58.55,
+   "end": 67.8
+  }
+ ],
+ "captions": [
+  [
+   0.15,
+   "Six tech stories"
+  ],
+  [
+   1.15,
+   "you need today"
+  ],
+  [
+   2.15,
+   "in 60 seconds."
+  ],
+  [
+   3.15,
+   "Let's go!"
+  ],
+  [
+   4.45,
+   "Number one."
+  ],
+  [
+   5.3,
+   "Nvidia CEO"
+  ],
+  [
+   6.3,
+   "Jensen Huang"
+  ],
+  [
+   7.3,
+   "told US senators"
+  ],
+  [
+   8.3,
+   "he believes"
+  ],
+  [
+   9.3,
+   "computers with"
+  ],
+  [
+   10.3,
+   "Nvidia chips"
+  ],
+  [
+   11.3,
+   "were smuggled"
+  ],
+  [
+   12.3,
+   "into China."
+  ],
+  [
+   13.8,
+   "Number two."
+  ],
+  [
+   14.65,
+   "AI coding startup"
+  ],
+  [
+   15.65,
+   "Cognition"
+  ],
+  [
+   16.65,
+   "raised over"
+  ],
+  [
+   17.65,
+   "$3 billion"
+  ],
+  [
+   18.65,
+   "at a"
+  ],
+  [
+   19.65,
+   "$78 billion"
+  ],
+  [
+   20.65,
+   "valuation."
+  ],
+  [
+   22.15,
+   "Number three."
+  ],
+  [
+   23.0,
+   "Infosys co-founder"
+  ],
+  [
+   24.0,
+   "Kris"
+  ],
+  [
+   25.0,
+   "Gopalakrishnan"
+  ],
+  [
+   26.0,
+   "warns AI"
+  ],
+  [
+   27.0,
+   "could bring"
+  ],
+  [
+   28.0,
+   "the dark ages"
+  ],
+  [
+   29.0,
+   "of the internet,"
+  ],
+  [
+   30.0,
+   "with outages"
+  ],
+  [
+   31.0,
+   "every day."
+  ],
+  [
+   32.5,
+   "Number four."
+  ],
+  [
+   33.35,
+   "Indian startups"
+  ],
+  [
+   34.35,
+   "raised"
+  ],
+  [
+   35.35,
+   "$219 million"
+  ],
+  [
+   36.35,
+   "this week,"
+  ],
+  [
+   37.35,
+   "up 49%."
+  ],
+  [
+   38.35,
+   "The biggest deal?"
+  ],
+  [
+   39.35,
+   "Astrobase,"
+  ],
+  [
+   40.35,
+   "for reusable"
+  ],
+  [
+   41.35,
+   "rockets."
+  ],
+  [
+   42.85,
+   "Number five."
+  ],
+  [
+   43.7,
+   "Apple named"
+  ],
+  [
+   44.7,
+   "(Not Boring)"
+  ],
+  [
+   45.7,
+   "Camera"
+  ],
+  [
+   46.7,
+   "its iPhone"
+  ],
+  [
+   47.7,
+   "App of the Year,"
+  ],
+  [
+   48.7,
+   "and Things 3"
+  ],
+  [
+   49.7,
+   "won on the Mac."
+  ],
+  [
+   51.2,
+   "And number six."
+  ],
+  [
+   52.05,
+   "TSMC will invest"
+  ],
+  [
+   53.05,
+   "another"
+  ],
+  [
+   54.05,
+   "$100 billion"
+  ],
+  [
+   55.05,
+   "in the US,"
+  ],
+  [
+   56.05,
+   "taking its total"
+  ],
+  [
+   57.05,
+   "to $365 billion."
+  ],
+  [
+   58.55,
+   "Which one"
+  ],
+  [
+   59.4,
+   "surprised you"
+  ],
+  [
+   60.4,
+   "the most?"
+  ],
+  [
+   61.4,
+   "Comment below"
+  ],
+  [
+   62.4,
+   "and follow"
+  ],
+  [
+   63.4,
+   "@aaj__tech"
+  ],
+  [
+   64.4,
+   "for daily"
+  ],
+  [
+   65.4,
+   "tech news!"
+  ],
+  [
+   67.0,
+   ""
+  ]
+ ]
+}
