@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-05",
+  "time": "23:45",
+  "slot": "midnight",
+  "type": "post",
+  "category": "Big Tech",
+  "emoji": "📉",
+  "headline": "OpenAI's revenue reportedly just *stalled 20%* below its own target",
+  "sub": "A WSJ report on ChatGPT's maker set off a global sell-off in AI stocks.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "OpenAI ended November with about $50 billion in annualized revenue, roughly where it stood two months earlier and nearly 20% below its internal fourth-quarter target, The Wall Street Journal reported, citing people familiar with the matter.",
+        "According to the Journal, growth stalled mainly because GPT-6.2, the model OpenAI released in mid-November, got a lukewarm reception, with consumers and businesses spending less than the company expected."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*$50 billion*: OpenAI's annualized revenue at the end of November, about flat since September",
+        "*~20%*: how far that is below its internal Q4 target",
+        "*$20 billion*: the new funding round it is reportedly finding hard to close, down from a planned $30 billion",
+        "*2.37%*: how much the Nasdaq fell on Friday after the report"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "A large part of the AI industry depends on OpenAI's spending, so markets reacted fast. Chip and cloud stocks fell sharply: CNBC reports CoreWeave dropped 12.23% and AMD 8.01% on Friday, while TNW notes South Korea's Kospi closed 5% lower. OpenAI is preparing for a possible stock market listing in 2027, and rival Anthropic listed last month."
+      ],
+      "quote": "Our enterprise revenue run rate doubled in Q3, our advertising business is scaling rapidly",
+      "by": "OpenAI spokesperson (via CNBC)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "Annualized revenue is OpenAI's own internal measure, mixing paid subscriptions with an estimate of yearly spending based on recent usage, so it is not the revenue a company reports in its accounts. A source told CNBC that internal targets may be volatile and that OpenAI still sees strong trends, with ChatGPT ads now at a $3 billion run rate. Its fourth quarter ends on 31 December."
+      ]
+    }
+  ],
+  "question": "Is the AI boom *slowing down*, or is this just a blip?",
+  "sources": [
+    {
+      "name": "CNBC — Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness (4 Dec 2026)",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    },
+    {
+      "name": "Bloomberg — OpenAI Revenue Slowdown Report Fuels Global AI Selloff (4 Dec 2026)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
+    },
+    {
+      "name": "TNW — OpenAI's revenue stalls 20% below its internal target, WSJ reports (4 Dec 2026)",
+      "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall"
+    }
+  ],
+  "carousel": {
+    "category": "Big Tech",
+    "date": "5 Dec 2026",
+    "emoji": "📉",
+    "headline": "OpenAI's revenue reportedly just *stalled 20%* below its own target",
+    "sub": "A WSJ report set off a global sell-off in AI stocks",
+    "source": "WSJ via CNBC",
+    "sources": "WSJ, CNBC, Bloomberg, TNW",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "Growth hit a *wall*",
+        "points": [
+          "About $50B annualized revenue at end of November",
+          "Roughly flat since September",
+          "Nearly 20% below its own Q4 target",
+          "WSJ: GPT-6.2 got a lukewarm reception"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "The *ripple effect*",
+        "stats": [
+          ["$20B", "new funding round it's reportedly struggling to close (was $30B)"],
+          ["-2.37%", "Nasdaq on Friday after the report"],
+          ["-5%", "South Korea's Kospi at the close"]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "OpenAI says",
+        "quote": "Our enterprise revenue run rate doubled in Q3, our advertising business is scaling rapidly",
+        "by": "OpenAI spokesperson, to CNBC"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Not the *final score*",
+        "body": "\"Annualized revenue\" is OpenAI's own internal estimate, not reported accounts. A source told CNBC internal targets can be volatile. ChatGPT ads are now a $3B run rate, and Q4 ends 31 December.",
+        "red": true
+      }
+    ],
+    "question": "Is the AI boom *slowing down* or just a blip?"
+  },
+  "captions": {
+    "instagram": "OpenAI's revenue has reportedly stalled 20% below its own target 📉\n\nThe Wall Street Journal reports ChatGPT's maker ended November with about $50 billion in annualized revenue, roughly flat since September and nearly 20% below its internal Q4 goal. The Journal blames a lukewarm reception for GPT-6.2.\n\nMarkets felt it: the Nasdaq fell 2.37% on Friday and South Korea's Kospi closed 5% lower, as chip and cloud stocks that sell to OpenAI slid.\n\nOpenAI says its enterprise revenue run rate doubled in Q3 and its ads business is scaling fast. And \"annualized revenue\" is its own internal estimate, not reported accounts.\n\nIs the AI boom slowing down, or is this just a blip? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: WSJ, CNBC, Bloomberg, TNW\n\n#AajTech #OpenAI #ChatGPT #AI #AINews #ArtificialIntelligence #TechNews #TechNewsIndia #BigTech #AIBubble #Nasdaq #GPT6 #Startups #BusinessNews",
+    "facebook": "OpenAI's revenue has reportedly stalled 20% below its own target 📉\n\nThe Wall Street Journal reports ChatGPT's maker ended November with about $50 billion in annualized revenue, roughly flat since September and nearly 20% below its internal Q4 goal, after a lukewarm reception for GPT-6.2.\n\nMarkets felt it: the Nasdaq fell 2.37% on Friday and South Korea's Kospi closed 5% lower. OpenAI says its enterprise revenue run rate doubled in Q3 and its ads business is scaling fast.\n\nIs the AI boom slowing down, or is this just a blip?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-05-openai-revenue-stalls-below-target.html",
+    "threads": "OpenAI's revenue reportedly stalled 20% below its own target 📉\n\nWSJ: ~$50B annualized at end of November, flat since September, after a lukewarm GPT-6.2 launch. Nasdaq fell 2.37% Friday.\n\nOpenAI says enterprise revenue doubled in Q3.\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-05-openai-revenue-stalls-below-target.html\n\n#OpenAI #AI",
+    "linkedin": "OpenAI's growth has reportedly hit a plateau.\n\nThe Wall Street Journal reports OpenAI ended November at about $50B in annualized revenue, roughly flat since September and nearly 20% below its internal Q4 target, after a lukewarm reception for GPT-6.2. The report pulled the Nasdaq down 2.37% on Friday, led by chip and cloud names.\n\nFor builders and businesses betting on AI, the signal is that investors now want revenue, not just model launches, and that pricing and vendor plans may shift as the leaders chase monetisation.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-05-openai-revenue-stalls-below-target.html\n\n#AI #OpenAI #TechBusiness"
+  }
+}
