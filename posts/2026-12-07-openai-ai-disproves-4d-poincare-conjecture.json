@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-07",
+  "time": "13:00",
+  "slot": "1pm",
+  "type": "post",
+  "category": "AI News",
+  "emoji": "🧮",
+  "headline": "OpenAI's AI just claimed to end a *century-old* maths mystery",
+  "sub": "OpenAI says its model disproved the smooth 4D Poincaré conjecture. Mathematicians are still checking.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "OpenAI announced on 4 December that one of its AI models has proven the smooth four-dimensional Poincaré conjecture to be false, Nature reports. The model constructed infinitely many 'exotic' 4D spheres: shapes that pass every test for being a sphere, but cannot be smoothly reshaped into the ordinary one without developing kinks.",
+        "The work was posted as six manuscripts with at least two independent constructions. The lead paper, credited only to 'OpenAI', runs to 177 pages, according to OfficeChai."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*1904*: the year Henri Poincaré first asked his famous question about spheres",
+        "*177 pages*: the length of OpenAI's lead paper",
+        "*6*: manuscripts posted, taking two separate routes to the same answer",
+        "*2*: earlier versions of the conjecture solved by Freedman (1982) and Perelman (early 2000s)"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "If it holds up, this closes the last open case of one of topology's most famous problems, and the answer goes the opposite way from three dimensions. Nature ranks it among the biggest maths problems AI has tackled this year. Stanford mathematician Ciprian Manolescu told Nature he is excited, partly because the proof uses some new ideas."
+      ],
+      "quote": "We've just started to look at the details",
+      "by": "Paul Wedrich, University of Hamburg (via Nature)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "The proofs have not been independently verified yet. Nature reports that one construction appears to have been checked by translating it into Lean, a proof-checking language. Nature has also learned that Levent Alpöge, a mathematician at rival Anthropic, obtained similar results but chose not to post them."
+      ]
+    }
+  ],
+  "question": "Would you trust an AI's *maths proof* before humans check it?",
+  "sources": [
+    {
+      "name": "Nature — OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI (5 Dec 2026)",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0"
+    },
+    {
+      "name": "OfficeChai — OpenAI says it has disproved the smooth 4D Poincaré conjecture (5 Dec 2026)",
+      "url": "https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/"
+    }
+  ],
+  "carousel": {
+    "category": "AI News",
+    "date": "7 Dec 2026",
+    "emoji": "🧮",
+    "headline": "OpenAI's AI just claimed to end a *century-old* maths mystery",
+    "sub": "It says it disproved the smooth 4D Poincaré conjecture",
+    "source": "Nature",
+    "sources": "Nature, OfficeChai",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "A *4D* surprise",
+        "points": [
+          "OpenAI says its AI disproved the smooth 4D Poincaré conjecture",
+          "It built infinitely many \"exotic\" 4D spheres",
+          "They pass every sphere test, but can't be smoothly reshaped into one",
+          "Announced 4 Dec as six manuscripts"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "The *long road*",
+        "stats": [
+          ["1904", "year Poincaré first asked his sphere question"],
+          ["177", "pages in OpenAI's lead paper"],
+          ["6", "manuscripts, with two separate routes to the answer"]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "Mathematicians say",
+        "quote": "We've just started to look at the details",
+        "by": "Paul Wedrich, University of Hamburg, to Nature"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Not *verified* yet",
+        "body": "No independent check yet. Nature says one construction appears verified in the Lean proof checker. Anthropic's Levent Alpöge reportedly got similar results but didn't post them.",
+        "red": true
+      }
+    ],
+    "question": "Would you trust an AI's *maths proof* before humans check it?"
+  },
+  "captions": {
+    "instagram": "OpenAI says its AI just solved a maths mystery that stumped humans for decades 🧮🤯\n\nOn 4 December, OpenAI announced that one of its models disproved the smooth 4D Poincaré conjecture, Nature reports. The AI built infinitely many \"exotic\" 4D spheres: shapes that pass every test for being a sphere, yet can't be smoothly reshaped into the ordinary one.\n\nHenri Poincaré asked the original sphere question in 1904. Grigori Perelman cracked the 3D version in the early 2000s. This was the last open piece.\n\nThe catch? It isn't independently verified yet. \"We've just started to look at the details,\" a mathematician at the University of Hamburg told Nature.\n\nWould you trust an AI's maths proof before humans check it? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Nature, OfficeChai\n\n#AajTech #OpenAI #AI #AINews #Maths #Mathematics #Poincare #ArtificialIntelligence #TechNews #TechNewsIndia #Science #AIResearch #ChatGPT #STEM",
+    "facebook": "OpenAI says its AI just solved a maths mystery that stumped humans for decades 🧮\n\nOn 4 December, OpenAI announced that one of its models disproved the smooth 4D Poincaré conjecture, Nature reports. The AI built infinitely many \"exotic\" 4D spheres: shapes that pass every test for being a sphere, yet can't be smoothly reshaped into the ordinary one.\n\nPoincaré asked the original question in 1904, and Perelman cracked the 3D version in the early 2000s. The catch: the proofs haven't been independently verified yet, and mathematicians have only just started checking.\n\nWould you trust an AI's maths proof before humans check it?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-07-openai-ai-disproves-4d-poincare-conjecture.html",
+    "threads": "OpenAI says its AI disproved the smooth 4D Poincaré conjecture 🧮\n\nThe model built infinitely many \"exotic\" 4D spheres, closing a question that goes back to 1904, Nature reports. Not independently verified yet.\n\nWould you trust an AI's maths proof before humans check it?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-07-openai-ai-disproves-4d-poincare-conjecture.html\n\n#AI #OpenAI",
+    "linkedin": "AI is now taking on the hardest problems in pure mathematics.\n\nOpenAI says one of its models has disproved the smooth 4D Poincaré conjecture, the last open case of a question first asked in 1904, by constructing infinitely many \"exotic\" 4D spheres (Nature, 5 Dec). The six manuscripts are not yet independently verified, though one construction appears to have been checked in the Lean proof language.\n\nFor builders, the lesson is verification: as AI output gets harder for humans to check, machine-checkable proofs and review pipelines become as important as the models themselves.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-07-openai-ai-disproves-4d-poincare-conjecture.html\n\n#AI #OpenAI #Mathematics"
+  }
+}
