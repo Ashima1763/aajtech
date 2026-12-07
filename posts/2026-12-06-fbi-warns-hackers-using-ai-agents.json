@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-06",
+  "time": "23:12",
+  "slot": "midnight",
+  "type": "post",
+  "category": "Tech News",
+  "emoji": "🚨",
+  "headline": "The FBI just warned hackers are using *AI agents* to run cyberattacks",
+  "sub": "A new alert says AI now handles most steps of a break-in, at machine speed.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "On 5 December the FBI published a public service announcement saying threat actors have weaponised what it calls \"Super Intelligence\" (SI) to run agentic attacks. AI agents built on frameworks such as ARTEX now streamline several phases of an intrusion, from reconnaissance through to data theft.",
+        "The FBI says these SI-enabled campaigns have been running since at least October 2026 and have targeted organisations around the world across several critical infrastructure sectors, including government and law enforcement. The notice updates an ARTEX alert the bureau issued on 13 November."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*October 2026*: when the AI-run campaigns started, at the latest, per the FBI",
+        "*Under 3 hours*: how fast some ARTEX intrusions went from first targeting to privileged access, per the FBI's November alert (via ABC News)",
+        "*6*: hacker groups Microsoft has named as users of ARTEX, Cybersecurity News reports"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "ARTEX is an open-source penetration-testing tool released on GitHub in July 2026 for authorised security testing. It has no AI model of its own; it plugs outside large language models into a team of agents that plan, run hacking tools and pick the next step. The FBI's warning signs include very fast decisions, failed requests rewritten in seconds and instant use of newly found passwords, and it asks companies to make containment, like revoking stolen credentials, happen automatically."
+      ],
+      "quote": "SI-enabled attacks also operate at greater speed, which is significantly faster than human enabled activity.",
+      "by": "FBI public service announcement, 5 Dec 2026"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "Microsoft says ARTEX brings no new hacking techniques; it simply makes old ones much faster, Cybersecurity News reports. That means the basics still work: fewer systems exposed to the internet, short-lived access tokens instead of permanent ones, and a human check before any AI tool that reads outside emails or invoices can move money or change records."
+      ]
+    }
+  ],
+  "question": "Should companies let *AI fight AI* in cybersecurity?",
+  "sources": [
+    {
+      "name": "FBI / IC3 — Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector, PSA I-120526-PSA (5 Dec 2026)",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+    },
+    {
+      "name": "Cybersecurity News — FBI Warns Hackers Are Using ARTEX AI to Automate Cyberattacks on US Government and Businesses (6 Dec 2026)",
+      "url": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/"
+    },
+    {
+      "name": "ABC News / Good Morning America — Open-source AI tool has been used to automate cyber intrusions: FBI (17 Nov 2026)",
+      "url": "https://www.goodmorningamerica.com/news/story/open-source-ai-tool-automate-cyber-intrusions-fbi-138224347"
+    }
+  ],
+  "carousel": {
+    "category": "Tech News",
+    "date": "7 Dec 2026",
+    "emoji": "🚨",
+    "headline": "The FBI just warned hackers are using *AI agents* to run cyberattacks",
+    "sub": "AI now handles most steps of a break-in, at machine speed",
+    "source": "FBI",
+    "sources": "FBI, ABC News, Cybersecurity News",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "Hacking on *autopilot*",
+        "points": [
+          "FBI alert on 5 Dec: attackers use AI agents",
+          "Tools like ARTEX run scans, break-ins and data theft",
+          "Targets include government and law enforcement",
+          "Campaigns active since at least October"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "Machine *speed*",
+        "stats": [
+          ["<3 hrs", "some intrusions: first target to admin access (FBI)"],
+          ["6", "hacker groups Microsoft says use ARTEX"],
+          ["Jul 2026", "when ARTEX was released as a testing tool"]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "The FBI says",
+        "quote": "SI-enabled attacks also operate at greater speed, which is significantly faster than human enabled activity.",
+        "by": "FBI public service announcement"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Old tricks, *faster*",
+        "body": "Microsoft says ARTEX adds no new hacking techniques, it just runs old ones faster. So basics still work: fewer exposed systems, short-lived passwords and tokens, and a human check before AI tools move money.",
+        "red": true
+      }
+    ],
+    "question": "Should companies let *AI fight AI*?"
+  },
+  "captions": {
+    "instagram": "The FBI just warned that hackers are using AI agents to run cyberattacks 🚨\n\nIn a public alert on 5 December, the FBI said attackers now use AI frameworks like ARTEX to handle most steps of a break-in, from scanning a target to stealing its data. These campaigns have been running since at least October and have targeted government and law enforcement worldwide.\n\nSpeed is the scary part: the FBI says some ARTEX intrusions went from first target to admin-level access in under 3 hours.\n\nThe catch? Microsoft says ARTEX brings no new hacking tricks, it just runs old ones faster. So basic security still works.\n\nShould companies let AI fight AI? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: FBI, ABC News, Cybersecurity News\n\n#AajTech #CyberSecurity #FBI #AI #AIAgents #AINews #Hacking #CyberAttack #InfoSec #TechNews #TechNewsIndia #ArtificialIntelligence #DataSecurity #CyberAwareness",
+    "facebook": "The FBI just warned that hackers are using AI agents to run cyberattacks 🚨\n\nIn a public alert on 5 December, the FBI said attackers now use AI frameworks like ARTEX to handle most steps of a break-in, from scanning a target to stealing its data. The campaigns have been running since at least October and have targeted government and law enforcement worldwide. Some intrusions went from first target to admin-level access in under 3 hours.\n\nMicrosoft says ARTEX adds no new hacking tricks, it just runs old ones faster, so basic security still works.\n\nShould companies let AI fight AI?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-06-fbi-warns-hackers-using-ai-agents.html",
+    "threads": "The FBI just warned hackers are using AI agents to run cyberattacks 🚨\n\nIts 5 Dec alert says tools like ARTEX now handle scanning, break-ins and data theft, in campaigns active since October. Some intrusions reached admin access in under 3 hours.\n\nShould companies let AI fight AI?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-06-fbi-warns-hackers-using-ai-agents.html\n\n#CyberSecurity #AI",
+    "linkedin": "The FBI says cyberattacks now run at machine speed.\n\nIn a 5 December public service announcement, the FBI warned that attackers use AI agent frameworks such as ARTEX to automate intrusions from reconnaissance to data exfiltration, in campaigns active since at least October 2026 against government and critical infrastructure.\n\nFor builders and security teams, the advice is practical: automate containment such as credential revocation, replace permanent machine credentials with short-lived tokens, and never let an AI tool that reads untrusted email or invoices move money without human validation.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-06-fbi-warns-hackers-using-ai-agents.html\n\n#CyberSecurity #AI #InfoSec"
+  }
+}
