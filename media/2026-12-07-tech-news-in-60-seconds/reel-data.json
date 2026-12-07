@@ -1,0 +1,431 @@
+{
+ "date": "7 Dec 2026",
+ "end": 62.5,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 4.0,
+   "label": "TECH NEWS IN 60s",
+   "src": "",
+   "headline": "6 tech stories you need *today* ⚡",
+   "visual": {
+    "type": "hook",
+    "emojis": [
+     "📉",
+     "🚀",
+     "🎬",
+     "📲",
+     "💸",
+     "📱"
+    ]
+   }
+  },
+  {
+   "start": 4.0,
+   "end": 13.0,
+   "label": "01 / 06 · BIG TECH",
+   "src": "NBC News · Tesla SEC filing",
+   "headline": "Tesla and SpaceX just *called off* their merger",
+   "visual": {
+    "type": "counter",
+    "emoji": "📉",
+    "from": 0,
+    "to": -10,
+    "prefix": "",
+    "suffix": "%",
+    "chips": [
+     "Tesla shares on the news",
+     "Talks failed over valuation"
+    ],
+    "phase2": {
+     "at": 5.0,
+     "chips": [
+      "Tesla $1.6T + SpaceX $1.7T",
+      "Would've been the biggest deal ever"
+     ]
+    }
+   }
+  },
+  {
+   "start": 13.0,
+   "end": 21.5,
+   "label": "02 / 06 · BIG TECH",
+   "src": "Blue Origin",
+   "headline": "Blue Origin just raised *$10 billion*",
+   "visual": {
+    "type": "counter",
+    "emoji": "🚀",
+    "from": 0,
+    "to": 10,
+    "prefix": "$",
+    "suffix": "B+",
+    "chips": [
+     "First outside funding round",
+     "Valued at $140B+"
+    ],
+    "phase2": {
+     "at": 5.0,
+     "chips": [
+      "Amazon, Nvidia & OpenAI joined",
+      "For New Glenn + satellites"
+     ]
+    }
+   }
+  },
+  {
+   "start": 21.5,
+   "end": 30.0,
+   "label": "03 / 06 · AI",
+   "src": "Bloomberg via MLQ.ai",
+   "headline": "AI video startup Higgsfield nears a *$15B valuation*",
+   "visual": {
+    "type": "funding",
+    "max": 24,
+    "bars": [
+     {
+      "label": "AUGUST",
+      "v": 5.4,
+      "val": "$5.4B"
+     },
+     {
+      "label": "NOW",
+      "v": 15,
+      "val": "~$15B"
+     }
+    ],
+    "badge": "≈ 3x in 4 months",
+    "badgeAt": 4.6,
+    "chips": [
+     "REPORTEDLY · round to top $1.5B"
+    ],
+    "chipAt": 6.2
+   }
+  },
+  {
+   "start": 30.0,
+   "end": 38.5,
+   "label": "04 / 06 · AI + APPS",
+   "src": "Bloomberg via MacRumors",
+   "headline": "Apple reportedly weighs an *App Store for AI agents*",
+   "visual": {
+    "type": "specs",
+    "emoji": "📲",
+    "big": "AI",
+    "chips": [
+     "Download an app → get its agent",
+     "Like iMessage extensions today",
+     "REPORTEDLY · internal talks"
+    ],
+    "chipAt": [
+     4.2,
+     5.4,
+     6.6
+    ]
+   }
+  },
+  {
+   "start": 38.5,
+   "end": 47.0,
+   "label": "05 / 06 · STARTUPS",
+   "src": "YourStory",
+   "headline": "Gen Z investing app Trackk just raised *$8 million*",
+   "visual": {
+    "type": "counter",
+    "emoji": "💸",
+    "from": 0,
+    "to": 8,
+    "prefix": "$",
+    "suffix": "M",
+    "chips": [
+     "Series A led by Z47",
+     "Lightspeed & Info Edge joined"
+    ],
+    "phase2": {
+     "at": 5.0,
+     "chips": [
+      "Samay Raina also invested",
+      "~90% of its users are Gen Z"
+     ]
+    }
+   }
+  },
+  {
+   "start": 47.0,
+   "end": 55.5,
+   "label": "06 / 06 · GADGETS",
+   "src": "Beebom",
+   "headline": "Motorola's Signature 27 launches in India on *9 December*",
+   "visual": {
+    "type": "counter",
+    "emoji": "📱",
+    "from": 0,
+    "to": 200,
+    "prefix": "",
+    "suffix": "MP",
+    "chips": [
+     "Periscope zoom (global model)",
+     "India launch: 9 December"
+    ],
+    "phase2": {
+     "at": 5.0,
+     "chips": [
+      "7,000mAh battery",
+      "On sale via Flipkart"
+     ]
+    }
+   }
+  },
+  {
+   "start": 55.5,
+   "end": 62.5,
+   "label": "YOUR TURN",
+   "src": "",
+   "headline": "Which story *surprised you* the most?",
+   "visual": {
+    "type": "outro"
+   }
+  }
+ ],
+ "captions": [
+  [
+   0.2,
+   "Six tech stories"
+  ],
+  [
+   1.2,
+   "you need today,"
+  ],
+  [
+   2.2,
+   "in 60 seconds."
+  ],
+  [
+   3.1,
+   "Let's go!"
+  ],
+  [
+   4.0,
+   "Number one."
+  ],
+  [
+   5.0,
+   "Tesla and SpaceX"
+  ],
+  [
+   6.0,
+   "called off"
+  ],
+  [
+   7.0,
+   "their merger talks"
+  ],
+  [
+   8.0,
+   "over valuation."
+  ],
+  [
+   9.0,
+   "It would've been"
+  ],
+  [
+   10.0,
+   "the biggest deal ever."
+  ],
+  [
+   11.0,
+   "Tesla shares"
+  ],
+  [
+   12.0,
+   "plunged ~10%."
+  ],
+  [
+   13.0,
+   "Number two."
+  ],
+  [
+   14.0,
+   "Blue Origin"
+  ],
+  [
+   15.0,
+   "raised over"
+  ],
+  [
+   16.0,
+   "$10 billion"
+  ],
+  [
+   17.0,
+   "at a $140B+"
+  ],
+  [
+   18.0,
+   "valuation."
+  ],
+  [
+   19.0,
+   "Amazon, Nvidia"
+  ],
+  [
+   20.0,
+   "and OpenAI joined in."
+  ],
+  [
+   21.5,
+   "Number three."
+  ],
+  [
+   22.5,
+   "AI video startup"
+  ],
+  [
+   23.5,
+   "Higgsfield"
+  ],
+  [
+   24.5,
+   "is reportedly nearing"
+  ],
+  [
+   25.5,
+   "a $15B valuation,"
+  ],
+  [
+   26.6,
+   "nearly triple"
+  ],
+  [
+   27.6,
+   "its August value"
+  ],
+  [
+   28.6,
+   "of $5.4 billion."
+  ],
+  [
+   30.0,
+   "Number four."
+  ],
+  [
+   31.0,
+   "Apple has reportedly"
+  ],
+  [
+   32.0,
+   "discussed an App Store"
+  ],
+  [
+   33.0,
+   "for AI agents."
+  ],
+  [
+   34.2,
+   "Download an app,"
+  ],
+  [
+   35.2,
+   "and its AI agent"
+  ],
+  [
+   36.2,
+   "could come with it."
+  ],
+  [
+   38.5,
+   "Number five."
+  ],
+  [
+   39.5,
+   "Indian investing app"
+  ],
+  [
+   40.5,
+   "Trackk raised"
+  ],
+  [
+   41.5,
+   "$8 million,"
+  ],
+  [
+   42.5,
+   "led by Z47."
+  ],
+  [
+   43.5,
+   "Even comedian"
+  ],
+  [
+   44.5,
+   "Samay Raina"
+  ],
+  [
+   45.5,
+   "invested!"
+  ],
+  [
+   47.0,
+   "And number six."
+  ],
+  [
+   48.0,
+   "Motorola's"
+  ],
+  [
+   49.0,
+   "Signature 27"
+  ],
+  [
+   50.0,
+   "launches in India"
+  ],
+  [
+   51.0,
+   "on December 9,"
+  ],
+  [
+   52.0,
+   "with a 200MP"
+  ],
+  [
+   53.0,
+   "periscope camera"
+  ],
+  [
+   54.0,
+   "and a 7,000mAh battery."
+  ],
+  [
+   55.5,
+   "Which one"
+  ],
+  [
+   56.4,
+   "surprised you"
+  ],
+  [
+   57.4,
+   "the most?"
+  ],
+  [
+   58.4,
+   "Comment below"
+  ],
+  [
+   59.4,
+   "and follow"
+  ],
+  [
+   60.2,
+   "@aaj__tech"
+  ],
+  [
+   61.0,
+   "for daily tech news!"
+  ],
+  [
+   61.9,
+   ""
+  ]
+ ]
+}
