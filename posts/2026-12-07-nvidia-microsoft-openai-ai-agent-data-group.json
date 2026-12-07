@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-07",
+  "time": "23:12",
+  "slot": "midnight",
+  "type": "post",
+  "category": "Big Tech",
+  "emoji": "🤝",
+  "headline": "Nvidia, Microsoft and OpenAI just formed an *AI agent* alliance",
+  "sub": "Notion is in too. The goal: switch AI agents without starting from zero.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Nvidia, Microsoft and OpenAI are forming a consortium to make it easier for people to move data between AI agents built by different companies, Bloomberg reported on 7 December. Productivity startup Notion is also part of the group.",
+        "The four companies are committing to expand support for new and existing standards that let agents share data and context. They have sent out a letter asking other companies to join, and software makers that stay outside the group can still make their agents compatible through an application programming interface (API), according to the report."
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "AI agents can now run for days or even months and build up a lot of data along the way: instructions, documents, skills and memories. Today, switching to a different agent often means handing the new one all of that context again.",
+        "Notion founder Ivan Zhao told Bloomberg that the company's agents passed a milestone last month: they now generate more data than its human users. Microsoft is likely to reach the same point by the end of the decade, the report said. Notion started the effort and brought in Microsoft, while Nvidia joined because it already works with Microsoft on an open model risk framework."
+      ],
+      "quote": "We care about what the agent reads and writes, specifically things like skills, memories, the plugins.",
+      "by": "Ivan Zhao, Notion (via Bloomberg)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "So far the report names just four members, and no timeline or specific new standard has been published. The group is also one of several efforts to set common rules for agents: OpenAI and four rivals agreed on a shared agent plugins standard in August, and Sierra announced its Personal Agent Protocol in October, TNW notes. Whether rivals sign the letter will decide how useful this one becomes."
+      ]
+    }
+  ],
+  "question": "Would you switch AI assistants more often if your *memory came with you*?",
+  "sources": [
+    {
+      "name": "Bloomberg — Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful (7 Dec 2026)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful"
+    },
+    {
+      "name": "TNW — Nvidia, OpenAI and Microsoft form an AI agent data group, Bloomberg reports (7 Dec 2026)",
+      "url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg"
+    }
+  ],
+  "carousel": {
+    "category": "Big Tech",
+    "date": "7 Dec 2026",
+    "emoji": "🤝",
+    "headline": "Nvidia, Microsoft and OpenAI just formed an *AI agent* alliance",
+    "sub": "Notion is in too. Switch agents without starting from zero",
+    "source": "Bloomberg",
+    "sources": "Bloomberg, TNW",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "A new *agent alliance*",
+        "points": [
+          "Nvidia, Microsoft, OpenAI and Notion form a group",
+          "Goal: let agents from different firms share data",
+          "A letter invites other companies to join",
+          "Non-members can plug in through an API"
+        ]
+      },
+      {
+        "type": "text",
+        "tag": "Why it matters",
+        "title": "No more *starting over*",
+        "body": "Agents now run for days or months and pile up skills, memories and documents. Switch to another agent and you often re-teach it everything. Notion says its agents already create more data than its human users."
+      },
+      {
+        "type": "quote",
+        "tag": "Notion's founder says",
+        "quote": "We care about what the agent reads and writes, specifically things like skills, memories, the plugins.",
+        "by": "Ivan Zhao, Notion (via Bloomberg)"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Big names, *few details*",
+        "body": "Only four members are named so far, with no timeline or new standard published yet. Rival efforts exist too: an agent plugins standard in August and Sierra's agent protocol in October.",
+        "red": true
+      }
+    ],
+    "question": "Would you switch AI apps if your *memory came with you*?"
+  },
+  "captions": {
+    "instagram": "Nvidia, Microsoft and OpenAI just formed an AI agent alliance 🤝\n\nAccording to Bloomberg, the three plus Notion are forming a group backing common standards so agents from different companies can pass data and context to each other. They've sent a letter inviting other firms to join.\n\nWhy it matters: AI agents now run for days or months and build up skills, memories and files. Switch agents today and you often have to teach the new one everything again. Notion says its agents already create more data than its human users.\n\nThe catch? Only four members are named so far, and there's no timeline yet.\n\nWould you switch AI apps if your memory came with you? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Bloomberg, TNW\n\n#AajTech #AIAgents #AI #Nvidia #Microsoft #OpenAI #Notion #AINews #TechNews #TechNewsIndia #ArtificialIntelligence #BigTech #FutureOfWork #Productivity",
+    "facebook": "Nvidia, Microsoft and OpenAI just formed an AI agent alliance 🤝\n\nAccording to Bloomberg, the three plus Notion are forming a consortium that backs common standards so agents from different companies can pass data and context to each other. They've sent a letter inviting other firms to join, and non-members can still connect through an API.\n\nAgents now run for days or months and build up skills, memories and files, so switching agents often means starting from zero. Notion says its agents already create more data than its human users. The catch: only four members are named so far, with no timeline yet.\n\nWould you switch AI apps if your memory came with you?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-07-nvidia-microsoft-openai-ai-agent-data-group.html",
+    "threads": "Nvidia, Microsoft and OpenAI just formed an AI agent alliance 🤝\n\nBloomberg reports they and Notion are backing common standards so you can switch agents without re-teaching them everything.\n\nWould you switch AI apps if your memory came with you?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-07-nvidia-microsoft-openai-ai-agent-data-group.html\n\n#AIAgents #AI",
+    "linkedin": "AI agents are getting a shared language for their data.\n\nNvidia, Microsoft, OpenAI and Notion are forming a consortium to expand support for standards that let agents from different vendors exchange data and context, Bloomberg reported on 7 December. Other companies have been invited to join, and non-members can connect through an API.\n\nFor builders and businesses, this is about lock-in: agents now run for days or months and accumulate skills, memories and plugins. Notion says its agents already generate more data than its human users. Portable agent context would make switching tools, and running several agents side by side, far less painful.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-07-nvidia-microsoft-openai-ai-agent-data-group.html\n\n#AIAgents #AI #Interoperability"
+  }
+}
