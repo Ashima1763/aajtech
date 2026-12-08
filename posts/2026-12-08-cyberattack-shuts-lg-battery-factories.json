@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-08",
+  "time": "13:00",
+  "slot": "1pm",
+  "type": "post",
+  "category": "Tech News",
+  "emoji": "🔋",
+  "headline": "A cyberattack just shut *all 15* of LG's battery factories worldwide",
+  "sub": "LG Energy Solution, a battery supplier to Tesla and GM, took its global systems offline. Some plants are back.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "LG Energy Solution, the South Korean company that makes EV batteries for carmakers including Tesla and General Motors, suspended production at its factories worldwide after detecting an \"external cyberattack\" early on Sunday, 6 December, the Associated Press reports, citing a regulatory filing.",
+        "The company said it pre-emptively shut down its global network systems. SBS News reports that all 15 plants were halted, including two at Ochang in South Korea, with others in the US, China and Poland."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*15*: LG Energy Solution plants halted worldwide",
+        "*7*: plants that had resumed by Monday after safety checks, per SBS News and Al Jazeera",
+        "*50 trillion won+*: investment that went into the 15 plants, per Seoul Economic Daily"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "LG Energy Solution supplies batteries to major carmakers, so a stoppage can ripple into car factories. It also shows how a single network breach can freeze physical production lines across several countries at once. LG CNS, the group's IT arm, separately detected a suspected intrusion into cloud systems used by some LG affiliates and shut them down."
+      ],
+      "quote": "We will make every effort to minimize the impact on our customers and business partners.",
+      "by": "LG Energy Solution (via AP)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "Nobody knows yet who was behind it. Seoul Economic Daily reports that industry sources suspect ransomware, but the company has not confirmed that. LG CNS said no leak of personal or customer data had been confirmed, and the remaining plants will restart in phases with no full timeline set."
+      ]
+    }
+  ],
+  "question": "Should factories keep *offline backups* so one hack can't stop everything?",
+  "sources": [
+    {"name": "AP via KCRA — LG Energy Solution halts global production after cyberattack (7 Dec 2026)", "url": "https://www.kcra.com/article/south-korea-lg-energy-solution-cyberattack/74625966"},
+    {"name": "Al Jazeera — South Korea's LG battery plants hit by cyberattack: What we know (7 Dec 2026)", "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know"},
+    {"name": "SBS News — LG Energy Solution plants shut down by cyber attack; 7 facilities resume operations (7 Dec 2026)", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008881541"},
+    {"name": "Seoul Economic Daily — LG Energy Solution halts all 15 plants after cyberattack (7 Dec 2026)", "url": "https://en.sedaily.com/economy/2026/12/07/lg-energy-solution-halts-all-15-plants-after-cyberattack"}
+  ],
+  "carousel": {
+    "category": "Tech News",
+    "date": "8 Dec 2026",
+    "emoji": "🔋",
+    "headline": "A cyberattack just shut *all 15* of LG's battery factories",
+    "sub": "LG Energy Solution makes EV batteries for Tesla and GM",
+    "source": "AP",
+    "sources": "AP, Al Jazeera, SBS News, Seoul Economic Daily",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "Factories *offline*",
+        "points": [
+          "LG Energy Solution detected an \"external cyberattack\" early on 6 Dec",
+          "It shut down its global network systems",
+          "All 15 plants paused, incl. South Korea, US, China, Poland",
+          "It supplies EV batteries to Tesla and GM"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "The *damage* so far",
+        "stats": [
+          ["15", "plants halted worldwide"],
+          ["7", "back online by Monday after safety checks"],
+          ["₩50T+", "invested in the 15 plants"]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "LG says",
+        "quote": "We will make every effort to minimize the impact on our customers and business partners.",
+        "by": "LG Energy Solution, to AP"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Who did it? *Unknown*",
+        "body": "The attacker hasn't been named. Industry sources reportedly suspect ransomware, but LG hasn't confirmed it. No customer data leak confirmed so far, and the other plants restart in phases.",
+        "red": true
+      }
+    ],
+    "question": "Should factories keep *offline backups* so one hack can't stop everything?"
+  },
+  "captions": {
+    "instagram": "One cyberattack just froze a battery giant's factories across the world 🔋⚠️\n\nLG Energy Solution, which makes EV batteries for Tesla and GM, detected an \"external cyberattack\" early on 6 December and shut down its global network systems, AP reports. All 15 of its plants, including sites in South Korea, the US, China and Poland, stopped production.\n\nBy Monday, 7 plants had restarted after safety checks. The rest will come back in phases.\n\nThe catch? Nobody knows who did it yet. Industry sources reportedly suspect ransomware, but LG hasn't confirmed it.\n\nShould factories keep offline backups so one hack can't stop everything? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: AP, Al Jazeera, SBS News, Seoul Economic Daily\n\n#AajTech #CyberSecurity #CyberAttack #LG #LGEnergySolution #EV #ElectricVehicles #Batteries #Tesla #Ransomware #TechNews #TechNewsIndia #InfoSec #Manufacturing",
+    "facebook": "One cyberattack just froze a battery giant's factories across the world 🔋\n\nLG Energy Solution, which makes EV batteries for Tesla and GM, detected an \"external cyberattack\" early on 6 December and shut down its global network systems, AP reports. All 15 of its plants, including sites in South Korea, the US, China and Poland, stopped production.\n\nBy Monday, 7 plants had restarted after safety checks, with the rest coming back in phases. Nobody knows who did it yet: industry sources reportedly suspect ransomware, but LG hasn't confirmed it.\n\nShould factories keep offline backups so one hack can't stop everything?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-08-cyberattack-shuts-lg-battery-factories.html",
+    "threads": "A cyberattack just paused all 15 of LG Energy Solution's battery factories worldwide 🔋\n\nThe EV battery maker for Tesla and GM shut its global systems after an attack on 6 Dec. 7 plants are back; the attacker is still unknown.\n\nShould factories keep offline backups?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-08-cyberattack-shuts-lg-battery-factories.html\n\n#CyberSecurity #EV",
+    "linkedin": "One network breach, 15 factories stopped.\n\nLG Energy Solution, a major EV battery supplier to Tesla and GM, halted production at all 15 of its plants worldwide after detecting an external cyberattack on 6 December (AP, SBS News). Seven plants restarted after safety checks; the rest are coming back in phases, and the attacker has not been identified.\n\nFor anyone running connected operations, this is the case for segmenting factory systems from corporate IT and rehearsing recovery before you need it.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-08-cyberattack-shuts-lg-battery-factories.html\n\n#CyberSecurity #Manufacturing #EV"
+  }
+}
