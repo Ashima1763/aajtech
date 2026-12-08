@@ -1,0 +1,402 @@
+{
+ "date": "8 Dec 2026",
+ "end": 75.7,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 5.3,
+   "label": "TECH NEWS IN 60s",
+   "src": "",
+   "headline": "6 tech stories you need *today* ⚡",
+   "visual": {
+    "type": "hook",
+    "emojis": [
+     "🛑",
+     "🕶️",
+     "🤖",
+     "🏦",
+     "🌀",
+     "📱"
+    ]
+   }
+  },
+  {
+   "start": 5.3,
+   "end": 18.0,
+   "label": "01 / 06 · AI",
+   "src": "Anything closure notice · TechCrunch",
+   "headline": "AI app builder Anything is *shutting down*",
+   "visual": {
+    "type": "counter",
+    "emoji": "🛑",
+    "from": 0,
+    "to": 100,
+    "prefix": "$",
+    "suffix": "M",
+    "chips": [
+     "Its valuation a year ago",
+     "Signups are closed"
+    ],
+    "phase2": {
+     "at": 7.4,
+     "chips": [
+      "Editor off: 11 December",
+      "Users pointed to Replit"
+     ]
+    }
+   }
+  },
+  {
+   "start": 18.0,
+   "end": 29.9,
+   "label": "02 / 06 · GADGETS + AI",
+   "src": "TalkAndroid · Wareable · iDevice",
+   "headline": "Google & Samsung's AI glasses go on sale *10 December*",
+   "visual": {
+    "type": "counter",
+    "emoji": "🕶️",
+    "from": 0,
+    "to": 395,
+    "prefix": "$",
+    "suffix": "",
+    "chips": [
+     "On sale 10 December",
+     "US & South Korea first"
+    ],
+    "phase2": {
+     "at": 9.0,
+     "chips": [
+      "No display · 12MP camera",
+      "Gemini AI · up to 9 hrs battery"
+     ]
+    }
+   }
+  },
+  {
+   "start": 29.9,
+   "end": 40.5,
+   "label": "03 / 06 · AI",
+   "src": "Tech Funding News · Tech Times",
+   "headline": "Meta's Muse AI agent is now *live in Europe*",
+   "visual": {
+    "type": "search",
+    "query": "plan my weekend trip",
+    "morphAt": 4.9,
+    "ticks": [
+     "Handles emails & trips",
+     "Asks before it sends or pays"
+    ],
+    "badge": "Live in the EU · free + paid plans"
+   }
+  },
+  {
+   "start": 40.5,
+   "end": 50.9,
+   "label": "04 / 06 · STARTUPS",
+   "src": "Entrackr",
+   "headline": "Indian fintech slice just raised *$100 million*",
+   "visual": {
+    "type": "funding",
+    "max": 700,
+    "bars": [
+     {
+      "label": "SEP",
+      "v": 450,
+      "val": "$450M"
+     },
+     {
+      "label": "NOW",
+      "v": 570,
+      "val": "$570M"
+     }
+    ],
+    "badge": "$100M round",
+    "badgeAt": 2.6,
+    "chips": [
+     "Led by Goodwater & Neo Group"
+    ],
+    "chipAt": 5.0
+   }
+  },
+  {
+   "start": 50.9,
+   "end": 60.8,
+   "label": "05 / 06 · INDIA BUSINESS",
+   "src": "Entrackr",
+   "headline": "Fan maker Atomberg's IPO opens *11 December*",
+   "visual": {
+    "type": "counter",
+    "emoji": "🌀",
+    "from": 0,
+    "to": 127,
+    "prefix": "₹",
+    "suffix": "",
+    "chips": [
+     "Price band ₹120–127",
+     "Opens 11 Dec · closes 15 Dec"
+    ],
+    "phase2": {
+     "at": 6.2,
+     "chips": [
+      "Issue size ₹1,329.56 Cr",
+      "Valued at ~₹6,969 Cr"
+     ]
+    }
+   }
+  },
+  {
+   "start": 60.8,
+   "end": 69.2,
+   "label": "06 / 06 · GADGETS",
+   "src": "Beebom",
+   "headline": "Lava Bold N4 5G launches in India on *9 December*",
+   "visual": {
+    "type": "specs",
+    "emoji": "📱",
+    "big": "5G",
+    "chips": [
+     "Launches 9 Dec on Amazon",
+     "6,000mAh battery",
+     "Expected under ₹20,000"
+    ],
+    "chipAt": [
+     2.4,
+     5.6,
+     6.4
+    ]
+   }
+  },
+  {
+   "start": 69.2,
+   "end": 75.7,
+   "label": "YOUR TURN",
+   "src": "",
+   "headline": "Which story *surprised you* the most?",
+   "visual": {
+    "type": "outro"
+   }
+  }
+ ],
+ "captions": [
+  [
+   0.33,
+   "Six tech stories"
+  ],
+  [
+   1.24,
+   "you need today,"
+  ],
+  [
+   2.1,
+   "in 60 seconds."
+  ],
+  [
+   3.87,
+   "Let's go!"
+  ],
+  [
+   5.44,
+   "Number one."
+  ],
+  [
+   6.95,
+   "Anything,"
+  ],
+  [
+   7.63,
+   "an AI app builder"
+  ],
+  [
+   8.76,
+   "once valued"
+  ],
+  [
+   9.56,
+   "at $100 million,"
+  ],
+  [
+   10.64,
+   "is shutting down."
+  ],
+  [
+   12.72,
+   "Its editor shuts off"
+  ],
+  [
+   14.08,
+   "December 11,"
+  ],
+  [
+   14.97,
+   "and it points users"
+  ],
+  [
+   16.28,
+   "to Replit."
+  ],
+  [
+   18.09,
+   "Number two."
+  ],
+  [
+   19.63,
+   "Google and Samsung's"
+  ],
+  [
+   21.35,
+   "Gemini smart glasses"
+  ],
+  [
+   23.08,
+   "go on sale"
+  ],
+  [
+   24.05,
+   "December 10,"
+  ],
+  [
+   25.18,
+   "from $395."
+  ],
+  [
+   27.03,
+   "No screen,"
+  ],
+  [
+   27.73,
+   "just a camera and AI."
+  ],
+  [
+   30.01,
+   "Number three."
+  ],
+  [
+   31.6,
+   "Meta's Muse AI agent"
+  ],
+  [
+   32.74,
+   "is now live"
+  ],
+  [
+   33.44,
+   "in Europe."
+  ],
+  [
+   34.95,
+   "It handles"
+  ],
+  [
+   35.82,
+   "emails and trips,"
+  ],
+  [
+   37.15,
+   "and asks before"
+  ],
+  [
+   38.35,
+   "it sends or pays."
+  ],
+  [
+   40.64,
+   "Number four."
+  ],
+  [
+   42.23,
+   "Indian fintech slice"
+  ],
+  [
+   43.86,
+   "raised $100 million"
+  ],
+  [
+   45.42,
+   "at a $570 million"
+  ],
+  [
+   46.84,
+   "valuation,"
+  ],
+  [
+   47.77,
+   "to build"
+  ],
+  [
+   48.55,
+   "an AI-native bank."
+  ],
+  [
+   51.02,
+   "Number five."
+  ],
+  [
+   52.64,
+   "Fan maker Atomberg's"
+  ],
+  [
+   54.78,
+   "IPO opens"
+  ],
+  [
+   55.89,
+   "December 11,"
+  ],
+  [
+   57.29,
+   "at ₹120 to ₹127"
+  ],
+  [
+   58.96,
+   "a share."
+  ],
+  [
+   60.95,
+   "And number six."
+  ],
+  [
+   62.62,
+   "Lava's Bold N4 5G"
+  ],
+  [
+   64.03,
+   "launches tomorrow"
+  ],
+  [
+   65.44,
+   "on Amazon,"
+  ],
+  [
+   66.36,
+   "with a 6,000mAh"
+  ],
+  [
+   67.62,
+   "battery."
+  ],
+  [
+   69.34,
+   "Which one"
+  ],
+  [
+   69.78,
+   "surprised you the most?"
+  ],
+  [
+   71.57,
+   "Comment below,"
+  ],
+  [
+   72.35,
+   "and follow Aaj Tech"
+  ],
+  [
+   73.37,
+   "for daily tech news!"
+  ],
+  [
+   74.6,
+   ""
+  ]
+ ]
+}
