@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-09",
+  "time": "13:00",
+  "slot": "1pm",
+  "type": "post",
+  "category": "AI News",
+  "emoji": "🪐",
+  "headline": "An AI just spotted a possible *dwarf planet* hidden in old telescope data",
+  "sub": "Anthropic says its Claude model found the object in under five hours for a Toronto PhD student.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Nolan Koblischke, an astrophysics PhD student at the University of Toronto who studies galaxies and had never hunted for a dwarf planet, asked Anthropic's Claude to search public telescope archives for large, distant objects, Anthropic said in a research post on 8 December.",
+        "Claude wrote its own \"shift-and-stack\" search software, picked a little-searched strip of sky along the Milky Way and checked up to 25,000 possible motion paths per patch of sky. In just under five hours it flagged an exceptionally bright new candidate, first seen in NASA TESS images from December 2019."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*700–900 km*: estimated width, roughly a third of Pluto's diameter",
+        "*~20th*: where it ranks by estimated size among known dwarf planets and candidates",
+        "*Nearly 2×*: Pluto's distance from the Sun, at the far end of its orbit"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "A researcher with no background in this kind of search used an AI model to sift years of public data and find something big that had been sitting there unnoticed. The object was then spotted again in older and newer images from TESS, the Zwicky Transient Facility, Pan-STARRS and Japan's Subaru telescope."
+      ],
+      "quote": "In just under five hours, Claude found an exceptionally bright new dwarf planet candidate.",
+      "by": "Anthropic research post"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "It is still a candidate, not a confirmed dwarf planet, and it is not the long-sought \"Planet Nine\". The account comes from Anthropic, Claude's maker. An MIT team led by Te Han found the same object independently in TESS images and calls it TESS TNO-2. Koblischke checked the result with specialists and reported it to the Minor Planet Center."
+      ]
+    }
+  ],
+  "question": "Would you trust AI to make the *next big discovery*?",
+  "sources": [
+    {"name": "Anthropic — Using Claude to find a new dwarf planet candidate in public telescope data (8 Dec 2026)", "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"}
+  ],
+  "carousel": {
+    "category": "AI News",
+    "date": "9 Dec 2026",
+    "emoji": "🪐",
+    "headline": "An AI just spotted a possible *dwarf planet* in old telescope data",
+    "sub": "Anthropic's Claude found it in under 5 hours",
+    "source": "Anthropic",
+    "sources": "Anthropic",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "AI goes *planet hunting*",
+        "points": [
+          "A Toronto PhD student asked Claude to search public telescope data",
+          "Claude wrote its own search software",
+          "It tested up to 25,000 motion paths per patch of sky",
+          "In under 5 hours, it flagged a bright new object"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "How *big* is it?",
+        "stats": [
+          ["700–900 km", "wide, about ⅓ of Pluto"],
+          ["~20th", "by size among known dwarf planets and candidates"],
+          ["~2×", "Pluto's distance from the Sun at its farthest"]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "Anthropic says",
+        "quote": "In just under five hours, Claude found an exceptionally bright new dwarf planet candidate.",
+        "by": "Anthropic research post"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Still a *candidate*",
+        "body": "It isn't a confirmed dwarf planet, and it isn't Planet Nine. The claim comes from Anthropic, Claude's maker. An MIT team found the same object on its own, and it has been reported to the Minor Planet Center.",
+        "red": true
+      }
+    ],
+    "question": "Would you trust AI to make the *next big discovery*?"
+  },
+  "captions": {
+    "instagram": "An AI just found a possible new dwarf planet hiding in old telescope data 🪐🤖\n\nA University of Toronto PhD student, who had never hunted for planets before, asked Anthropic's Claude to search public telescope archives. Claude wrote its own search software, tested up to 25,000 motion paths per patch of sky, and in just under five hours flagged a bright new object, Anthropic says.\n\nIt's estimated at 700–900 km wide, about a third of Pluto, and ranks around 20th by size among known dwarf planets and candidates.\n\nThe catch: it's still a candidate, not confirmed, and it's not Planet Nine. An MIT team found the same object independently.\n\nWould you trust AI to make the next big discovery? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Anthropic\n\n#AajTech #AI #ArtificialIntelligence #Claude #Anthropic #Space #Astronomy #DwarfPlanet #Pluto #NASA #Science #TechNews #TechNewsIndia #AINews",
+    "facebook": "An AI just found a possible new dwarf planet hiding in old telescope data 🪐\n\nA University of Toronto PhD student asked Anthropic's Claude to search public telescope archives. Claude wrote its own search software, tested up to 25,000 motion paths per patch of sky, and in just under five hours flagged a bright new object, Anthropic says. It's estimated at 700–900 km wide, about a third of Pluto.\n\nThe catch: it's still a candidate, not a confirmed dwarf planet, and it's not Planet Nine. An MIT team found the same object independently.\n\nWould you trust AI to make the next big discovery?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-09-claude-ai-finds-dwarf-planet-candidate.html",
+    "threads": "An AI just spotted a possible dwarf planet in old telescope data 🪐\n\nAnthropic says Claude wrote its own search code and found the 700–900 km object in under 5 hours for a Toronto PhD student. Still a candidate, not Planet Nine; MIT found it too.\n\nWould you trust AI with the next big discovery?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-09-claude-ai-finds-dwarf-planet-candidate.html\n\n#AI #Space",
+    "linkedin": "A non-specialist plus an AI model just turned up a possible dwarf planet in public data.\n\nAccording to Anthropic, a University of Toronto PhD student asked Claude to search public telescope archives. Claude wrote its own search software and, in under five hours, flagged a 700–900 km object beyond Neptune. An MIT team found the same object independently; it remains a candidate.\n\nFor builders and researchers, the takeaway is that open datasets still hide big findings, and AI agents are lowering the skill barrier to dig for them, with expert verification still essential.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-09-claude-ai-finds-dwarf-planet-candidate.html\n\n#AI #Astronomy #OpenData"
+  }
+}
