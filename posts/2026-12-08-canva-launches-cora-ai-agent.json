@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-08",
+  "time": "23:12",
+  "slot": "midnight",
+  "type": "post",
+  "category": "Apps",
+  "emoji": "🎨",
+  "headline": "Canva just launched *Cora*, an AI agent that designs whole projects for you",
+  "sub": "One agent replaces Canva's many AI helpers, and it's rolling out to free users too.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Canva on Tuesday, 8 December, launched Cora, a new AI assistant that can take on an entire project inside the Canva editor, from a presentation or website to a week of social posts. Everything it makes stays fully editable, so you can change any text, image or layout yourself.",
+        "Cora replaces the separate AI agents that earlier powered Canva AI with a single agent that works across the whole platform. Canva says it can pull context from your Brand Kit and connected apps such as Slack, Gmail and Zoom, and keep working in the background even after you close your laptop."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*Up to 95%*: how much Canva says the rebuild cut the cost of delivering its AI",
+        "*80 million+*: people who have used Canva's AI features, including two in three paid users, per TechCrunch",
+        "*3 tiers*: Standard, Premium and Ultra, to trade cost against how much reasoning you get",
+        "*8 months*: how long Canva has been building Cora, its head of AI products told TechCrunch"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Canva says usage tripled after its April AI update, and costs soared with it, forcing it to pause some AI features. Cora combines frontier reasoning models with Canva's own image and design models, which Canva says lets it offer the agent on Free and Pro plans instead of raising prices. It also lands as chatbots like ChatGPT, Gemini and Claude can now make posters and slides themselves."
+      ],
+      "quote": "We haven't delivered on making Canva AI work as well as possible",
+      "by": "Danny Wu, Canva (via TechCrunch)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "The launch follows Canva laying off 22% of its staff in November and cutting its growth projection for the year, TechCrunch reports. The rollout is gradual, so not everyone will see Cora on day one, and users who don't want AI can still switch it off with the controls Canva added in November."
+      ]
+    }
+  ],
+  "question": "Would you let an AI agent design your *next presentation*?",
+  "sources": [
+    {
+      "name": "Canva Newsroom — Meet Cora: your imagination has a new assistant (8 Dec 2026)",
+      "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+    },
+    {
+      "name": "TechCrunch — Canva launches Cora, a new AI assistant, after layoffs and slowing growth (8 Dec 2026)",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+    },
+    {
+      "name": "9to5Mac — Canva introduces Cora, its next-generation AI design agent (8 Dec 2026)",
+      "url": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/"
+    }
+  ],
+  "carousel": {
+    "category": "Apps",
+    "date": "8 Dec 2026",
+    "emoji": "🎨",
+    "headline": "Canva just launched *Cora* to design whole projects for you",
+    "sub": "One agent for decks, websites and posts, free users included",
+    "source": "Canva, TechCrunch",
+    "sources": "Canva, TechCrunch, 9to5Mac",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "Meet *Cora*",
+        "points": [
+          "Builds whole projects inside the Canva editor",
+          "Decks, websites, social posts, emails and more",
+          "Everything stays fully editable by you",
+          "Keeps working after you close your laptop"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "Cheaper AI, *more users*",
+        "stats": [
+          [
+            "95%",
+            "AI cost cut, up to (Canva)"
+          ],
+          [
+            "80M+",
+            "people used Canva AI"
+          ],
+          [
+            "3",
+            "tiers: Standard, Premium, Ultra"
+          ]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "Canva admits",
+        "quote": "We haven't delivered on making Canva AI work as well as possible",
+        "by": "Danny Wu, Canva (via TechCrunch)"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Launched after *big layoffs*",
+        "body": "Canva cut 22% of its staff in November and lowered its growth outlook, TechCrunch reports. ChatGPT, Gemini and Claude can now make posters and slides too. The rollout is gradual.",
+        "red": true
+      }
+    ],
+    "question": "Would you let AI design your *next presentation*?"
+  },
+  "captions": {
+    "instagram": "Canva just launched Cora, an AI agent that designs whole projects for you 🎨\n\nCora can build a presentation, website, email or a week of social posts inside the Canva editor, and everything stays fully editable. One agent now replaces Canva's separate AI helpers, and it can keep working after you close your laptop.\n\nCanva says the rebuild cut the cost of running its AI by up to 95%, which is why Cora is rolling out on Free and Pro plans too. More than 80 million people have already used Canva's AI features, per TechCrunch.\n\nThe catch? It comes after Canva laid off 22% of its staff in November, and ChatGPT, Gemini and Claude can now make posters and slides too.\n\nWould you let AI design your next presentation? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Canva, TechCrunch, 9to5Mac\n\n#AajTech #Canva #CanvaCora #AI #AIAgents #AITools #AINews #TechNews #TechNewsIndia #Design #GraphicDesign #ContentCreator #Productivity #ArtificialIntelligence",
+    "facebook": "Canva just launched Cora, an AI agent that designs whole projects for you 🎨\n\nCora can build a presentation, website, email or a week of social posts inside the Canva editor, and everything it makes stays fully editable. A single agent now replaces Canva's separate AI helpers, pulls context from your Brand Kit and apps like Slack and Gmail, and keeps working after you close your laptop.\n\nCanva says the rebuild cut the cost of delivering its AI by up to 95%, so Cora is rolling out on Free and Pro plans too. The catch: it follows Canva laying off 22% of its staff in November, TechCrunch reports, and chatbots like ChatGPT, Gemini and Claude can now make posters and slides as well.\n\nWould you let AI design your next presentation?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-08-canva-launches-cora-ai-agent.html",
+    "threads": "Canva just launched Cora, an AI agent that builds whole decks, websites and social posts in the editor, all still editable 🎨\n\nCanva says it cut its AI costs by up to 95%, so free users get it too.\n\nWould you let AI design your next presentation?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-08-canva-launches-cora-ai-agent.html\n\n#Canva #AI",
+    "linkedin": "Canva has rebuilt its AI from the ground up.\n\nOn 8 December it launched Cora, a single agent that replaces its earlier task-specific AI agents and can take a brief through to an editable presentation, website, campaign or set of social posts, using context from your Brand Kit and apps like Slack and Gmail.\n\nThe business story is cost: Canva says usage tripled after its April AI update and costs soared, and that combining frontier models with its own design models has cut the cost of delivering AI by up to 95%. That is what lets it offer Cora on Free and Pro plans. It comes after Canva laid off 22% of staff in November (TechCrunch), as general chatbots move into design.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-08-canva-launches-cora-ai-agent.html\n\n#AI #AIAgents #Design"
+  }
+}
