@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-13",
+  "time": "23:12",
+  "slot": "midnight",
+  "type": "post",
+  "category": "Big Tech",
+  "emoji": "✈️",
+  "headline": "A Microsoft cloud outage just grounded *nearly 300* IndiGo flights",
+  "sub": "Azure failed across 37 regions, and India's biggest airline felt it most.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "A failure in Microsoft's Azure cloud began at about 17:30 UTC on Sunday, 13 December (around 11 PM IST), and disrupted services in 37 Azure regions across six continents, according to Microsoft's status updates as reported by Business Today and Digital Trends.",
+        "In India the damage landed on IndiGo, the country's largest airline. By 11 am on Monday it had cancelled 297 flights, more than 13% of its daily operations, Hans India reported. Delhi, Mumbai and Chennai airports saw the most cancellations."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*297*: IndiGo flights cancelled by 11 am Monday (Hans India)",
+        "*12%*: share of IndiGo's scheduled flights cancelled, per the Civil Aviation Ministry",
+        "*37*: Azure regions hit, on six continents",
+        "*80%*: affected virtual machines back by about 7 AM IST Monday (Digital Trends)"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Microsoft traced the problem to its Host Agent (RDAgent) software and said it was not a cyberattack. IndiGo blamed the global Microsoft outage and offered affected passengers a full refund or a free move on the same route. The Civil Aviation Ministry said it was monitoring the situation round the clock."
+      ],
+      "quote": "We will ensure that IndiGo issues full refunds for cancelled flights as quickly as possible.",
+      "by": "Ministry of Civil Aviation (via Daily Jagran)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "Microsoft says nearly all affected machines have recovered, but the precise cause is still under investigation, and IndiGo's operations were expected to take time to stabilise. Days before the outage, the DGCA had asked airlines to report significant IT disruptions within two hours. Business Today counts this among several major Microsoft outages this year."
+      ]
+    }
+  ],
+  "question": "Should airlines depend on *one cloud* to fly?",
+  "sources": [
+    {
+      "name": "Business Today — IndiGo cancels flights, tweaks schedules as Microsoft Azure outage hits ops; offers full refunds (14 Dec 2026)",
+      "url": "https://www.businesstoday.in/india/story/indigo-cancels-flights-tweaks-schedules-as-microsoft-azure-outage-hits-ops-offers-full-refunds-572982-2026-12-14"
+    },
+    {
+      "name": "Business Today — Microsoft 365 to Azure Storage outages: Microsoft's biggest service disruptions of 2026 (14 Dec 2026)",
+      "url": "https://www.businesstoday.in/technology/news/story/microsoft-365-to-azure-storage-outages-a-look-at-microsofts-biggest-service-disruptions-of-2026-573140-2026-12-14"
+    },
+    {
+      "name": "Digital Trends — Microsoft's Azure cloud stumbled across six continents overnight, but it wasn't a cyberattack (13 Dec 2026)",
+      "url": "https://www.digitaltrends.com/computing/microsoft-azure-down-impacting-over-250-flights-and-multiple-services-in-over-37-regions/"
+    },
+    {
+      "name": "Hans India — Microsoft Azure outage: nearly 300 IndiGo flights cancelled (14 Dec 2026)",
+      "url": "https://www.thehansindia.com/news/national/microsoft-azure-outage-nearly-300-indigo-flights-cancelled-thousands-of-passengers-hit-1151432"
+    },
+    {
+      "name": "Daily Jagran — Microsoft Azure outage live: IndiGo flights cancelled, govt assures full refund (14 Dec 2026)",
+      "url": "https://www.thedailyjagran.com/india/news/microsoft-azure-outage-today-live-updates-azure-down-indigo-flights-cancelled-delhi-airport-flight-status-news-10339810"
+    }
+  ],
+  "carousel": {
+    "category": "Big Tech",
+    "date": "14 Dec 2026",
+    "emoji": "✈️",
+    "headline": "A Microsoft cloud outage just grounded *nearly 300* IndiGo flights",
+    "sub": "Azure failed in 37 regions. Microsoft says it wasn't a cyberattack",
+    "source": "Business Today, Hans India",
+    "sources": "Business Today, Digital Trends, Hans India, Daily Jagran",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "Azure *went down*",
+        "points": [
+          "Failure began ~11 PM IST on Sunday",
+          "37 Azure regions hit, on six continents",
+          "IndiGo cancelled flights all Monday morning",
+          "Microsoft: it was not a cyberattack"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "One glitch, *grounded*",
+        "stats": [
+          ["297", "IndiGo flights cut by 11 am"],
+          ["12%", "of its schedule (ministry)"],
+          ["37", "Azure regions hit"]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "Govt promises",
+        "quote": "We will ensure that IndiGo issues full refunds for cancelled flights as quickly as possible.",
+        "by": "Ministry of Civil Aviation (via Daily Jagran)"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "One cloud, *one weak spot*",
+        "body": "Microsoft blamed its Host Agent software, but the precise cause is still under investigation. IndiGo offered full refunds or a free reschedule. Days earlier, DGCA asked airlines to report IT outages within two hours.",
+        "red": true
+      }
+    ],
+    "question": "Should airlines depend on *one cloud* to fly?"
+  },
+  "captions": {
+    "instagram": "A Microsoft cloud outage just grounded nearly 300 IndiGo flights ✈️\n\nMicrosoft's Azure cloud started failing around 11 PM IST on Sunday and hit 37 regions on six continents. By 11 am Monday, IndiGo had cancelled 297 flights, more than 13% of its daily operations.\n\nMicrosoft traced it to its Host Agent software and says it was not a cyberattack. IndiGo is offering a full refund or a free reschedule on the same route, and the Civil Aviation Ministry says it will make sure refunds are paid quickly.\n\nThe catch? The precise cause is still under investigation, and one cloud glitch was enough to ground India's biggest airline.\n\nShould airlines depend on one cloud to fly? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Business Today, Digital Trends, Hans India, Daily Jagran\n\n#AajTech #Microsoft #Azure #AzureOutage #IndiGo #CloudComputing #TechNews #TechNewsIndia #Aviation #Flights #BigTech #CloudOutage #IndiaNews",
+    "facebook": "A Microsoft cloud outage just grounded nearly 300 IndiGo flights ✈️\n\nMicrosoft's Azure cloud began failing at about 17:30 UTC on Sunday (around 11 PM IST), disrupting 37 regions on six continents. By 11 am Monday, IndiGo had cancelled 297 flights, more than 13% of its daily operations, with Delhi, Mumbai and Chennai hit hardest.\n\nMicrosoft traced the problem to its Host Agent software and says it was not a cyberattack; most affected machines have recovered, but the precise cause is still under investigation. IndiGo is offering a full refund or a free reschedule on the same route, and the Civil Aviation Ministry says it will ensure refunds are issued quickly.\n\nShould airlines depend on one cloud to fly?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-13-microsoft-azure-outage-grounds-indigo-flights.html",
+    "threads": "A Microsoft Azure outage just grounded nearly 300 IndiGo flights ✈️\n\n37 cloud regions went down from ~11 PM IST Sunday. IndiGo is offering full refunds or a free reschedule. Microsoft says it wasn't a cyberattack.\n\nShould airlines depend on one cloud?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-13-microsoft-azure-outage-grounds-indigo-flights.html\n\n#Azure #IndiGo",
+    "linkedin": "One cloud failure, nearly 300 cancelled flights.\n\nA Microsoft Azure outage that began around 11 PM IST on 13 December hit 37 regions on six continents. By 11 am the next day, IndiGo had cancelled 297 flights, more than 13% of its daily schedule. Microsoft traced it to its Host Agent software and ruled out a cyberattack.\n\nFor builders and operators, it is a reminder that resilience planning has to cover your cloud provider, not just your own code. Days earlier the DGCA had asked airlines to report significant IT disruptions within two hours.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-13-microsoft-azure-outage-grounds-indigo-flights.html\n\n#CloudComputing #Resilience #Aviation"
+  }
+}
