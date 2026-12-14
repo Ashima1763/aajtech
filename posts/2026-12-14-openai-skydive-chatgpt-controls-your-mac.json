@@ -41,12 +41,30 @@
   ],
   "question": "Would you let AI *drive your laptop*?",
   "sources": [
-    {"name": "TechCrunch — OpenAI's Skydive offers high-speed voice-controlled computer use (14 Dec 2026)", "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"},
-    {"name": "VentureBeat — OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice (14 Dec 2026)", "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"},
-    {"name": "Engadget — ChatGPT can now use your computer while you tell it what to do (14 Dec 2026)", "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/"},
-    {"name": "Axios — OpenAI's Skydive could transform how we use computers (14 Dec 2026)", "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing"},
-    {"name": "The Decoder — OpenAI launches Skydive to let ChatGPT control computers via live video (14 Dec 2026)", "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"},
-    {"name": "OpenAI Developer Community — Meet Skydive: Use your computer at the speed of thought (14 Dec 2026)", "url": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315"}
+    {
+      "name": "TechCrunch — OpenAI's Skydive offers high-speed voice-controlled computer use (14 Dec 2026)",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    },
+    {
+      "name": "VentureBeat — OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice (14 Dec 2026)",
+      "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"
+    },
+    {
+      "name": "Engadget — ChatGPT can now use your computer while you tell it what to do (14 Dec 2026)",
+      "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/"
+    },
+    {
+      "name": "Axios — OpenAI's Skydive could transform how we use computers (14 Dec 2026)",
+      "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing"
+    },
+    {
+      "name": "The Decoder — OpenAI launches Skydive to let ChatGPT control computers via live video (14 Dec 2026)",
+      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
+    },
+    {
+      "name": "OpenAI Developer Community — Meet Skydive: Use your computer at the speed of thought (14 Dec 2026)",
+      "url": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315"
+    }
   ],
   "carousel": {
     "category": "AI News",
@@ -73,9 +91,18 @@
         "tag": "By the numbers",
         "title": "Built for *speed*",
         "stats": [
-          ["17x", "faster than ChatGPT's old computer use"],
-          ["2 min", "for benchmark tasks that took 11"],
-          ["26x", "in 'Fastest' mode, top Pro plan only"]
+          [
+            "17x",
+            "faster than ChatGPT's old computer use"
+          ],
+          [
+            "2 min",
+            "for benchmark tasks that took 11"
+          ],
+          [
+            "26x",
+            "in 'Fastest' mode, top Pro plan only"
+          ]
         ]
       },
       {
@@ -99,5 +126,6 @@
     "facebook": "You talk. ChatGPT clicks. 🪂\n\nOpenAI just launched Skydive in the ChatGPT Mac app. It watches your screen as a live video feed, listens to your voice, and clicks, types and scrolls for you. Move your mouse and you're back in charge.\n\nOpenAI says it's 17x faster than ChatGPT's old computer-use feature, and benchmark tasks that took 11 minutes now take about 2. It pauses before sending messages or deleting files.\n\nThe catch: Mac only, for Pro and Business Premium users (not Europe, the UK or Switzerland yet), and it uses up your allowance even while just listening.\n\nWould you let AI drive your laptop?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-14-openai-skydive-chatgpt-controls-your-mac.html",
     "threads": "OpenAI just launched Skydive: talk to ChatGPT and it clicks, types and scrolls on your Mac for you 🪂\n\nOpenAI says it's 17x faster than ChatGPT's old computer use. Pro & Business Premium only for now, not in Europe/UK yet.\n\nWould you let AI drive your laptop?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-14-openai-skydive-chatgpt-controls-your-mac.html\n\n#OpenAI #AI",
     "linkedin": "OpenAI has launched Skydive in the ChatGPT Mac app: it streams a live video of your screen and your voice to the model, then clicks, types and scrolls while you keep talking.\n\nOpenAI says it is 17x faster than ChatGPT's earlier computer-use feature, cutting benchmark tasks from 11 minutes to about 2. It pauses before sending messages or deleting files, and the user can take over by moving the mouse.\n\nFor builders: voice plus live screen understanding is becoming a real interface. If your product is used through a GUI, assume agents will be operating it, and design flows and confirmations with that in mind.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-14-openai-skydive-chatgpt-controls-your-mac.html\n\n#AI #OpenAI #FutureOfWork"
-  }
+  },
+  "instagram_url": "https://www.instagram.com/p/Dg8VJYAk0m2/"
 }
