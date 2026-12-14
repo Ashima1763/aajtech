@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-14",
+  "time": "13:00",
+  "slot": "1pm",
+  "type": "post",
+  "category": "AI News",
+  "emoji": "🌱",
+  "headline": "Anthropic's CEO just said we *don't know* how AI really works",
+  "sub": "On 60 Minutes, Dario Amodei compared building AI to growing a plant, and asked for guardrails.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Anthropic CEO Dario Amodei sat down with correspondent Ross Douthat for CBS's 60 Minutes, which aired on Sunday, 13 December. He told the show that today's AI systems are not engineered piece by piece like normal software, and that even their makers don't fully understand how they work.",
+        "He said rival tech leaders don't grasp how different the technology is, and called for \"common-sense guardrails\" and a \"circuit-breaker\", with a government agency setting the pace. Asked whether Anthropic has built any model too dangerous or unpredictable to release, he answered \"No\", Bloomberg Law reported."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*Under 1 in 10*: Amodei's view of the odds that AI kills everyone, though he says he doesn't think about risk in percentages",
+        "*6 weeks*: how long Anthropic delayed training its next model to buy time for security work, CBS reports",
+        "*\"Low\"*: Anthropic's own rating of catastrophic risk from AI acting against human intentions, up since August, per Bloomberg Law"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Amodei now runs one of the largest publicly traded firms after what CBS calls the largest IPO in history last month. When the head of a top AI lab says the technology is unpredictable, it adds weight to calls for rules, while he also insists the US must stay ahead of China and that AI can cure disease."
+      ],
+      "quote": "It's a little bit more like growing a plant than it is like designing a bridge.",
+      "by": "Dario Amodei, Anthropic CEO (via CBS News)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "Amodei draws scepticism from AI critics and pushback from rivals, CBS notes. Anthropic's own alignment science lead, Evan Hubinger, has put the chance that AI could kill all humans in the next decade above 10%, higher than Amodei's figure. And he doesn't want to halt progress: \"We don't need to stop the car,\" he said."
+      ]
+    }
+  ],
+  "question": "Should AI be *grown, not built?*",
+  "sources": [
+    {
+      "name": "CBS News — 9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview (13 Dec 2026)",
+      "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/"
+    },
+    {
+      "name": "CBS News — Dario Amodei: AI is \"more complex and unpredictable\" than other tech (10 Dec 2026)",
+      "url": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
+    },
+    {
+      "name": "Bloomberg Law — Anthropic CEO Says None of Its Models Too Dangerous to Release (14 Dec 2026)",
+      "url": "https://news.bloomberglaw.com/artificial-intelligence/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release"
+    }
+  ],
+  "carousel": {
+    "category": "AI News",
+    "date": "14 Dec 2026",
+    "emoji": "🌱",
+    "headline": "Anthropic's CEO just said we *don't know* how AI really works",
+    "sub": "Dario Amodei on 60 Minutes: AI is grown, not built",
+    "source": "CBS News, Bloomberg Law",
+    "sources": "CBS News, Bloomberg Law",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "AI's *plant problem*",
+        "points": [
+          "Dario Amodei spoke to CBS's 60 Minutes, aired Sunday",
+          "He said AI is grown more than designed",
+          "He wants guardrails and a government-run 'circuit-breaker'",
+          "He said no Anthropic model is too dangerous to release"
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "Amodei says",
+        "quote": "It's a little bit more like growing a plant than it is like designing a bridge.",
+        "by": "Dario Amodei, Anthropic CEO (via CBS News)"
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "How *risky* is AI?",
+        "stats": [
+          [
+            "< 1 in 10",
+            "his odds that AI kills everyone"
+          ],
+          [
+            "6 weeks",
+            "delay to train Anthropic's next model, for security"
+          ],
+          [
+            "\"Low\"",
+            "Anthropic's own catastrophic-risk rating, up since August"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Not everyone *agrees*",
+        "body": "Critics are sceptical and rivals push back. Anthropic's own alignment lead has put the odds of AI killing all humans within a decade above 10%, CBS notes. And Amodei won't hit pause: \"We don't need to stop the car.\"",
+        "red": true
+      }
+    ],
+    "question": "Should AI be *grown, not built?*"
+  },
+  "captions": {
+    "instagram": "\"It's a little bit more like growing a plant than it is like designing a bridge.\" 🌱🤖\n\nThat's how Anthropic CEO Dario Amodei described building AI on CBS's 60 Minutes on Sunday. His point: even the people making today's AI don't fully know how it works.\n\nHe called for \"common-sense guardrails\" and a government-run \"circuit-breaker\", put the odds of AI killing everyone at under 1 in 10, and said no Anthropic model is too dangerous to release. Anthropic also delayed training its next model by six weeks for security work.\n\nThe catch: critics are sceptical, and Anthropic's own alignment lead has put that risk above 10%. Amodei still says, \"We don't need to stop the car.\"\n\nWould you trust a technology its makers can't fully explain? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: CBS News, Bloomberg Law\n\n#AajTech #AI #ArtificialIntelligence #Anthropic #Claude #DarioAmodei #60Minutes #AISafety #AINews #TechNews #TechNewsIndia #FutureOfAI #GenAI",
+    "facebook": "\"It's a little bit more like growing a plant than it is like designing a bridge.\" 🌱\n\nThat's how Anthropic CEO Dario Amodei described building AI on CBS's 60 Minutes on Sunday. Even the people making today's AI don't fully know how it works, he said.\n\nHe called for \"common-sense guardrails\" and a government-run \"circuit-breaker\", put the odds of AI killing everyone at under 1 in 10, and said no Anthropic model is too dangerous to release.\n\nThe catch: critics are sceptical, and Anthropic's own alignment lead has put that risk above 10%.\n\nWould you trust a technology its makers can't fully explain?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-14-amodei-60-minutes-ai-like-growing-plant.html",
+    "threads": "Anthropic CEO Dario Amodei on 60 Minutes: building AI is more like growing a plant than designing a bridge 🌱\n\nHe wants guardrails and a government \"circuit-breaker\", but says no Anthropic model is too dangerous to release.\n\nWould you trust tech its makers can't fully explain?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-14-amodei-60-minutes-ai-like-growing-plant.html\n\n#AI #Anthropic",
+    "linkedin": "\"It's a little bit more like growing a plant than it is like designing a bridge.\" That's Anthropic CEO Dario Amodei on how AI is built, speaking to CBS's 60 Minutes.\n\nHe called for common-sense guardrails and a government-run circuit-breaker, said no Anthropic model is too dangerous to release, and noted Anthropic delayed training its next model by six weeks for security work.\n\nFor builders: if frontier labs say their systems are unpredictable, evaluation, monitoring and human oversight belong in every AI product roadmap, not just in policy debates.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-14-amodei-60-minutes-ai-like-growing-plant.html\n\n#AI #AISafety #Leadership"
+  }
+}
