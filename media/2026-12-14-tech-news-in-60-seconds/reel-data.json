@@ -1,0 +1,368 @@
+{
+ "date": "14 Dec 2026",
+ "end": 64.2,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 5.3,
+   "label": "TECH NEWS IN 60s",
+   "src": "",
+   "headline": "6 tech stories you need *today* ⚡",
+   "visual": {
+    "type": "hook",
+    "emojis": [
+     "☁️",
+     "🤖",
+     "🕹️",
+     "🧩",
+     "💬",
+     "📱"
+    ]
+   }
+  },
+  {
+   "start": 5.3,
+   "end": 14.8,
+   "label": "01 / 06 · BIG TECH",
+   "src": "Business Standard · Stocktwits",
+   "headline": "Microsoft's Azure outage hit *IndiGo check-ins*",
+   "visual": {
+    "type": "counter",
+    "emoji": "☁️",
+    "from": 0,
+    "to": 11,
+    "prefix": "",
+    "suffix": " hrs",
+    "chips": [
+     "Azure storage outage",
+     "13–14 Dec · fixed by 10am IST"
+    ],
+    "phase2": {
+     "at": 5.2,
+     "chips": [
+      "IndiGo Pune: boarding passes by hand",
+      "WhatsApp & Instagram also went down"
+     ]
+    }
+   }
+  },
+  {
+   "start": 14.8,
+   "end": 24.65,
+   "label": "02 / 06 · AI",
+   "src": "OpenAI · Fortune · VentureBeat",
+   "headline": "OpenAI just launched *GPT-6.3 Astra*",
+   "visual": {
+    "type": "search",
+    "query": "watch this video, sum it up",
+    "morphAt": 5.0,
+    "ticks": [
+     "Hears audio, watches video",
+     "Works on a task for 1+ day"
+    ],
+    "badge": "Plus, Pro & Business · API $8/$40"
+   }
+  },
+  {
+   "start": 24.65,
+   "end": 33.35,
+   "label": "03 / 06 · AI",
+   "src": "Tom's Hardware · Tracebit",
+   "headline": "Hackers' AI agents got *distracted by games*",
+   "visual": {
+    "type": "counter",
+    "emoji": "🕹️",
+    "from": 0,
+    "to": 2.5,
+    "dec": 1,
+    "prefix": "",
+    "suffix": "x",
+    "chips": [
+     "Tetris, Pong & Frogger traps",
+     "Hidden in AWS test attacks"
+    ],
+    "phase2": {
+     "at": 5.6,
+     "chips": [
+      "Attacks 2.5x slower",
+      "Success rate down 21%"
+     ]
+    }
+   }
+  },
+  {
+   "start": 33.35,
+   "end": 40.9,
+   "label": "04 / 06 · STARTUPS",
+   "src": "Entrackr",
+   "headline": "Indian toy maker Skillmatics raised *₹600 crore*",
+   "visual": {
+    "type": "counter",
+    "emoji": "🧩",
+    "from": 0,
+    "to": 600,
+    "prefix": "₹",
+    "suffix": " Cr",
+    "chips": [
+     "Screen-free games for kids",
+     "Asiana Fund & Sofina joined"
+    ],
+    "phase2": {
+     "at": 5.4,
+     "chips": [
+      "Led by Premji Invest",
+      "FY26 revenue ₹659 Cr (+34.5%)"
+     ]
+    }
+   }
+  },
+  {
+   "start": 40.9,
+   "end": 48.7,
+   "label": "05 / 06 · APPS",
+   "src": "iPhone in Canada · Tom's Hardware · TweakTown",
+   "headline": "Discord rebuilt its app in *Rust* to save memory",
+   "visual": {
+    "type": "counter",
+    "emoji": "💬",
+    "from": 0,
+    "to": 290,
+    "prefix": "",
+    "suffix": "MB",
+    "chips": [
+     "Codename: Phoenix",
+     "Replaces the Electron app"
+    ],
+    "phase2": {
+     "at": 5.9,
+     "chips": [
+      "Rolling out to Nitro first",
+      "RAM used by an early build"
+     ]
+    }
+   }
+  },
+  {
+   "start": 48.7,
+   "end": 57.75,
+   "label": "06 / 06 · GADGETS",
+   "src": "Beebom · 91mobiles",
+   "headline": "Vivo V80 FE launches in India on *17 December*",
+   "visual": {
+    "type": "counter",
+    "emoji": "📱",
+    "from": 0,
+    "to": 7000,
+    "prefix": "",
+    "suffix": "",
+    "chips": [
+     "mAh battery · 90W charging",
+     "Launches 17 Dec · Flipkart"
+    ],
+    "phase2": {
+     "at": 5.8,
+     "chips": [
+      "6.59\" 1.5K 120Hz AMOLED",
+      "Price not announced yet"
+     ]
+    }
+   }
+  },
+  {
+   "start": 57.75,
+   "end": 64.2,
+   "label": "YOUR TURN",
+   "src": "",
+   "headline": "Which story *surprised you* the most?",
+   "visual": {
+    "type": "outro"
+   }
+  }
+ ],
+ "captions": [
+  [
+   0.0,
+   "Six tech stories"
+  ],
+  [
+   0.97,
+   "you need today,"
+  ],
+  [
+   1.89,
+   "in 60 seconds."
+  ],
+  [
+   3.87,
+   "Let's go!"
+  ],
+  [
+   5.43,
+   "Number one."
+  ],
+  [
+   6.95,
+   "A Microsoft Azure outage"
+  ],
+  [
+   8.5,
+   "lasted about 11 hours,"
+  ],
+  [
+   10.18,
+   "and IndiGo staff in Pune"
+  ],
+  [
+   11.73,
+   "handed out boarding passes"
+  ],
+  [
+   13.4,
+   "by hand."
+  ],
+  [
+   14.89,
+   "Number two."
+  ],
+  [
+   16.43,
+   "OpenAI launched"
+  ],
+  [
+   17.36,
+   "GPT-6.3 Astra."
+  ],
+  [
+   19.89,
+   "It can hear audio,"
+  ],
+  [
+   20.89,
+   "watch video,"
+  ],
+  [
+   21.55,
+   "and work on one task"
+  ],
+  [
+   22.65,
+   "for more than a day."
+  ],
+  [
+   24.76,
+   "Number three."
+  ],
+  [
+   26.32,
+   "Hackers' AI agents"
+  ],
+  [
+   27.39,
+   "got distracted"
+  ],
+  [
+   28.22,
+   "by Tetris and Pong traps,"
+  ],
+  [
+   29.71,
+   "which made attacks"
+  ],
+  [
+   30.78,
+   "2.5x slower."
+  ],
+  [
+   33.44,
+   "Number four."
+  ],
+  [
+   35.02,
+   "Indian toy maker"
+  ],
+  [
+   36.03,
+   "Skillmatics raised"
+  ],
+  [
+   37.16,
+   "₹600 crore,"
+  ],
+  [
+   38.74,
+   "led by Premji Invest."
+  ],
+  [
+   41.02,
+   "Number five."
+  ],
+  [
+   42.62,
+   "Discord rebuilt its app"
+  ],
+  [
+   43.98,
+   "in Rust,"
+  ],
+  [
+   44.46,
+   "so it uses"
+  ],
+  [
+   45.05,
+   "far less memory."
+  ],
+  [
+   46.94,
+   "It's rolling out now."
+  ],
+  [
+   48.82,
+   "And number six."
+  ],
+  [
+   50.5,
+   "Vivo's V80 FE"
+  ],
+  [
+   51.36,
+   "launches in India"
+  ],
+  [
+   52.49,
+   "on December 17,"
+  ],
+  [
+   54.08,
+   "with a 7,000mAh"
+  ],
+  [
+   56.07,
+   "hour battery."
+  ],
+  [
+   57.86,
+   "Which one"
+  ],
+  [
+   58.26,
+   "surprised you the most?"
+  ],
+  [
+   60.09,
+   "Comment below,"
+  ],
+  [
+   60.85,
+   "and follow Aaj Tech"
+  ],
+  [
+   61.88,
+   "for daily tech news!"
+  ],
+  [
+   63.1,
+   ""
+  ]
+ ]
+}

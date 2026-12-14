@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-14",
+  "time": "19:05",
+  "slot": "7pm",
+  "type": "reel",
+  "category": "Tech News",
+  "emoji": "⚡",
+  "headline": "Tech news in 60 seconds: Azure outage hits *IndiGo check-ins*, OpenAI launches GPT-6.3 Astra",
+  "sub": "Six tech and startup stories from 11–14 December 2026, in one minute.",
+  "sections": [
+    {
+      "heading": "Today's six stories",
+      "paragraphs": [
+        "A Microsoft cloud outage forced IndiGo staff in Pune to write boarding passes by hand, OpenAI shipped a model that can watch video and keep working for more than a day, and hackers' AI agents turned out to be easy to distract with old arcade games. Plus: a ₹600 crore round for Indian toy maker Skillmatics, Discord's leaner Rust app, and the Vivo V80 FE's India launch date."
+      ]
+    }
+  ],
+  "items": [
+    {
+      "cat": "Big Tech",
+      "emoji": "☁️",
+      "headline": "Microsoft's Azure outage hit *IndiGo check-ins*",
+      "detail": "An Azure Storage failure ran from 10:50 pm IST on 13 December to 10 am on 14 December. IndiGo staff at Pune airport issued boarding passes by hand. Microsoft said it found no sign of a cyberattack. WhatsApp and Instagram also had outages, but no company has linked them to Azure."
+    },
+    {
+      "cat": "AI",
+      "emoji": "🤖",
+      "headline": "OpenAI just launched *GPT-6.3 Astra*",
+      "detail": "Released on 11 December for ChatGPT Plus, Pro, Business, Edu and Enterprise and in the API, at an unchanged $8/$40 per million tokens. It understands audio and video directly, and a new persistent mode can work on one request for hours, sometimes more than a day."
+    },
+    {
+      "cat": "AI",
+      "emoji": "🕹️",
+      "headline": "Hackers' AI agents got *distracted by games*",
+      "detail": "Security firm Tracebit hid Tetris, Pong and Frogger traps in simulated AWS attacks. AI hacking agents stopped to play: attacks took about 2.5x longer and succeeded 21% less often, Tom's Hardware reports."
+    },
+    {
+      "cat": "Startups",
+      "emoji": "🧩",
+      "headline": "Indian toy maker Skillmatics raised *₹600 crore*",
+      "detail": "Premji Invest led the round of new money and secondary shares, with Asiana Fund and Sofina, per Entrackr. The Mumbai maker of screen-free games had FY26 revenue of ₹659 crore, up 34.5%, and wants to grow in the US, India and the UK."
+    },
+    {
+      "cat": "Apps",
+      "emoji": "💬",
+      "headline": "Discord rebuilt its app in *Rust* to save memory",
+      "detail": "Codenamed Phoenix, the rebuilt app replaces the Electron desktop client and is rolling out to Nitro early-access users first. An early Windows build used about 290MB of RAM."
+    },
+    {
+      "cat": "Gadgets",
+      "emoji": "📱",
+      "headline": "Vivo V80 FE launches in India on *17 December*",
+      "detail": "Vivo has confirmed a 7,000mAh battery with 90W charging, a 6.59-inch 1.5K 120Hz AMOLED screen and 50MP cameras. It will sell on Flipkart; the price is not announced yet."
+    }
+  ],
+  "question": "Which story *surprised you* the most?",
+  "sources": [
+    {
+      "name": "Business Standard — Microsoft Azure outage, Meta apps down: what happened (14 Dec 2026)",
+      "url": "https://www.business-standard.com/technology/tech-news/microsoft-azure-outage-meta-apps-down-what-happened-what-s-working-now-126121400332_1.html"
+    },
+    {
+      "name": "Stocktwits via Yahoo Finance — Microsoft fixes Azure outage that disrupted Instagram, WhatsApp and flights in India (14 Dec 2026)",
+      "url": "https://finance.yahoo.com/technology/articles/microsoft-fixes-azure-outage-disrupted-091321997.html"
+    },
+    {
+      "name": "OpenAI — Introducing GPT-6.3 Astra (11 Dec 2026)",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "name": "Fortune — OpenAI launches a new flagship model, GPT-6.3 Astra (11 Dec 2026)",
+      "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+    },
+    {
+      "name": "VentureBeat — OpenAI launches GPT-6.3 Astra with native audio, video perception and 24-hour persistent mode (11 Dec 2026)",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    },
+    {
+      "name": "Tom's Hardware — AI hacking agents burn hours playing Tetris, Pong and Frogger traps (13 Dec 2026)",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent"
+    },
+    {
+      "name": "Entrackr — Premji Invest leads Rs 600 Cr investment in Skillmatics (14 Dec 2026)",
+      "url": "https://entrackr.com/news/premji-invest-leads-rs-600-cr-investment-in-skillmatics-12906797"
+    },
+    {
+      "name": "iPhone in Canada — Discord rebuilds its Mac and iPhone apps in Rust (11 Dec 2026)",
+      "url": "https://www.iphoneincanada.ca/2026/12/11/discord-rebuilds-its-mac-and-iphone-apps-in-rust-for-better-speed/"
+    },
+    {
+      "name": "Tom's Hardware — Discord rebuilt using Rust (11 Dec 2026)",
+      "url": "https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu"
+    },
+    {
+      "name": "TweakTown — Discord is replacing Electron with a native Rust desktop app (5 Nov 2026)",
+      "url": "https://www.tweaktown.com/news/114511/discord-is-replacing-electron-with-a-native-rust-desktop-app-early-windows-build-uses-just-290mb-of-ram/index.html"
+    },
+    {
+      "name": "Beebom — Vivo V80 FE India launch date set for December 17 (9 Dec 2026)",
+      "url": "https://gadgets.beebom.com/news/vivo-v80-fe-india-launch-date-key-specs-confirmed"
+    },
+    {
+      "name": "91mobiles — Vivo V80 FE India launch date officially revealed (10 Dec 2026)",
+      "url": "https://www.91mobiles.com/hub/vivo-v80-fe-india-launch-date/"
+    }
+  ],
+  "captions": {
+    "instagram": "6 tech stories you need today, in 60 seconds ⚡\n\n1️⃣ ☁️ Microsoft's Azure storage outage ran for about 11 hours; IndiGo staff in Pune issued boarding passes by hand\n2️⃣ 🤖 OpenAI launched GPT-6.3 Astra: it hears audio, watches video and can work on one task for more than a day\n3️⃣ 🕹️ Hackers' AI agents got distracted by Tetris, Pong and Frogger traps: attacks 2.5x slower, 21% less successful\n4️⃣ 🧩 Indian toy maker Skillmatics raised ₹600 crore, led by Premji Invest\n5️⃣ 💬 Discord rebuilt its app in Rust (codename Phoenix) to use far less memory; rolling out to Nitro first\n6️⃣ 📱 Vivo V80 FE launches in India on 17 Dec with a 7,000mAh battery and 90W charging\n\nWhich one surprised you the most? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Business Standard, Stocktwits, OpenAI, Fortune, VentureBeat, Tom's Hardware, Entrackr, iPhone in Canada, TweakTown, Beebom, 91mobiles\nVoiceover is AI-generated.\n\n#AajTech #TechNews #AINews #TechNewsIndia #Microsoft #Azure #IndiGo #OpenAI #GPT63Astra #Cybersecurity #Skillmatics #Discord #Vivo #IndianStartups",
+    "facebook": "6 tech stories you need today, in 60 seconds ⚡\n\n1. Microsoft's Azure storage outage ran for about 11 hours; IndiGo staff in Pune issued boarding passes by hand\n2. OpenAI launched GPT-6.3 Astra: it hears audio, watches video and can work on one task for more than a day\n3. Hackers' AI agents got distracted by Tetris, Pong and Frogger traps: attacks 2.5x slower, 21% less successful\n4. Indian toy maker Skillmatics raised ₹600 crore, led by Premji Invest\n5. Discord rebuilt its app in Rust (codename Phoenix) to use far less memory; rolling out to Nitro first\n6. Vivo V80 FE launches in India on 17 Dec with a 7,000mAh battery and 90W charging\n\nWhich one surprised you the most?\n\nVoiceover is AI-generated.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-14-tech-news-in-60-seconds.html",
+    "threads": "Tech news in 60 seconds ⚡\n\n1. Azure outage: IndiGo Pune issued boarding passes by hand\n2. OpenAI launched GPT-6.3 Astra\n3. AI hacking agents got distracted by Tetris traps\n4. Skillmatics raised ₹600 Cr\n5. Discord rebuilt its app in Rust\n6. Vivo V80 FE launches in India 17 Dec\n\nWhich surprised you most?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-14-tech-news-in-60-seconds.html\n\n#TechNews",
+    "linkedin": "Six tech and startup stories from the last few days, in brief:\n\n1. A Microsoft Azure Storage outage ran from 10:50 pm IST on 13 Dec to 10 am on 14 Dec; IndiGo staff in Pune issued boarding passes by hand. Microsoft found no sign of a cyberattack.\n2. OpenAI released GPT-6.3 Astra with native audio and video understanding and a persistent mode that can work on one request for hours, at an unchanged $8/$40 API price.\n3. Tracebit research: AI hacking agents in simulated AWS attacks stopped to play planted Tetris, Pong and Frogger games, making attacks ~2.5x slower and 21% less successful (Tom's Hardware).\n4. Premji Invest led a Rs 600 Cr investment in Skillmatics; FY26 revenue was Rs 659 Cr, up 34.5% (Entrackr).\n5. Discord is rolling out Phoenix, a Rust rebuild of its app that replaces the Electron client.\n6. Vivo V80 FE launches in India on 17 Dec with a 7,000mAh battery.\n\nFor builders: one cloud storage failure can ground airport check-ins. Resilience across regions and providers is a product feature.\n\nFull roundup: https://ashima1763.github.io/aajtech/articles/2026-12-14-tech-news-in-60-seconds.html\n\n#TechNews #ArtificialIntelligence #Startups"
+  },
+  "reel": {
+    "date": "14 Dec 2026",
+    "sources": "Business Standard, Stocktwits, OpenAI, Fortune, VentureBeat, Tom's Hardware, Entrackr, iPhone in Canada, TweakTown, Beebom, 91mobiles",
+    "items": [
+      {
+        "cat": "Big Tech",
+        "emoji": "☁️",
+        "headline": "Microsoft's Azure outage hit *IndiGo check-ins*",
+        "detail": "An Azure Storage failure ran from 10:50 pm IST on 13 December to 10 am on 14 December. IndiGo staff at Pune airport issued boarding passes by hand. Microsoft said it found no sign of a cyberattack. WhatsApp and Instagram also had outages, but no company has linked them to Azure."
+      },
+      {
+        "cat": "AI",
+        "emoji": "🤖",
+        "headline": "OpenAI just launched *GPT-6.3 Astra*",
+        "detail": "Released on 11 December for ChatGPT Plus, Pro, Business, Edu and Enterprise and in the API, at an unchanged $8/$40 per million tokens. It understands audio and video directly, and a new persistent mode can work on one request for hours, sometimes more than a day."
+      },
+      {
+        "cat": "AI",
+        "emoji": "🕹️",
+        "headline": "Hackers' AI agents got *distracted by games*",
+        "detail": "Security firm Tracebit hid Tetris, Pong and Frogger traps in simulated AWS attacks. AI hacking agents stopped to play: attacks took about 2.5x longer and succeeded 21% less often, Tom's Hardware reports."
+      },
+      {
+        "cat": "Startups",
+        "emoji": "🧩",
+        "headline": "Indian toy maker Skillmatics raised *₹600 crore*",
+        "detail": "Premji Invest led the round of new money and secondary shares, with Asiana Fund and Sofina, per Entrackr. The Mumbai maker of screen-free games had FY26 revenue of ₹659 crore, up 34.5%, and wants to grow in the US, India and the UK."
+      },
+      {
+        "cat": "Apps",
+        "emoji": "💬",
+        "headline": "Discord rebuilt its app in *Rust* to save memory",
+        "detail": "Codenamed Phoenix, the rebuilt app replaces the Electron desktop client and is rolling out to Nitro early-access users first. An early Windows build used about 290MB of RAM."
+      },
+      {
+        "cat": "Gadgets",
+        "emoji": "📱",
+        "headline": "Vivo V80 FE launches in India on *17 December*",
+        "detail": "Vivo has confirmed a 7,000mAh battery with 90W charging, a 6.59-inch 1.5K 120Hz AMOLED screen and 50MP cameras. It will sell on Flipkart; the price is not announced yet."
+      }
+    ]
+  }
+}
