@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-15",
+  "time": "13:00",
+  "slot": "1pm",
+  "type": "post",
+  "category": "Startups",
+  "emoji": "🔎",
+  "headline": "Perplexity just hit a *$35 billion* valuation with Nvidia's backing",
+  "sub": "CEO Aravind Srinivas says revenue grew 4.5x in a year.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "AI search company Perplexity says its latest funding round closed at a $35 billion valuation, with what CEO Aravind Srinivas called \"substantial backing\" from Nvidia. He shared the news on Monday, 14 December, in a year-end update posted on social media.",
+        "He did not say how much money was raised or name the other investors. Perplexity last raised $200 million at a $20 billion valuation in 2025, according to TechCrunch and SiliconANGLE."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*4.5x* revenue growth year on year, while cash burn fell 47%",
+        "*48%* of revenue now comes from businesses, including 52 of the Fortune 100",
+        "*1 quadrillion+* tokens processed this year, per Srinivas",
+        "*74%* of those tokens went to agent tasks in its Computer and Teammates products"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Perplexity is one of the best-known AI start-ups taking on Google in search, and it is shifting towards selling AI agents to companies. Nvidia already works closely with it: Perplexity uses Nvidia's Nemotron models, and was named a launch partner for Nemotron 4 this month, SiliconANGLE reports."
+      ],
+      "quote": "Revenue is up 4.5X YoY, and burn is down 47%.",
+      "by": "Aravind Srinivas, Perplexity (via SiliconANGLE)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "Every figure in the update is a percentage or a ratio, so there is no dollar revenue to measure the 4.5x against, and as a private company Perplexity publishes no audited accounts, The Next Web notes. It is also fighting Amazon's lawsuit over its shopping agent and a privacy class action over its Comet browser. Critics also call Nvidia's investments in AI companies circular, since that money is often spent on Nvidia chips."
+      ]
+    }
+  ],
+  "question": "Is Perplexity really worth *$35 billion*?",
+  "sources": [
+    {
+      "name": "TechCrunch — Perplexity raises at $35 billion valuation with participation from Nvidia (14 Dec 2026)",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    },
+    {
+      "name": "SiliconANGLE — Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation (14 Dec 2026)",
+      "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/"
+    },
+    {
+      "name": "The Next Web — Perplexity's valuation jumps to $35bn with Nvidia's backing, CEO says (14 Dec 2026)",
+      "url": "https://thenextweb.com/news/perplexity-35bn-valuation-nvidia-srinivas"
+    },
+    {
+      "name": "Investing.com — Perplexity CEO unveils $35B valuation, Nvidia backing in year-end business update (14 Dec 2026)",
+      "url": "https://in.investing.com/news/stock-market-news/perplexity-ceo-unveils-35b-valuation-nvidia-backing-in-yearend-business-update-5756933"
+    }
+  ],
+  "carousel": {
+    "category": "Startups",
+    "date": "15 Dec 2026",
+    "emoji": "🔎",
+    "headline": "Perplexity just hit a *$35 billion* valuation with Nvidia's backing",
+    "sub": "CEO Aravind Srinivas says revenue grew 4.5x in a year",
+    "source": "TechCrunch, SiliconANGLE",
+    "sources": "TechCrunch, SiliconANGLE, The Next Web",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "Nvidia *bets big*",
+        "points": [
+          "Perplexity's last round closed at $35B",
+          "Nvidia gave 'substantial backing'",
+          "Round size and other investors not shared",
+          "Up from $20B in 2025"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "A *4.5x* year",
+        "stats": [
+          ["4.5x", "revenue growth in a year"],
+          ["48%", "of revenue from businesses"],
+          ["52", "of the Fortune 100 are customers"]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "The CEO says",
+        "quote": "Revenue is up 4.5X YoY, and burn is down 47%.",
+        "by": "Aravind Srinivas, Perplexity (via SiliconANGLE)"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Only *percentages*",
+        "body": "No revenue in dollars, so 4.5x has no base, and as a private company Perplexity has no audited accounts. It also faces Amazon's lawsuit over its shopping agent, and critics call Nvidia's AI deals circular.",
+        "red": true
+      }
+    ],
+    "question": "Is Perplexity really worth *$35 billion*?"
+  },
+  "captions": {
+    "instagram": "Perplexity is now a $35 billion company 🔎💰\n\nCEO Aravind Srinivas says the AI search start-up's latest round closed at a $35 billion valuation, with \"substantial backing\" from Nvidia. He didn't share how much was raised. It was valued at $20 billion in 2025.\n\nHis year-end numbers: revenue up 4.5x in a year, cash burn down 47%, and 48% of revenue now from businesses, including 52 of the Fortune 100.\n\nThe catch: it's all percentages, with no revenue in dollars, and Perplexity is still fighting Amazon's lawsuit over its shopping agent.\n\nIs Perplexity really worth $35 billion? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: TechCrunch, SiliconANGLE, The Next Web\n\n#AajTech #Perplexity #AravindSrinivas #Nvidia #AI #AIStartups #StartupFunding #Unicorn #AISearch #AIAgents #TechNews #TechNewsIndia #ArtificialIntelligence #Startups",
+    "facebook": "Perplexity is now a $35 billion company 🔎\n\nCEO Aravind Srinivas says the AI search start-up's latest round closed at a $35 billion valuation, with \"substantial backing\" from Nvidia. He didn't share how much was raised. It was valued at $20 billion in 2025.\n\nHis year-end numbers: revenue up 4.5x in a year, cash burn down 47%, and 48% of revenue now from businesses, including 52 of the Fortune 100.\n\nThe catch: it's all percentages, with no revenue in dollars, and Perplexity is still fighting Amazon's lawsuit over its shopping agent.\n\nIs Perplexity really worth $35 billion?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-15-perplexity-35-billion-valuation-nvidia.html",
+    "threads": "Perplexity just hit a $35 billion valuation, with \"substantial backing\" from Nvidia 🔎\n\nCEO Aravind Srinivas says revenue grew 4.5x in a year and burn fell 47%. No dollar figures or round size, though.\n\nIs it really worth $35B?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-15-perplexity-35-billion-valuation-nvidia.html\n\n#Perplexity #AI",
+    "linkedin": "Perplexity says its latest round closed at a $35 billion valuation, with substantial backing from Nvidia, up from $20 billion in 2025.\n\nCEO Aravind Srinivas reports revenue up 4.5x year on year, burn down 47%, and 48% of revenue from enterprise customers, including 52 of the Fortune 100. He says 74% of the tokens it processed this year went to agent tasks.\n\nFor builders: the money in AI search is moving from consumer chat to enterprise agents. Note that only ratios were shared, with no dollar revenue or round size.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-15-perplexity-35-billion-valuation-nvidia.html\n\n#AI #Startups #Perplexity"
+  }
+}
