@@ -1,0 +1,9 @@
+{
+  "name": "aajtech-reel3d",
+  "private": true,
+  "type": "module",
+  "description": "Aaj Tech 3D reel renderer (Three.js in headless Chromium, deterministic frames)",
+  "dependencies": {
+    "three": "^0.170.0"
+  }
+}

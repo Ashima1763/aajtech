@@ -42,6 +42,12 @@ def nice_date(d: str) -> str:
     return datetime.strptime(d, "%Y-%m-%d").strftime("%-d %b %Y")
 
 
+def reel_label(p: dict) -> str:
+    if p.get("type") == "reel":
+        return "Tech you'll want to share" if p.get("format") == "launch" else "60-second roundup"
+    return p.get("category", "Tech News")
+
+
 def cover_image(slug: str) -> str:
     for name in ("slide-1.jpg", "cover.jpg"):
         if (ROOT / "media" / slug / name).exists():
@@ -96,7 +102,7 @@ def page(title: str, desc: str, url: str, body: str, root: str, kind: str = "web
 
 def card(p: dict, root: str, big: bool = False) -> str:
     cls = "card big" if big else "card"
-    label = "60-second roundup" if p.get("type") == "reel" else p.get("category", "Tech News")
+    label = reel_label(p)
     return (
         f'<a class="{cls}" href="{root}articles/{esc(p["slug"])}.html">'
         f'<span class="emoji" aria-hidden="true">{esc(p.get("emoji", "⚡"))}</span>'
@@ -150,10 +156,14 @@ def build_article(p: dict, posts: list[dict]) -> str:
     ig = p.get("instagram_url") or INSTAGRAM
     others = [q for q in posts if q["slug"] != p["slug"]][:3]
     more = "".join(card(q, root) for q in others)
-    label = "60-second roundup" if p.get("type") == "reel" else p.get("category", "Tech News")
+    label = reel_label(p)
     img = cover_image(p["slug"])
     hero = (f'<img class="heroimg" src="{root}{img}" alt="{esc(plain(p["headline"]))}" width="1080" height="1350">' if img
             else f'<div class="hero" aria-hidden="true"><span>{esc(p.get("emoji", "⚡"))}</span></div>')
+    reel = ROOT / "media" / p["slug"] / "reel.mp4"
+    if p.get("embed_reel") and reel.exists():
+        hero = (f'<video class="heroimg" src="{root}media/{esc(p["slug"])}/reel.mp4" poster="{root}{img}" controls playsinline '
+                f'preload="none" width="1080" height="1920" style="max-height:80vh;object-fit:contain;background:#0A0A14"></video>')
     body = f"""<article class="art">
 <div class="meta"><span class="pill">{esc(label)}</span><time datetime="{esc(p['date'])}">{nice_date(p['date'])}</time></div>
 <h1>{marks(p['headline'])}</h1>

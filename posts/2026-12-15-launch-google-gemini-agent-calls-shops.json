@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-15",
+  "time": "19:05",
+  "slot": "7pm",
+  "type": "reel",
+  "format": "launch",
+  "embed_reel": true,
+  "category": "AI News",
+  "emoji": "📞",
+  "headline": "Google's free AI will now *phone a shop* and book for you",
+  "sub": "The new Gemini agent runs errands across Gmail, Calendar and the web. Plus: iOS 27.3 and DeepSeek's computer-using model.",
+  "sections": [
+    {"heading": "What happened", "paragraphs": [
+      "On 14 December, Google launched the Gemini agent: a new Agent tab in the Gemini app that works as one continuous conversation thread. It connects to your Calendar, Gmail and Drive, can research and keep an eye on products, place orders, and call businesses to check if an item is in stock, get a price or book an appointment, then summarise the call, TechCrunch reports.",
+      "Reuters says it can also draft Gmail replies, compare prices and track deals, and that it is free for eligible users in the US, Canada, Australia and South Korea."
+    ]},
+    {"heading": "How it works", "points": [
+      "*One request* can start several tasks across Gmail, Calendar, Drive, Docs, Sheets and the web, and you can change direction while you talk",
+      "It *keeps working when your phone is locked* and sends you updates",
+      "It runs on Android, iOS, the web, macOS and Windows",
+      "Gemini Live, Google's voice mode, also gets background tasks in *70+ languages*"
+    ]},
+    {"heading": "Why it matters", "paragraphs": [
+      "AI assistants are moving from answering questions to running errands. Google is chasing Meta's Muse, which Reuters says can already shop, book travel, send emails and make payments for its users. TechCrunch's reviewer was less sure the line-up is easy to follow."
+    ], "quote": "Maybe Google should launch another agent to tell me what all these agents do.", "by": "Ivan Mehta, TechCrunch"},
+    {"heading": "The catch", "paragraphs": [
+      "India is not in the first wave. Google says more countries come early next year, and the phone-call feature works in the US for now, according to 9to5Google. Google also says you must approve actions such as sending a message or making a purchase before the agent does them."
+    ]},
+    {"heading": "Two more launches worth knowing", "points": [
+      "📱 *iOS 27.3 is out*: Siri can now do more inside Apple's own apps, such as unsubscribing you from mailing lists in Mail and closing duplicate tabs in Safari, and the Health app gets a redesign with a new Insights tab. Heavy Siri AI use now has a daily limit unless you pay for a bigger iCloud+ plan (MacRumors)",
+      "🧠 *DeepSeek V4.1-Flash-1214*: a free, open-weights update to DeepSeek's Flash model, released under the MIT licence, that adds desktop computer use, so it can operate a computer on its own. DeepSeek told Bloomberg it was trained on Nvidia chips and Huawei Ascend 950DT GPUs"
+    ]}
+  ],
+  "question": "Would you let an AI *make phone calls* for you?",
+  "sources": [
+    {"name": "TechCrunch — Google's new Gemini agent takes on Muse and Instinct (14 Dec 2026)", "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct"},
+    {"name": "Reuters via Arab News — Google launches Gemini AI assistant to handle emails and errands (15 Dec 2026)", "url": "https://www.arabnews.com/world/google-launches-gemini-ai-assistant-to-handle-emails-and-errands-3016492"},
+    {"name": "9to5Google via Techmeme — Gemini agent can make phone calls in the US and purchases with Google Pay (14 Dec 2026)", "url": "https://www.techmeme.com/river"},
+    {"name": "MacRumors — iOS 27.3: what's new (9 Dec 2026)", "url": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/"},
+    {"name": "TelecomTalk — Apple releases iOS 27.3 update: features to try (11 Dec 2026)", "url": "https://telecomtalk.info/apple-releases-ios27-3update-5features-to-try/1014945/"},
+    {"name": "AI Daily Digest — DeepSeek V4.1-Flash-1214 (15 Dec 2026)", "url": "https://github.com/diclogic/ai-daily-digest/issues/244"},
+    {"name": "Bloomberg via Techmeme — DeepSeek releases AI upgrade trained on Nvidia and Huawei chips (14 Dec 2026)", "url": "https://www.techmeme.com/river"}
+  ],
+  "captions": {
+    "instagram": "Google's free AI will now phone a shop and book for you 📞\n\nGoogle just launched the Gemini agent, a new Agent tab in the Gemini app.\nYou ask once. It checks your Gmail and Calendar, can call a business to check stock or book an appointment, and keeps working even when your phone is locked.\nWhy it matters: AI is moving from answering questions to running your errands.\nThe catch: it's free only in the US, Canada, Australia and South Korea, calls work only in the US, and India has to wait (Google says more countries early next year). It also asks your approval before sending messages or buying anything.\n\nAlso new:\n📱 iOS 27.3 is out: Siri can now unsubscribe you from mailing lists and close duplicate Safari tabs\n🧠 DeepSeek released a free, open AI model update that can operate a desktop computer\n\nWould you let an AI make phone calls for you? 👇 Send this to the friend who never picks up the phone.\n\nSources: TechCrunch, Reuters, 9to5Google, MacRumors, TelecomTalk, Bloomberg\nVoiceover is AI-generated.\nFollow @aaj__tech for the tech that matters\n\n#tech #ai #technews #aajtech #gemini #google #aiagents #ios",
+    "facebook": "Google's free AI will now phone a shop and book for you 📞\n\nGoogle just launched the Gemini agent, a new Agent tab in the Gemini app.\nYou ask once. It checks your Gmail and Calendar, can call a business to check stock or book an appointment, and keeps working even when your phone is locked.\nWhy it matters: AI is moving from answering questions to running your errands.\nThe catch: it's free only in the US, Canada, Australia and South Korea, calls work only in the US, and India has to wait (Google says more countries early next year). It also asks your approval before sending messages or buying anything.\n\nAlso new:\n📱 iOS 27.3 is out: Siri can now unsubscribe you from mailing lists and close duplicate Safari tabs\n🧠 DeepSeek released a free, open AI model update that can operate a desktop computer\n\nWould you let an AI make phone calls for you? Send this to the friend who never picks up the phone.\n\nSources: TechCrunch, Reuters, 9to5Google, MacRumors, TelecomTalk, Bloomberg\nVoiceover is AI-generated.\nFollow Aaj Tech for the tech that matters\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-15-launch-google-gemini-agent-calls-shops.html\n\n#tech #ai #technews #aajtech #gemini #google",
+    "threads": "Google's free AI will now phone a shop and book for you 📞\n\nThe new Gemini agent checks your Gmail and Calendar, calls businesses and keeps working with your phone locked. The catch: not in India yet.\n\nFull story + 2 more launches (iOS 27.3, DeepSeek):\nhttps://ashima1763.github.io/aajtech/articles/2026-12-15-launch-google-gemini-agent-calls-shops.html\n\n#AI",
+    "linkedin": "Google's free AI will now phone a shop and book an appointment for you.\n\nThe new Gemini agent, launched on 14 December, runs errands across Gmail, Calendar, Drive and the web, and keeps working while your phone is locked. It is free in the US, Canada, Australia and South Korea; India and other countries are due early next year.\n\nFull story, plus iOS 27.3 and DeepSeek's computer-using model:\nhttps://ashima1763.github.io/aajtech/articles/2026-12-15-launch-google-gemini-agent-calls-shops.html\n\n#AI #AIAgents #TechNews"
+  }
+}
