@@ -83,9 +83,18 @@
         "tag": "By the numbers",
         "title": "How it *unfolded*",
         "stats": [
-          ["23 Nov", "Meta's own Muse AI arrives for UK users"],
-          ["9 Dec", "CMA opens a competition probe"],
-          ["14 Dec", "Instinct AI says it loses WhatsApp access"]
+          [
+            "23 Nov",
+            "Meta's own Muse AI arrives for UK users"
+          ],
+          [
+            "9 Dec",
+            "CMA opens a competition probe"
+          ],
+          [
+            "14 Dec",
+            "Instinct AI says it loses WhatsApp access"
+          ]
         ]
       },
       {
@@ -109,5 +118,6 @@
     "facebook": "Meta wanted its own AI to rule WhatsApp. The UK just said: not so fast. 💬\n\nBritain's competition watchdog, the CMA, has ordered Meta to keep rival AI assistants running on WhatsApp, on the same terms as before, while it investigates whether Meta is shutting competitors out.\n\nMeta brought its Muse AI to UK users on 23 November, the CMA opened a probe on 9 December, and AI assistant Instinct said it had to stop serving users on WhatsApp after 14 December in most countries.\n\nThe catch: the order is temporary and UK-only, and no wrongdoing has been found yet. Meta says there's no reason for the CMA to intervene.\n\nWould you use a non-Meta AI inside WhatsApp?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-15-uk-orders-meta-keep-rival-ai-on-whatsapp.html",
     "threads": "The UK just ordered Meta to keep rival AI assistants on WhatsApp 💬\n\nThe CMA's interim order lasts while it probes whether Meta is shutting competitors out to favour its own Muse AI. UK-only, and no wrongdoing found yet.\n\nWould you use a non-Meta AI inside WhatsApp?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-15-uk-orders-meta-keep-rival-ai-on-whatsapp.html\n\n#WhatsApp #AI",
     "linkedin": "The UK's Competition and Markets Authority has imposed an interim order requiring Meta to keep rival AI agents operating on WhatsApp, on pre-investigation terms, while it investigates whether Meta is favouring its own Muse assistant.\n\nThe probe opened on 9 December, weeks after Muse reached UK users. Meta says there is no reason for the regulator to intervene in the WhatsApp Business API.\n\nFor builders: messaging apps are becoming distribution channels for AI agents, and platform access is now a regulatory question. If your agent depends on someone else's platform, plan for policy changes and keep more than one channel.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-15-uk-orders-meta-keep-rival-ai-on-whatsapp.html\n\n#AI #Competition #WhatsApp"
-  }
+  },
+  "instagram_url": "https://www.instagram.com/p/Dg-tUbEE1KD/"
 }
