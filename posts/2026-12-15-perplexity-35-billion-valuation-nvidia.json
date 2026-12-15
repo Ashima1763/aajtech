@@ -83,9 +83,18 @@
         "tag": "By the numbers",
         "title": "A *4.5x* year",
         "stats": [
-          ["4.5x", "revenue growth in a year"],
-          ["48%", "of revenue from businesses"],
-          ["52", "of the Fortune 100 are customers"]
+          [
+            "4.5x",
+            "revenue growth in a year"
+          ],
+          [
+            "48%",
+            "of revenue from businesses"
+          ],
+          [
+            "52",
+            "of the Fortune 100 are customers"
+          ]
         ]
       },
       {
@@ -109,5 +118,6 @@
     "facebook": "Perplexity is now a $35 billion company 🔎\n\nCEO Aravind Srinivas says the AI search start-up's latest round closed at a $35 billion valuation, with \"substantial backing\" from Nvidia. He didn't share how much was raised. It was valued at $20 billion in 2025.\n\nHis year-end numbers: revenue up 4.5x in a year, cash burn down 47%, and 48% of revenue now from businesses, including 52 of the Fortune 100.\n\nThe catch: it's all percentages, with no revenue in dollars, and Perplexity is still fighting Amazon's lawsuit over its shopping agent.\n\nIs Perplexity really worth $35 billion?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-15-perplexity-35-billion-valuation-nvidia.html",
     "threads": "Perplexity just hit a $35 billion valuation, with \"substantial backing\" from Nvidia 🔎\n\nCEO Aravind Srinivas says revenue grew 4.5x in a year and burn fell 47%. No dollar figures or round size, though.\n\nIs it really worth $35B?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-15-perplexity-35-billion-valuation-nvidia.html\n\n#Perplexity #AI",
     "linkedin": "Perplexity says its latest round closed at a $35 billion valuation, with substantial backing from Nvidia, up from $20 billion in 2025.\n\nCEO Aravind Srinivas reports revenue up 4.5x year on year, burn down 47%, and 48% of revenue from enterprise customers, including 52 of the Fortune 100. He says 74% of the tokens it processed this year went to agent tasks.\n\nFor builders: the money in AI search is moving from consumer chat to enterprise agents. Note that only ratios were shared, with no dollar revenue or round size.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-15-perplexity-35-billion-valuation-nvidia.html\n\n#AI #Startups #Perplexity"
-  }
+  },
+  "instagram_url": "https://www.instagram.com/p/Dg9jltCjrXw/"
 }
