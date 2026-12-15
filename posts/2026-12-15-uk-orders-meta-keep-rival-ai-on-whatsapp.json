@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-15",
+  "time": "23:12",
+  "slot": "midnight",
+  "type": "post",
+  "category": "Big Tech",
+  "emoji": "💬",
+  "headline": "The UK just ordered Meta to keep *rival AIs* on WhatsApp",
+  "sub": "Meta can't shut other AI assistants out of WhatsApp while regulators investigate.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Britain's competition watchdog, the CMA, imposed an interim order on Meta on Tuesday, 15 December. While its investigation runs, Meta must let AI agents from other companies keep operating on WhatsApp, on the same terms that applied before the probe began.",
+        "The CMA opened the competition-law investigation on 9 December, after Meta brought its own Muse assistant to UK users on 23 November and then moved to withdraw or bar WhatsApp access for several competing agents, including some that already had it."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*23 Nov*: Meta's Muse AI arrives for UK users, placed prominently in WhatsApp",
+        "*9 Dec*: the CMA opens its competition investigation",
+        "*14 Dec*: personal AI assistant Instinct says it has to stop serving users on WhatsApp outside Europe, Brazil and Turkey",
+        "*Up to 5*: personal AI agents users can link by API key, a feature TechCrunch says is limited to one chat and a few countries"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "WhatsApp is where billions of people already chat, so it is a powerful shop window for AI assistants. If only Meta's own AI can live there, rivals lose an easy way to reach users. The CMA says it acted fast to stop rivals being shut out before it decides whether Meta broke the law."
+      ],
+      "quote": "We have acted swiftly given Meta's imminent threat to remove rival AI agents from WhatsApp.",
+      "by": "Sarah Cardell, CMA (via DIGIT)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "The order is temporary and only covers the UK; no wrongdoing has been found yet. Meta told TechCrunch there is no reason for the CMA to intervene in the WhatsApp Business API, and argues people can get AI assistants through app stores, phones, websites and partnerships. Brazil is running its own probe into Meta's WhatsApp AI rules."
+      ]
+    }
+  ],
+  "question": "Would you use a *non-Meta AI* inside WhatsApp?",
+  "sources": [
+    {
+      "name": "TechCrunch — UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct (15 Dec 2026)",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct"
+    },
+    {
+      "name": "DIGIT — CMA Requires Meta to Allow Other AI Agents on WhatsApp in Interim Order (15 Dec 2026)",
+      "url": "https://www.digit.fyi/cma-requires-meta-to-allow-other-ai-agents-on-whatsapp-in-interim-order/"
+    },
+    {
+      "name": "ETV Bharat — CMA Orders Meta To Keep WhatsApp Open To Rival AI Agents (15 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/technology/cma-orders-meta-whatsapp-open-ai-agents-sarah-cardell-interim-measures-competition-law-ico-ec-enn26121503904"
+    },
+    {
+      "name": "Resultsense — CMA investigates Meta over rival AI agents on WhatsApp (10 Dec 2026)",
+      "url": "https://www.resultsense.com/news/2026-12-10-cma-meta-whatsapp-ai-agents-investigation/"
+    }
+  ],
+  "carousel": {
+    "category": "Big Tech",
+    "date": "16 Dec 2026",
+    "emoji": "💬",
+    "headline": "The UK just ordered Meta to keep *rival AIs* on WhatsApp",
+    "sub": "Meta can't shut other AI assistants out while regulators investigate",
+    "source": "TechCrunch, DIGIT",
+    "sources": "TechCrunch, DIGIT, ETV Bharat",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "Regulator *steps in*",
+        "points": [
+          "UK's CMA issued an interim order on 15 Dec",
+          "Meta must keep rival AI agents on WhatsApp",
+          "Same terms as before the probe began",
+          "Lasts until the investigation ends"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "How it *unfolded*",
+        "stats": [
+          ["23 Nov", "Meta's own Muse AI arrives for UK users"],
+          ["9 Dec", "CMA opens a competition probe"],
+          ["14 Dec", "Instinct AI says it loses WhatsApp access"]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "The CMA says",
+        "quote": "We have acted swiftly given Meta's imminent threat to remove rival AI agents from WhatsApp.",
+        "by": "Sarah Cardell, CMA (via DIGIT)"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "UK only, *for now*",
+        "body": "The order is temporary and covers the UK only; no wrongdoing has been found yet. Meta says there is no reason for the CMA to intervene and that people can get AI assistants elsewhere. Brazil is running its own probe.",
+        "red": true
+      }
+    ],
+    "question": "Would you use a *non-Meta AI* inside WhatsApp?"
+  },
+  "captions": {
+    "instagram": "Meta wanted its own AI to rule WhatsApp. The UK just said: not so fast. 💬⚖️\n\nBritain's competition watchdog, the CMA, has ordered Meta to keep rival AI assistants running on WhatsApp, on the same terms as before, while it investigates whether Meta is shutting competitors out.\n\nThe timeline: Meta brought its Muse AI to UK users on 23 Nov, the CMA opened a probe on 9 Dec, and AI assistant Instinct said it had to stop serving users on WhatsApp after 14 Dec in most countries.\n\nThe catch: the order is temporary and UK-only, and no wrongdoing has been found yet. Meta says there's no reason for the CMA to intervene.\n\nWould you use a non-Meta AI inside WhatsApp? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: TechCrunch, DIGIT, ETV Bharat\n\n#AajTech #WhatsApp #Meta #AI #AIAgents #Antitrust #CMA #BigTech #MetaAI #Chatbots #AINews #TechNews #TechNewsIndia #ArtificialIntelligence",
+    "facebook": "Meta wanted its own AI to rule WhatsApp. The UK just said: not so fast. 💬\n\nBritain's competition watchdog, the CMA, has ordered Meta to keep rival AI assistants running on WhatsApp, on the same terms as before, while it investigates whether Meta is shutting competitors out.\n\nMeta brought its Muse AI to UK users on 23 November, the CMA opened a probe on 9 December, and AI assistant Instinct said it had to stop serving users on WhatsApp after 14 December in most countries.\n\nThe catch: the order is temporary and UK-only, and no wrongdoing has been found yet. Meta says there's no reason for the CMA to intervene.\n\nWould you use a non-Meta AI inside WhatsApp?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-15-uk-orders-meta-keep-rival-ai-on-whatsapp.html",
+    "threads": "The UK just ordered Meta to keep rival AI assistants on WhatsApp 💬\n\nThe CMA's interim order lasts while it probes whether Meta is shutting competitors out to favour its own Muse AI. UK-only, and no wrongdoing found yet.\n\nWould you use a non-Meta AI inside WhatsApp?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-15-uk-orders-meta-keep-rival-ai-on-whatsapp.html\n\n#WhatsApp #AI",
+    "linkedin": "The UK's Competition and Markets Authority has imposed an interim order requiring Meta to keep rival AI agents operating on WhatsApp, on pre-investigation terms, while it investigates whether Meta is favouring its own Muse assistant.\n\nThe probe opened on 9 December, weeks after Muse reached UK users. Meta says there is no reason for the regulator to intervene in the WhatsApp Business API.\n\nFor builders: messaging apps are becoming distribution channels for AI agents, and platform access is now a regulatory question. If your agent depends on someone else's platform, plan for policy changes and keep more than one channel.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-15-uk-orders-meta-keep-rival-ai-on-whatsapp.html\n\n#AI #Competition #WhatsApp"
+  }
+}
