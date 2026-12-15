@@ -22,6 +22,18 @@ All slots publish automatically (no "go" needed) since 4 Dec 2026, see Step 3.
 
 Brand (v2, since 2 Dec 2026): dark cinematic style inspired by top AI news pages — near-black #07070C, glowing saffron/blue art, huge ALL-CAPS white headlines with saffron *keywords*, logo "aaj." + TECH, "SWIPE FOR MORE". English. Clear, punchy, factual. Audience: tech-curious Indians, 18–35. **Carousel slots go to Instagram as a normal carousel photo post (no audio)** — Ashima decided this on 2 Dec 2026; Instagram's website can't add music to photo posts and she does not want them turned into reels. Only the 7 PM slot is a reel (with the template's own music).
 
+
+## Reel voiceover speed (Ashima, 15 Dec 2026) — 7 PM launch reel and 7:30 PM curiosity reel
+
+Ashima: the voiceover is "a bit slow… increase it a little bit, not very much". For both reels, after you have `vo.mp3` (from Kokoro or the vidIQ backup), speed it up in the cloud **before** the silencedetect timing step, keeping the pitch:
+
+    ffmpeg -y -i vo.mp3 -filter:a "atempo=1.08" -ar 44100 vo-fast.mp3 && mv vo-fast.mp3 vo.mp3
+
+- 1.08 (about 8% faster) is the setting; never go above 1.10 unless she asks.
+- This is a cloud-side tempo change, not a Kokoro option: still send the text to her Mac with the default voice and speed, and never change `speak`/`watch.py` on her Mac.
+- Do all timing (scene starts, captions, end = voice length + ~0.8 s) on the sped-up file, and say "Voice sped up 8%" in script.json's note.
+- Scripts can stay up to ~1,000 characters; at this speed that is about 55–60 s.
+
 ---
 
 ## Step 1 — Research (cloud, before touching her computer)
