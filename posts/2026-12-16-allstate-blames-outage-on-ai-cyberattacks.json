@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-16",
+  "time": "13:00",
+  "slot": "1pm",
+  "type": "post",
+  "category": "Tech News",
+  "emoji": "🛡️",
+  "headline": "Allstate just blamed its big outage on *AI-driven cyberattacks*",
+  "sub": "The US insurance giant told regulators its systems were hit from 18 November.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Allstate, one of America's biggest insurers, has told the US Securities and Exchange Commission that the tech disruption it suffered in November was caused by what it \"now believes were artificial intelligence-driven cyberattacks\". The 8-K filing is dated 15 December 2026.",
+        "Starting on 18 November, the company spotted periods of suspicious activity in its systems. It took applications offline and suspended access to some systems, which disrupted customer service, support for its agents and new business sales. It brought in outside forensic experts and has told law enforcement."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*18 Nov* is when the suspicious activity began, per the filing",
+        "*27 days* passed before Allstate publicly linked it to AI attacks",
+        "*$500 to $15,000* in help per agent was reportedly offered to affected agencies, per TechCrunch's sources",
+        "*~$2,000* per agent was the reported average"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Insurers hold huge amounts of personal and financial data, and AI tools can help attackers probe systems faster. Allstate is not alone: TechCrunch notes that Athene, MetLife and Principal Financial have also been hit by cyberattacks recently. Allstate says customers would not lose coverage or pay late fees, and that it will make good any further losses."
+      ],
+      "quote": "the full scope, nature and impact of the incident are not yet known",
+      "by": "Allstate, SEC filing (15 Dec 2026)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "The filing does not explain how AI was used, who was behind the attacks, or whether any customer data was stolen. TechCrunch reports that customers were never clearly told whether their personal information was safe. Allstate says it does not expect a material hit to its finances."
+      ]
+    }
+  ],
+  "question": "Are *AI hackers* the biggest tech threat of 2027?",
+  "sources": [
+    {
+      "name": "Allstate — Form 8-K filed with the US SEC (15 Dec 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm"
+    },
+    {
+      "name": "TechCrunch — Allstate finally admits massive tech outage was caused by AI-driven cyberattacks (15 Dec 2026)",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    }
+  ],
+  "carousel": {
+    "category": "Tech News",
+    "date": "16 Dec 2026",
+    "emoji": "🛡️",
+    "headline": "Allstate just blamed its big outage on *AI-driven cyberattacks*",
+    "sub": "The US insurance giant told regulators in an SEC filing",
+    "source": "SEC filing, TechCrunch",
+    "sources": "Allstate 8-K (SEC), TechCrunch",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "Systems *taken offline*",
+        "points": [
+          "Suspicious activity began on 18 Nov",
+          "Apps taken offline, some systems suspended",
+          "Customer service and sales disrupted",
+          "Now blamed on AI-driven cyberattacks"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "A *27-day* wait",
+        "stats": [
+          [
+            "18 Nov",
+            "suspicious activity began"
+          ],
+          [
+            "27 days",
+            "until the SEC filing"
+          ],
+          [
+            "$15K",
+            "max help per agent, reportedly"
+          ]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "Allstate says",
+        "quote": "the full scope, nature and impact of the incident are not yet known",
+        "by": "Allstate, SEC filing"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Big *unanswered* questions",
+        "body": "The filing doesn't say how AI was used, who attacked, or whether customer data was stolen. Athene, MetLife and Principal Financial have also been hit recently, TechCrunch notes.",
+        "red": true
+      }
+    ],
+    "question": "Are *AI hackers* the biggest tech threat of 2027?"
+  },
+  "captions": {
+    "instagram": "AI-powered hackers just knocked a US insurance giant offline 🛡️⚠️\n\nAllstate told the US SEC on 15 December that the tech disruption it faced from 18 November was caused by what it \"now believes were artificial intelligence-driven cyberattacks\".\n\nIt took apps offline and suspended some systems, disrupting customer service, agent support and new sales. Agencies were reportedly offered $500 to $15,000 each in help.\n\nThe catch: the filing doesn't say how AI was used, who attacked, or whether customer data was stolen.\n\nAre AI hackers the biggest tech threat of 2027? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Allstate SEC filing, TechCrunch\n\n#AajTech #Allstate #CyberSecurity #CyberAttack #AI #AIHackers #ArtificialIntelligence #InfoSec #DataSecurity #Hacking #TechNews #TechNewsIndia #AINews",
+    "facebook": "AI-powered hackers just knocked a US insurance giant offline 🛡️\n\nAllstate told the US SEC on 15 December that the tech disruption it faced from 18 November was caused by what it \"now believes were artificial intelligence-driven cyberattacks\".\n\nIt took apps offline and suspended some systems, disrupting customer service, agent support and new sales. Agencies were reportedly offered $500 to $15,000 each in help.\n\nThe catch: the filing doesn't say how AI was used, who attacked, or whether customer data was stolen.\n\nAre AI hackers the biggest tech threat of 2027?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-16-allstate-blames-outage-on-ai-cyberattacks.html",
+    "threads": "AI hackers just knocked a US insurance giant offline 🛡️\n\nAllstate told the SEC that its November outage was caused by \"artificial intelligence-driven cyberattacks\". No word yet on who did it or whether data was stolen.\n\nAre AI hackers the biggest threat of 2027?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-16-allstate-blames-outage-on-ai-cyberattacks.html\n\n#CyberSecurity #AI",
+    "linkedin": "Allstate has told the US SEC that the disruption it faced from 18 November was caused by what it now believes were AI-driven cyberattacks. It took applications offline, disrupting customer service, agent support and new business sales.\n\nThe filing does not say how AI was used, who was behind it, or whether any data was taken. TechCrunch notes Athene, MetLife and Principal Financial have also been hit recently.\n\nFor builders and security teams: plan for attackers who move at machine speed, and for disclosure questions when they do.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-16-allstate-blames-outage-on-ai-cyberattacks.html\n\n#CyberSecurity #AI #RiskManagement"
+  }
+}
