@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-17",
+  "time": "13:00",
+  "slot": "1pm",
+  "type": "post",
+  "category": "Big Tech",
+  "emoji": "⚖️",
+  "headline": "Google just agreed to pay *$1 billion* over Gemini and kids",
+  "sub": "The record US children's privacy settlement also gives schools and parents an AI off switch.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Google has agreed to pay $1 billion to settle a US Federal Trade Commission (FTC) case over children's privacy, Fortune and Engadget reported on 16 December 2026, citing an FTC official who spoke to Reuters.",
+        "The FTC alleged that Google deceived users by opening its Gemini AI to children under 13 without first getting their parents' permission, and broke the rules of the Children's Online Privacy Protection Act (COPPA) on collecting kids' data. Google began offering Gemini to children with parent-supervised Family Link accounts in May 2025."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*$1 billion* is the largest settlement ever reached under COPPA, Fortune says",
+        "*$400 million* was TikTok's COPPA settlement with the US Justice Department in August 2026",
+        "*$170 million* was Google and YouTube's 2019 COPPA payout, a record at the time"
+      ]
+    },
+    {
+      "heading": "What changes",
+      "paragraphs": [
+        "Parents and schools will be able to switch students to a \"web search mode\" with no AI Overviews or AI Mode, and parents will be able to turn Gemini off, according to the FTC official. In a blog post, Google said K-12 school administrators globally can choose a version of Search without AI Overviews, AI Mode or Lens \"in the coming months\", and parents can do the same through Family Link."
+      ],
+      "quote": "we're giving schools and families more control.",
+      "by": "Google, blog post (via Engadget)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "The settlement details came from an unnamed FTC official rather than an on-the-record statement, and reports gave different dates for when it would be filed in court. The AI-free search for schools is only promised \"in the coming months\", and neither report says Google admitted wrongdoing."
+      ]
+    }
+  ],
+  "question": "Should schools switch *AI search* off for kids?",
+  "sources": [
+    {
+      "name": "Fortune — Google is paying $1 billion in the largest-ever children's privacy settlement (16 Dec 2026)",
+      "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+    },
+    {
+      "name": "Engadget — Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy (16 Dec 2026)",
+      "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/"
+    }
+  ],
+  "carousel": {
+    "category": "Big Tech",
+    "date": "17 Dec 2026",
+    "emoji": "⚖️",
+    "headline": "Google just agreed to pay *$1 billion* over Gemini and kids",
+    "sub": "A record US children's privacy settlement, plus an AI off switch",
+    "source": "Fortune, Engadget",
+    "sources": "Fortune, Engadget (via Reuters)",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "Gemini *opened to kids*",
+        "points": [
+          "FTC: Gemini reached under-13s without parents' OK",
+          "Alleged breach of US kids' privacy law COPPA",
+          "Google agreed to pay $1 billion to settle",
+          "Kids got Gemini via Family Link from May 2025"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "A *record* penalty",
+        "stats": [
+          ["$1B", "biggest COPPA settlement ever"],
+          ["$400M", "TikTok's deal, Aug 2026"],
+          ["$170M", "YouTube's 2019 record"]
+        ]
+      },
+      {
+        "type": "text",
+        "tag": "What changes",
+        "title": "An *AI off switch*",
+        "body": "Schools and parents can pick a Google Search with no AI Overviews or AI Mode, and parents can turn Gemini off. Google says K-12 schools globally get the option in the coming months."
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Not *instant*",
+        "body": "Details came from an unnamed FTC official, not an on-the-record statement. AI-free search is only promised \"in the coming months\", and reports don't say Google admitted wrongdoing.",
+        "red": true
+      }
+    ],
+    "question": "Should schools switch *AI search* off for kids?"
+  },
+  "captions": {
+    "instagram": "Google just agreed to pay $1 BILLION over Gemini and kids ⚖️👶\n\nThe US FTC alleged Google opened its Gemini AI to children under 13 without first getting their parents' permission, breaking US children's privacy law (COPPA). Fortune calls the $1 billion the largest COPPA settlement ever, beating TikTok's $400 million and YouTube's $170 million.\n\nWhat changes: parents and schools can switch to a Google Search with no AI Overviews or AI Mode, and parents can turn Gemini off. Google says K-12 schools globally get the option \"in the coming months\".\n\nThe catch: details came from an unnamed FTC official, and the AI-free search isn't here yet.\n\nShould schools switch AI search off for kids? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Fortune, Engadget (via Reuters)\n\n#AajTech #Google #Gemini #FTC #ChildPrivacy #COPPA #AI #AISearch #AIOverviews #Parenting #EdTech #BigTech #TechNews #TechNewsIndia #AINews",
+    "facebook": "Google just agreed to pay $1 billion over Gemini and kids ⚖️\n\nThe US FTC alleged Google opened its Gemini AI to children under 13 without first getting their parents' permission, breaking US children's privacy law (COPPA). Fortune calls the $1 billion the largest COPPA settlement ever, beating TikTok's $400 million and YouTube's $170 million.\n\nWhat changes: parents and schools can switch to a Google Search with no AI Overviews or AI Mode, and parents can turn Gemini off. Google says K-12 schools globally get the option \"in the coming months\".\n\nThe catch: details came from an unnamed FTC official, and the AI-free search isn't here yet.\n\nShould schools switch AI search off for kids?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-17-google-pays-1-billion-ftc-gemini-kids.html",
+    "threads": "Google just agreed to pay $1 billion over Gemini and kids ⚖️\n\nThe US FTC alleged Gemini reached under-13s without parents' OK. It's the biggest children's privacy settlement ever, and schools and parents get a Google Search with no AI.\n\nShould schools switch AI search off for kids?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-17-google-pays-1-billion-ftc-gemini-kids.html\n\n#Google #AI",
+    "linkedin": "Google has agreed to pay $1 billion to settle a US FTC case alleging it opened Gemini to children under 13 without parental consent. Fortune calls it the largest settlement ever under COPPA.\n\nThe remedy matters as much as the fine: schools and parents get a Google Search with no AI Overviews or AI Mode, and parents can switch Gemini off. Google says K-12 administrators globally get that option in the coming months.\n\nFor builders: age checks and an easy AI off switch are becoming product requirements, not nice-to-haves.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-17-google-pays-1-billion-ftc-gemini-kids.html\n\n#AI #Privacy #EdTech"
+  }
+}
