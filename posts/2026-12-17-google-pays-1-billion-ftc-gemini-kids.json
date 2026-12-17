@@ -74,9 +74,18 @@
         "tag": "By the numbers",
         "title": "A *record* penalty",
         "stats": [
-          ["$1B", "biggest COPPA settlement ever"],
-          ["$400M", "TikTok's deal, Aug 2026"],
-          ["$170M", "YouTube's 2019 record"]
+          [
+            "$1B",
+            "biggest COPPA settlement ever"
+          ],
+          [
+            "$400M",
+            "TikTok's deal, Aug 2026"
+          ],
+          [
+            "$170M",
+            "YouTube's 2019 record"
+          ]
         ]
       },
       {
@@ -100,5 +109,6 @@
     "facebook": "Google just agreed to pay $1 billion over Gemini and kids ⚖️\n\nThe US FTC alleged Google opened its Gemini AI to children under 13 without first getting their parents' permission, breaking US children's privacy law (COPPA). Fortune calls the $1 billion the largest COPPA settlement ever, beating TikTok's $400 million and YouTube's $170 million.\n\nWhat changes: parents and schools can switch to a Google Search with no AI Overviews or AI Mode, and parents can turn Gemini off. Google says K-12 schools globally get the option \"in the coming months\".\n\nThe catch: details came from an unnamed FTC official, and the AI-free search isn't here yet.\n\nShould schools switch AI search off for kids?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-17-google-pays-1-billion-ftc-gemini-kids.html",
     "threads": "Google just agreed to pay $1 billion over Gemini and kids ⚖️\n\nThe US FTC alleged Gemini reached under-13s without parents' OK. It's the biggest children's privacy settlement ever, and schools and parents get a Google Search with no AI.\n\nShould schools switch AI search off for kids?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-17-google-pays-1-billion-ftc-gemini-kids.html\n\n#Google #AI",
     "linkedin": "Google has agreed to pay $1 billion to settle a US FTC case alleging it opened Gemini to children under 13 without parental consent. Fortune calls it the largest settlement ever under COPPA.\n\nThe remedy matters as much as the fine: schools and parents get a Google Search with no AI Overviews or AI Mode, and parents can switch Gemini off. Google says K-12 administrators globally get that option in the coming months.\n\nFor builders: age checks and an easy AI off switch are becoming product requirements, not nice-to-haves.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-17-google-pays-1-billion-ftc-gemini-kids.html\n\n#AI #Privacy #EdTech"
-  }
+  },
+  "instagram_url": "https://www.instagram.com/p/DhCtxWVDkhp/"
 }
