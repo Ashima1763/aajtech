@@ -154,6 +154,66 @@ export const SCREENS = {
       x.fillStyle = '#7a7a90'; x.font = FONT(500, 26); x.fillText('Message', 70, h - 70);
     };
   },
+  // widgets: generic phone home screen (no real apps/logos); a prompt types out, then AI-built widgets assemble.
+  // o: {ask, askDur, widgets:[{kind:'meeting'|'countdown'|'score', at, ...text}], time}
+  widgets(o) {
+    const icons = ['#3b3b5c', '#5a3b2a', '#2a4a5a', '#4a2a4a', '#2a5a3b', '#5a5a2a', '#2a2a5a', '#5a2a2a'];
+    const build = (x, a, bx, by, bw, bh, drawInner) => {
+      if (a <= 0) return;
+      // outline traces first, then fill + content fade in
+      const tr = clamp(a / 0.45), fill = clamp((a - 0.35) / 0.65);
+      x.save(); x.globalAlpha = fill; x.fillStyle = 'rgba(28,28,48,0.92)'; rr(x, bx, by, bw, bh, 34); x.fill(); x.restore();
+      x.save(); x.strokeStyle = '#FF8A1F'; x.lineWidth = 5; x.setLineDash([(bw + bh) * 2 * tr, 9999]); rr(x, bx, by, bw, bh, 34); x.stroke(); x.restore();
+      if (fill > 0) { x.save(); x.globalAlpha = fill; drawInner(bx, by, bw, bh); x.restore(); }
+      if (a < 1) { // scan line while building
+        const sy = by + bh * clamp(a); x.fillStyle = 'rgba(255,214,10,0.55)'; x.fillRect(bx + 10, sy - 2, bw - 20, 4);
+      }
+    };
+    const W = {
+      meeting(x, b, bx, by, bw, bh) {
+        x.fillStyle = '#FF8A1F'; x.font = FONT(800, 24); x.fillText(b.top || 'NEXT MEETING', bx + 32, by + 56);
+        x.fillStyle = '#fff'; x.font = FONT(800, 44); x.fillText(b.title || 'Design review', bx + 32, by + 116);
+        x.fillStyle = '#b8b8cc'; x.font = FONT(500, 28); x.fillText(b.sub || '3:30 PM · in 25 min', bx + 32, by + 162);
+        x.fillStyle = '#FF8A1F'; rr(x, bx + bw - 190, by + bh - 96, 160, 66, 33); x.fill();
+        x.fillStyle = '#0a0a14'; x.font = FONT(800, 30); x.textAlign = 'center'; x.fillText(b.btn || 'Join', bx + bw - 110, by + bh - 52); x.textAlign = 'left';
+        x.fillStyle = '#9a9ab0'; x.font = FONT(500, 24); x.fillText(b.note || '📝 Notes ready', bx + 32, by + bh - 52);
+      },
+      countdown(x, b, bx, by, bw, bh) {
+        x.fillStyle = '#9a9ab0'; x.font = FONT(800, 22); x.fillText(b.top || 'LAUNCH IN', bx + 26, by + 50);
+        x.fillStyle = '#FFD60A'; x.font = FONT(900, 58); x.fillText(b.big || '4d 06h', bx + 26, by + 118);
+        (b.items || ['✓ Slides', '○ Demo video']).forEach((s, i) => { x.fillStyle = i ? '#9a9ab0' : '#fff'; x.font = FONT(600, 24); x.fillText(s, bx + 26, by + 168 + i * 36); });
+      },
+      score(x, b, bx, by, bw, bh) {
+        x.fillStyle = '#9a9ab0'; x.font = FONT(800, 22); x.fillText(b.top || 'PICKLEBALL', bx + 26, by + 50);
+        x.fillStyle = '#fff'; x.font = FONT(900, 72); x.fillText(b.big || '11–9', bx + 26, by + 136);
+        x.fillStyle = '#FF8A1F'; x.font = FONT(700, 24); x.fillText(b.sub || 'You lead 🏓', bx + 26, by + 186);
+      },
+    };
+    return (x, w, h, t) => {
+      const gr = x.createLinearGradient(0, 0, w, h); gr.addColorStop(0, '#1d1538'); gr.addColorStop(0.55, '#0e0e1c'); gr.addColorStop(1, '#2a160a'); x.fillStyle = gr; x.fillRect(0, 0, w, h);
+      x.fillStyle = 'rgba(255,138,31,0.10)'; x.beginPath(); x.arc(w * 0.85, h * 0.8, 260, 0, 7); x.fill();
+      x.fillStyle = '#fff'; x.font = FONT(700, 26); x.fillText(o.time || '9:41', 44, 60);
+      // prompt bubble
+      const ask = o.ask || '', ad = o.askDur || 1.6, n = Math.floor(clamp(t / ad) * ask.length);
+      const pa = 1 - clamp((t - ad - 1.2) / 0.5);
+      if (ask && pa > 0) {
+        x.globalAlpha = pa; x.font = FONT(600, 27);
+        x.fillStyle = 'rgba(255,255,255,0.12)'; rr(x, 30, 90, w - 60, 112, 30); x.fill();
+        x.fillStyle = '#FF8A1F'; x.beginPath(); x.arc(78, 146, 22, 0, 7); x.fill(); x.fillStyle = '#0a0a14'; x.font = FONT(900, 24); x.textAlign = 'center'; x.fillText('✦', 78, 155); x.textAlign = 'left';
+        x.fillStyle = '#fff'; x.font = FONT(600, 26);
+        const s = ask.slice(0, n), mid = s.length > 30 ? s.lastIndexOf(' ', 30) : -1;
+        if (mid > 0) { x.fillText(s.slice(0, mid), 116, 138); x.fillText(s.slice(mid + 1), 116, 174); } else x.fillText(s, 116, 156);
+        x.globalAlpha = 1;
+      }
+      const ws = o.widgets || [{ kind: 'meeting', at: 1.8 }, { kind: 'countdown', at: 3.0 }, { kind: 'score', at: 3.8 }];
+      const slots = [[30, 230, w - 60, 270], [30, 524, (w - 76) / 2, 260], [46 + (w - 76) / 2, 524, (w - 76) / 2, 260]];
+      ws.forEach((b, i) => { const s = slots[i]; if (!s) return; build(x, (t - (b.at ?? 1.8 + i)) / 0.9, ...s, (bx, by, bw, bh) => W[b.kind || 'meeting'](x, b, bx, by, bw, bh)); });
+      // generic app icons + dock
+      for (let i = 0; i < 8; i++) { const cx = 54 + (i % 4) * 116, cy = 820 + Math.floor(i / 4) * 120; x.fillStyle = icons[i]; rr(x, cx, cy, 84, 84, 22); x.fill(); x.fillStyle = 'rgba(255,255,255,0.18)'; x.beginPath(); x.arc(cx + 42, cy + 42, 18, 0, 7); x.fill(); }
+      x.fillStyle = 'rgba(255,255,255,0.10)'; rr(x, 24, h - 140, w - 48, 112, 40); x.fill();
+      for (let i = 0; i < 4; i++) { x.fillStyle = icons[7 - i]; rr(x, 56 + i * 116, h - 126, 84, 84, 22); x.fill(); }
+    };
+  },
   update(o) {
     return (x, w, h, t) => {
       x.fillStyle = '#0e0e18'; x.fillRect(0, 0, w, h);
@@ -162,7 +222,7 @@ export const SCREENS = {
       x.fillStyle = '#fff'; x.font = FONT(900, 92); x.fillText(o.version || '', 40, 230);
       x.fillStyle = 'rgba(255,255,255,0.12)'; rr(x, 40, 270, w - 80, 16, 8); x.fill();
       x.fillStyle = '#FF8A1F'; rr(x, 40, 270, (w - 80) * easeOut(p), 16, 8); x.fill();
-      x.fillStyle = '#9a9ab0'; x.font = FONT(600, 24); x.fillText(p < 1 ? 'Installing…' : 'Up to date', 40, 330);
+      x.fillStyle = '#9a9ab0'; x.font = FONT(600, 24); x.fillText(o.status != null ? o.status : (p < 1 ? 'Installing…' : 'Up to date'), 40, 330); // o.status overrides the install text
       (o.items || []).forEach((it, i) => {
         const a = clamp((t - 1.6 - i * 0.7) / 0.4); if (a <= 0) return;
         const y = 400 + i * 150; x.globalAlpha = a;
@@ -426,7 +486,7 @@ const BUILDERS = {
     let mesh = null, last = '';
     const make = (txt) => { if (txt === last) return; last = txt; if (mesh) { grp.remove(mesh); mesh.geometry.dispose(); }
       const g = new TextGeometry(txt, { font: kit.font, size: o.size || 1.1, depth: 0.35, curveSegments: 6, bevelEnabled: true, bevelThickness: 0.04, bevelSize: 0.025, bevelSegments: 3 }); g.center(); mesh = new THREE.Mesh(g, mat); grp.add(mesh); };
-    const sub = o.sub ? label(o.sub, { size: 50, dot: '#FF8A1F' }) : null; if (sub) { sub.position.set(0, 0.45, 0.8); scene.add(sub); }
+    const sub = o.sub ? label(o.sub, { size: 50, dot: '#FF8A1F', scale: o.subScale }) : null; /* subScale shrinks long subs */ if (sub) { sub.position.set(0, 0.45, 0.8); scene.add(sub); }
     return {
       scene, camera, illustration: false,
       update(lt, dur) {
