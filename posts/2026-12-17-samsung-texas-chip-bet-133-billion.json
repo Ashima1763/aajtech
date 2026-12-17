@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-17",
+  "time": "23:12",
+  "slot": "midnight",
+  "type": "post",
+  "category": "Tech News",
+  "emoji": "🏭",
+  "headline": "Samsung just raised its Texas chip bet to *$133 billion*",
+  "sub": "It plans three more fabs in Taylor for chips at 2 nanometres and below.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Samsung Electronics said on 16 December (17 December in Korea) that it will add $96 billion to its chipmaking plans in Texas, taking its total investment there from more than $37 billion to $133 billion, The Korea Times and CNBC reported.",
+        "About $75 billion of the new money goes into three additional chip factories (fabs) at its campus in Taylor, Texas. The rest pays for infrastructure for its ongoing US projects. The new fabs are meant to make logic chips at 2 nanometres and below, including base dies for high-bandwidth memory (HBM) used in AI hardware, plus advanced packaging."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*$133 billion* total Texas investment, up from over $37 billion",
+        "*$75 billion* for three new fabs in Taylor",
+        "*5 fabs* planned at Taylor once the new ones are added",
+        "*2027* target for mass production at Fab 1, which is already running; Fab 2 is aimed at 2030"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "The newest chips for phones, laptops and AI data centres are moving to 2nm-class processes, and the US wants more of them built at home. Samsung is racing rivals such as TSMC, which is also planning a big new Texas plant. Datacenter Dynamics notes that Tesla, which signed a $16.5 billion deal for its AI6 chip, is still the only publicly named customer for the Taylor site."
+      ],
+      "quote": "we are opening a new chapter to facilitate our U.S. customers to bring advanced technologies to market",
+      "by": "Jun Young-hyun, Samsung Electronics (via The Korea Times)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "No dates were given for the three new fabs, and even Fab 2 is not expected to start production until 2030. Samsung named no new customers. The Korea Times also links the timing to US tariff pressure on chip imports and to a US tax credit for chip factories that is set to expire at the end of this year."
+      ]
+    }
+  ],
+  "question": "Would you buy a phone with a *Made in USA* chip?",
+  "sources": [
+    {
+      "name": "The Korea Times — Samsung to add 3 more fabs in Texas, investment increases to $133 bil. (17 Dec 2026)",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil"
+    },
+    {
+      "name": "Datacenter Dynamics — Samsung to increase Texas investment to $133bn, add three more chip fabs to Taylor campus (17 Dec 2026)",
+      "url": "https://www.datacenterdynamics.com/en/news/samsung-to-increase-texas-investment-to-133bn-add-three-more-chip-fabs-to-taylor-campus/"
+    },
+    {
+      "name": "CNBC — Samsung ups Texas investment to $133 billion, will build three more chip fabs (16 Dec 2026)",
+      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+    }
+  ],
+  "carousel": {
+    "category": "Tech News",
+    "date": "17 Dec 2026",
+    "emoji": "🏭",
+    "headline": "Samsung just raised its Texas chip bet to *$133 billion*",
+    "sub": "Three more fabs planned for chips at 2nm and below",
+    "source": "The Korea Times",
+    "sources": "The Korea Times, CNBC, DCD",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "A *$96 billion* top-up",
+        "points": [
+          "Texas plan grows from $37B+ to $133B",
+          "Three more fabs at Taylor, Texas",
+          "Chips at 2nm and below, incl. AI memory parts",
+          "Plus advanced chip packaging"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "The *Taylor* plan",
+        "stats": [
+          [
+            "$75B",
+            "for the three new fabs"
+          ],
+          [
+            "5",
+            "fabs planned at Taylor in total"
+          ],
+          [
+            "2027",
+            "mass-production target at Fab 1"
+          ]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "Samsung says",
+        "quote": "we are opening a new chapter to facilitate our U.S. customers to bring advanced technologies to market",
+        "by": "Jun Young-hyun, Samsung Electronics"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "A *long* wait",
+        "body": "No dates for the three new fabs, and Fab 2 is only aimed at 2030. No new customers were named; Tesla is still the only public one. The timing also ties in with US tariff pressure and an expiring tax credit.",
+        "red": true
+      }
+    ],
+    "question": "Would you buy a phone with a *Made in USA* chip?"
+  },
+  "captions": {
+    "instagram": "Samsung just went all in on American chips 🏭\n\nSamsung says it will add $96 billion to its Texas plans, taking its total investment there from over $37 billion to $133 billion (The Korea Times, CNBC).\n\nAbout $75 billion goes into three more chip factories at Taylor, Texas, built for chips at 2 nanometres and below, including parts for AI memory. Fab 1 is running, with mass production targeted for 2027.\n\nThe catch: no dates for the new fabs, Fab 2 is aimed at 2030, and Tesla is still the only publicly named customer.\n\nWould you buy a phone with a Made in USA chip? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: The Korea Times, CNBC, Datacenter Dynamics\n\n#AajTech #Samsung #Semiconductors #Chips #2nm #ChipWar #Texas #AIChips #TechNews #TechNewsIndia #Foundry #Tech #Technology #BigTech",
+    "facebook": "Samsung just went all in on American chips 🏭\n\nSamsung says it will add $96 billion to its Texas plans, taking its total investment there from over $37 billion to $133 billion (The Korea Times, CNBC).\n\nAbout $75 billion goes into three more chip factories at Taylor, Texas, built for chips at 2 nanometres and below, including parts for AI memory. Fab 1 is running, with mass production targeted for 2027.\n\nThe catch: no dates for the new fabs, Fab 2 is aimed at 2030, and Tesla is still the only publicly named customer.\n\nWould you buy a phone with a Made in USA chip?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-17-samsung-texas-chip-bet-133-billion.html",
+    "threads": "Samsung is raising its Texas chip investment from $37B+ to $133B 🏭\n\nThree more fabs at Taylor will make chips at 2nm and below. No dates for them yet, and Tesla is still the only named customer.\n\nWould you buy a phone with a Made in USA chip?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-17-samsung-texas-chip-bet-133-billion.html\n\n#Samsung #Chips",
+    "linkedin": "Samsung Electronics is adding $96 billion to its Texas plans, taking its total investment there from over $37 billion to $133 billion (The Korea Times, CNBC).\n\nAbout $75 billion funds three more fabs at Taylor for logic chips at 2nm and below, including HBM base dies and advanced packaging. Fab 1 targets mass production in 2027; Fab 2 is aimed at 2030.\n\nFor builders and buyers of AI hardware: more leading-edge capacity outside Taiwan could ease supply risk, but no dates or new customers were given for the new fabs.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-17-samsung-texas-chip-bet-133-billion.html\n\n#Semiconductors #Samsung #AI"
+  }
+}
