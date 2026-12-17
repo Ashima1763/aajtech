@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-16",
+  "time": "23:12",
+  "slot": "midnight",
+  "type": "post",
+  "category": "Startups",
+  "emoji": "🦾",
+  "headline": "Robot-brain startup Physical Intelligence just hit a *$20.6 billion* valuation",
+  "sub": "It reportedly raised over $1.5 billion and launched Pi 1, a model for long robot tasks.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Physical Intelligence, a start-up building AI \"brains\" that let robots handle real-world chores, has raised more than $1.5 billion at a $20.6 billion valuation, Reuters and Forbes reported on Wednesday, 16 December, citing a person familiar with the matter. The round was led by existing investors Avenir and Lux Capital.",
+        "On the same day it launched Pi 1, a new 8-billion-parameter model that controls robots through long, multi-step jobs such as unpacking groceries, cooking, doing laundry and wiring electrical parts."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*$20.6 billion* valuation, up from $11.5 billion earlier this year, per Forbes",
+        "*$2 billion+* raised before this round, from backers including Jeff Bezos, Thrive Capital and CapitalG",
+        "*Nearly 7 minutes* of continuous work per task for Pi 1, versus 39 seconds for its model from eight months earlier, the company says",
+        "*10,000+ trials* across more than 300 different instructions were used to test it, per Reuters"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Founded in 2024 by researchers from Google DeepMind, Stanford and UC Berkeley, Physical Intelligence is betting that one general AI model can run many kinds of robots, instead of each machine being programmed for a single job. The company says Pi 1 can even control robots it never saw in training, and it is opening an API to partners through a beta programme."
+      ],
+      "quote": "Introducing π₁: an action-native multi-modal model that follows complex prompts with dexterity and precision!",
+      "by": "Physical Intelligence, on X (via SiliconANGLE)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "The funding figures come from an unnamed source, and the company has not shared revenue or named any paying customers. Forbes and SiliconANGLE both note that it is still focused mainly on research rather than selling products, and the performance numbers for Pi 1 are its own claims, not independent tests."
+      ]
+    }
+  ],
+  "question": "Would you trust a *robot* to cook your dinner?",
+  "sources": [
+    {
+      "name": "Reuters (via WTAQ) — Physical Intelligence launches new model after raising $1.5 billion in new round, source says (16 Dec 2026)",
+      "url": "https://wtaq.com/2026/12/16/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round-source-says/"
+    },
+    {
+      "name": "Forbes — Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation (16 Dec 2026)",
+      "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/"
+    },
+    {
+      "name": "SiliconANGLE — Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B in funding (16 Dec 2026)",
+      "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
+    }
+  ],
+  "carousel": {
+    "category": "Startups",
+    "date": "16 Dec 2026",
+    "emoji": "🦾",
+    "headline": "Robot AI startup Physical Intelligence just hit *$20.6B*",
+    "sub": "Reportedly raised $1.5B+ and launched Pi 1 for long robot tasks",
+    "source": "Reuters, Forbes",
+    "sources": "Reuters, Forbes, SiliconANGLE",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "Big money for *robot brains*",
+        "points": [
+          "Reportedly raised $1.5B+ at a $20.6B value",
+          "Led by Avenir and Lux Capital",
+          "Launched Pi 1, an AI model for robots",
+          "Demos: groceries, cooking, laundry, wiring"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "From seconds to *minutes*",
+        "stats": [
+          [
+            "~7 min",
+            "per task for Pi 1, up from 39 sec"
+          ],
+          [
+            "$11.5B",
+            "its valuation earlier this year"
+          ],
+          [
+            "10,000+",
+            "test trials, 300+ instructions"
+          ]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "The company says",
+        "quote": "Introducing π₁: an action-native multi-modal model that follows complex prompts with dexterity and precision!",
+        "by": "Physical Intelligence, on X (via SiliconANGLE)"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "No *revenue* yet",
+        "body": "The funding figures come from an unnamed source. No revenue or paying customers have been shared, it is still mostly a research lab, and Pi 1's numbers are its own claims, not independent tests.",
+        "red": true
+      }
+    ],
+    "question": "Would you trust a *robot* to cook your dinner?"
+  },
+  "captions": {
+    "instagram": "Robots just got a $20.6 billion brain 🦾\n\nPhysical Intelligence, a start-up building AI \"brains\" for real-world robots, has reportedly raised more than $1.5 billion at a $20.6 billion valuation, led by Avenir and Lux Capital (Reuters, Forbes). It was valued at $11.5 billion earlier this year.\n\nThe same day it launched Pi 1, a model it says can keep a robot working on one task for nearly 7 minutes, up from 39 seconds eight months ago: unpacking groceries, cooking, laundry, wiring.\n\nThe catch: no revenue or paying customers shared yet, and Pi 1's numbers are the company's own claims.\n\nWould you trust a robot to cook your dinner? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Reuters, Forbes, SiliconANGLE\n\n#AajTech #PhysicalIntelligence #Robotics #Robots #AI #AIStartups #StartupFunding #Humanoid #RobotAI #TechNews #TechNewsIndia #ArtificialIntelligence #Startups #FutureTech",
+    "facebook": "Robots just got a $20.6 billion brain 🦾\n\nPhysical Intelligence, a start-up building AI \"brains\" for real-world robots, has reportedly raised more than $1.5 billion at a $20.6 billion valuation, led by Avenir and Lux Capital (Reuters, Forbes). It was valued at $11.5 billion earlier this year.\n\nThe same day it launched Pi 1, a model it says can keep a robot working on one task for nearly 7 minutes, up from 39 seconds eight months ago: unpacking groceries, cooking, laundry, wiring.\n\nThe catch: no revenue or paying customers shared yet, and Pi 1's numbers are the company's own claims.\n\nWould you trust a robot to cook your dinner?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-16-physical-intelligence-robot-brains-20-billion.html",
+    "threads": "Robot-brain startup Physical Intelligence has reportedly raised $1.5B+ at a $20.6B valuation 🦾\n\nIt also launched Pi 1, which it says keeps a robot on one task for nearly 7 minutes, up from 39 seconds. No revenue shared yet.\n\nWould you trust a robot to cook your dinner?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-16-physical-intelligence-robot-brains-20-billion.html\n\n#Robotics #AI",
+    "linkedin": "Physical Intelligence, which builds general-purpose AI models for robots, has reportedly raised more than $1.5 billion at a $20.6 billion valuation, led by Avenir and Lux Capital (Reuters, Forbes).\n\nIt also launched Pi 1, an 8B-parameter model it says can run multi-step physical tasks for nearly 7 minutes, up from 39 seconds eight months ago, and control robots it never saw in training. An API is open to partners in beta.\n\nFor builders: investors are now pricing robot foundation models like frontier LLMs, even before revenue. The performance numbers are company claims, so watch for independent benchmarks.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-16-physical-intelligence-robot-brains-20-billion.html\n\n#Robotics #AI #Startups"
+  }
+}
