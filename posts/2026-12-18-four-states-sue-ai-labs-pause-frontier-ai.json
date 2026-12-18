@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-18",
+  "time": "15:30",
+  "slot": "1pm",
+  "type": "post",
+  "category": "AI News",
+  "emoji": "⚖️",
+  "headline": "Four US states just sued AI giants to *pause* frontier AI",
+  "sub": "The case asks a judge to stop the most powerful models until they are proven safe.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "The attorneys general of Kentucky, Rhode Island, New Mexico and New Hampshire filed a lawsuit in federal court in Rhode Island on 16 December 2026, Axios and Fortune reported. Two of the four are Republicans and two are Democrats, according to Axios.",
+        "The defendants include OpenAI, Anthropic, Google, Meta and SpaceX, plus Chinese developers. Fortune lists nine companies in all, adding DeepSeek, Alibaba, Moonshot AI and Z.ai."
+      ]
+    },
+    {
+      "heading": "What they want",
+      "points": [
+        "An *expedited injunction* halting training of new high-risk models until the companies can prove they are safe",
+        "*Independent verification* by an unconflicted third party, plus court-appointed safety monitors",
+        "*Incident and near-miss* disclosures, and no NDAs used against whistleblowers",
+        "*At least 10%* of the companies' computing power spent on safety research, Axios reports"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Instead of waiting for new laws, the states are asking a court to treat high-risk AI development as an \"abnormally dangerous activity\", Fortune reports. The filing says the case \"is not anti-AI\" and seeks no fines."
+      ],
+      "quote": "AI companies should not be their own safety inspectors",
+      "by": "Joint statement of the four attorneys general (via Axios)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "This is only a request: a judge still has to decide whether to grant any injunction. Today's consumer chatbots are not targeted. OpenAI's spokesperson told Axios that \"safety systems need to keep pace\", while Anthropic said it disagrees with the claims in the lawsuit."
+      ]
+    }
+  ],
+  "question": "Should a *court* decide when AI is safe enough?",
+  "sources": [
+    {
+      "name": "Axios — States sue OpenAI, Anthropic, other labs to halt frontier AI development (16 Dec 2026)",
+      "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+    },
+    {
+      "name": "Fortune — Four state AGs take top AI makers to court for reckless development risks (17 Dec 2026)",
+      "url": "https://fortune.com/2026/12/17/four-state-ags-take-top-ai-makers-to-court-for-reckless-development-risks"
+    }
+  ],
+  "carousel": {
+    "category": "AI News",
+    "date": "18 Dec 2026",
+    "emoji": "⚖️",
+    "headline": "Four US states just sued AI giants to *pause* frontier AI",
+    "sub": "They want the most powerful models stopped until proven safe",
+    "source": "Axios, Fortune",
+    "sources": "Axios, Fortune",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "AI labs *in court*",
+        "points": [
+          "Kentucky, Rhode Island, New Mexico, New Hampshire",
+          "Filed 16 Dec in federal court, Rhode Island",
+          "Sued: OpenAI, Anthropic, Google, Meta, SpaceX",
+          "Plus Chinese labs incl. DeepSeek, Alibaba"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "What they *want*",
+        "stats": [
+          ["4", "states: 2 Republican, 2 Democrat AGs"],
+          ["9", "AI companies named, per Fortune"],
+          ["10%", "of compute they want spent on safety"]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "Why it matters",
+        "quote": "AI companies should not be their own safety inspectors",
+        "by": "The four attorneys general (via Axios)"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Not a *ban* yet",
+        "body": "A judge still has to decide. Today's chatbots aren't targeted and no fines are sought. OpenAI says safety systems \"need to keep pace\"; Anthropic says it disagrees with the claims.",
+        "red": true
+      }
+    ],
+    "question": "Should a *court* decide when AI is safe enough?"
+  },
+  "captions": {
+    "instagram": "Four US states just sued the AI giants to PAUSE frontier AI ⚖️🤖\n\nThe attorneys general of Kentucky, Rhode Island, New Mexico and New Hampshire (two Republicans, two Democrats) filed in federal court on 16 Dec. They're suing OpenAI, Anthropic, Google, Meta and SpaceX, plus Chinese labs including DeepSeek and Alibaba.\n\nThey want a judge to halt training of new high-risk models until the companies prove they're safe, with independent checks, safety monitors, whistleblower protection and at least 10% of compute spent on safety.\n\nThe catch: it's only a request so far. Today's chatbots aren't targeted, no fines are sought, and the labs push back: Anthropic says it disagrees with the claims.\n\nShould a court decide when AI is safe enough? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Axios, Fortune\n\n#AajTech #AI #AISafety #OpenAI #Anthropic #Google #Meta #FrontierAI #AIRegulation #AILaw #ArtificialIntelligence #TechNews #TechNewsIndia #AINews",
+    "facebook": "Four US states just sued the AI giants to pause frontier AI ⚖️\n\nThe attorneys general of Kentucky, Rhode Island, New Mexico and New Hampshire (two Republicans, two Democrats) filed in federal court on 16 Dec. They're suing OpenAI, Anthropic, Google, Meta and SpaceX, plus Chinese labs including DeepSeek and Alibaba.\n\nThey want a judge to halt training of new high-risk models until the companies prove they're safe, with independent checks, safety monitors, whistleblower protection and at least 10% of compute spent on safety.\n\nThe catch: it's only a request so far. Today's chatbots aren't targeted, no fines are sought, and Anthropic says it disagrees with the claims.\n\nShould a court decide when AI is safe enough?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-18-four-states-sue-ai-labs-pause-frontier-ai.html",
+    "threads": "Four US states just sued OpenAI, Anthropic, Google, Meta, SpaceX and Chinese labs to pause frontier AI ⚖️\n\nThey want a judge to halt new high-risk models until they're proven safe. Today's chatbots aren't targeted.\n\nShould a court decide when AI is safe enough?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-18-four-states-sue-ai-labs-pause-frontier-ai.html\n\n#AI #AISafety",
+    "linkedin": "Four US state attorneys general (Kentucky, Rhode Island, New Mexico, New Hampshire) have asked a federal court to halt training of new high-risk AI models at OpenAI, Anthropic, Google, Meta, SpaceX and several Chinese labs until the companies prove they are safe.\n\nThe asks go beyond a pause: independent third-party verification, incident and near-miss disclosure, whistleblower protection, and at least 10% of compute spent on safety research. No fines are sought and consumer chatbots are not targeted.\n\nFor builders: safety evidence that an outsider can verify is moving from good practice towards something courts may demand.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-18-four-states-sue-ai-labs-pause-frontier-ai.html\n\n#AI #AISafety #AIRegulation"
+  }
+}
