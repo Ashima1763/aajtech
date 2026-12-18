@@ -20,7 +20,7 @@ function canvasTex(w, h, draw) {
   t.userData = { c, x }; return t;
 }
 function rr(x, a, b, w, h, r) { x.beginPath(); x.roundRect(a, b, w, h, r); }
-const FONT = (w, s) => `${w} ${s}px Inter, 'Noto Color Emoji', sans-serif`;
+const FONT = (w, s) => `${w} ${s}px Inter, 'NS Tamil', 'NS Telugu', 'NS Kannada', 'NS Deva', 'NS Arabic', 'Noto Color Emoji', sans-serif`; // Indic + Urdu web fonts from ./fonts (OFL)
 
 // Billboard label (canvas sprite). opts: {bg, fg, size, pad, accent}
 export function label(text, opts = {}) {
@@ -212,6 +212,70 @@ export const SCREENS = {
       for (let i = 0; i < 8; i++) { const cx = 54 + (i % 4) * 116, cy = 820 + Math.floor(i / 4) * 120; x.fillStyle = icons[i]; rr(x, cx, cy, 84, 84, 22); x.fill(); x.fillStyle = 'rgba(255,255,255,0.18)'; x.beginPath(); x.arc(cx + 42, cy + 42, 18, 0, 7); x.fill(); }
       x.fillStyle = 'rgba(255,255,255,0.10)'; rr(x, 24, h - 140, w - 48, 112, 40); x.fill();
       for (let i = 0; i < 4; i++) { x.fillStyle = icons[7 - i]; rr(x, 56 + i * 116, h - 126, 84, 84, 22); x.fill(); }
+    };
+  },
+  // voice: generic AI voice-mode screen (no real app UI or logos): glowing orb with live bars, language pill, transcript bubbles.
+  // o: {title, lang, lines:[{me, text, at}], speak:[[t0,t1],...] (AI talking → orb pulses), status:{listen,speak}}
+  voice(o) {
+    const wrap = (x, s, maxW) => { const out = []; let line = ''; for (const wd of s.split(' ')) { const tt = line ? line + ' ' + wd : wd; if (x.measureText(tt).width > maxW && line) { out.push(line); line = wd; } else line = tt; } if (line) out.push(line); return out; };
+    return (x, w, h, t) => {
+      const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#1d1233'); gr.addColorStop(0.55, '#100c1e'); gr.addColorStop(1, '#0a0a14'); x.fillStyle = gr; x.fillRect(0, 0, w, h);
+      x.fillStyle = '#fff'; x.font = FONT(800, 38); x.fillText(o.title || 'Voice mode', 40, 110);
+      if (o.lang) { x.font = FONT(800, 34); const lw = x.measureText(o.lang).width + 56; x.fillStyle = '#FF8A1F'; rr(x, w - 40 - lw, 64, lw, 64, 32); x.fill(); x.fillStyle = '#0a0a14'; x.fillText(o.lang, w - 40 - lw + 28, 108); }
+      const talking = (o.speak || []).some(([a, b]) => t >= a && t <= b), amp = talking ? 1 : 0.3;
+      const cx = w / 2, cy = 330, R0 = 105 + Math.sin(t * 3) * 6 * amp;
+      const rg = x.createRadialGradient(cx, cy, 10, cx, cy, R0 * 1.9); rg.addColorStop(0, 'rgba(255,214,10,0.95)'); rg.addColorStop(0.35, 'rgba(255,138,31,0.85)'); rg.addColorStop(0.62, 'rgba(255,138,31,0.18)'); rg.addColorStop(1, 'rgba(255,138,31,0)');
+      x.fillStyle = rg; x.beginPath(); x.arc(cx, cy, R0 * 1.9, 0, 7); x.fill();
+      for (let i = 0; i < 56; i++) {
+        const a = (i / 56) * Math.PI * 2, L = 14 + amp * 70 * Math.abs(Math.sin(t * 9 + i * 0.7) * Math.sin(t * 5.3 + i * 1.3));
+        x.strokeStyle = i % 2 ? 'rgba(255,214,10,0.9)' : 'rgba(255,138,31,0.9)'; x.lineWidth = 7; x.lineCap = 'round';
+        x.beginPath(); x.moveTo(cx + Math.cos(a) * (R0 + 34), cy + Math.sin(a) * (R0 + 34)); x.lineTo(cx + Math.cos(a) * (R0 + 34 + L), cy + Math.sin(a) * (R0 + 34 + L)); x.stroke();
+      }
+      x.fillStyle = '#c8c8d8'; x.font = FONT(600, 28); x.textAlign = 'center'; x.fillText(talking ? (o.status?.speak || 'Speaking…') : (o.status?.listen || 'Listening…'), cx, 540); x.textAlign = 'left';
+      let y = 590;
+      for (const m of o.lines || []) {
+        if (t < (m.at ?? 0)) break; x.font = FONT(700, 34);
+        const a = clamp((t - m.at) / 0.3), lines = wrap(x, m.text, w * 0.66), bw = Math.max(...lines.map((l) => x.measureText(l).width)) + 56, bh = lines.length * 46 + 36;
+        const bx = m.me ? w - 30 - bw : 30;
+        x.globalAlpha = a; x.save(); x.translate(0, (1 - easeOut(a)) * 30);
+        x.fillStyle = m.me ? '#FF8A1F' : 'rgba(255,255,255,0.12)'; rr(x, bx, y, bw, bh, 30); x.fill();
+        x.fillStyle = m.me ? '#0a0a14' : '#fff'; lines.forEach((l, k) => x.fillText(l, bx + 28, y + 54 + k * 46));
+        x.restore(); x.globalAlpha = 1; y += bh + 22;
+      }
+      // mic button
+      const mb = 1 + (talking ? 0 : Math.sin(t * 4) * 0.05);
+      x.fillStyle = 'rgba(255,138,31,0.25)'; x.beginPath(); x.arc(cx, h - 120, 70 * mb, 0, 7); x.fill();
+      x.fillStyle = '#FF8A1F'; x.beginPath(); x.arc(cx, h - 120, 52, 0, 7); x.fill();
+      x.fillStyle = '#0a0a14'; rr(x, cx - 12, h - 152, 24, 44, 12); x.fill(); x.strokeStyle = '#0a0a14'; x.lineWidth = 5; x.beginPath(); x.arc(cx, h - 122, 20, 0.15 * Math.PI, 0.85 * Math.PI); x.stroke(); x.beginPath(); x.moveTo(cx, h - 102); x.lineTo(cx, h - 92); x.stroke();
+    };
+  },
+  // translate: one shared phone, two people. Top half is upside-down for the person opposite.
+  // o: {langs:['English','தமிழ்'], turns:[{side:'me'|'them', said, heard, at}]}
+  translate(o) {
+    return (x, w, h, t) => {
+      x.fillStyle = '#0d0d18'; x.fillRect(0, 0, w, h);
+      x.fillStyle = '#16162a'; x.fillRect(0, h / 2, w, h / 2);
+      const pill = (txt, y) => { x.font = FONT(800, 28); const lw = x.measureText(txt).width + 48; x.fillStyle = 'rgba(255,255,255,0.12)'; rr(x, (w - lw) / 2, y, lw, 54, 27); x.fill(); x.fillStyle = '#fff'; x.textAlign = 'center'; x.fillText(txt, w / 2, y + 37); x.textAlign = 'left'; };
+      // middle bar
+      x.fillStyle = '#FF8A1F'; rr(x, 40, h / 2 - 40, w - 80, 80, 40); x.fill();
+      x.fillStyle = '#0a0a14'; x.font = FONT(800, 30); x.textAlign = 'center'; x.fillText('⇅  ' + (o.title || 'Live translation'), w / 2, h / 2 + 11); x.textAlign = 'left';
+      const half = (top, cb) => { x.save(); if (top && o.flipTop) { x.translate(w, h / 2); x.rotate(Math.PI); } else x.translate(0, top ? 0 : h / 2); cb(); x.restore(); }; // flipTop: top half upside-down for the person opposite
+      const bubble = (txt, y, mine, a, sub) => {
+        x.font = FONT(800, 40); const bw = Math.min(w - 80, x.measureText(txt).width + 64), bh = sub ? 128 : 92;
+        x.globalAlpha = a; x.fillStyle = mine ? '#FF8A1F' : 'rgba(255,255,255,0.14)'; rr(x, (w - bw) / 2, y, bw, bh, 28); x.fill();
+        x.fillStyle = mine ? '#0a0a14' : '#fff'; x.textAlign = 'center'; x.fillText(txt, w / 2, y + 60);
+        if (sub) { x.font = FONT(600, 22); x.fillStyle = mine ? 'rgba(10,10,20,0.7)' : '#9a9ab0'; x.fillText(sub, w / 2, y + 102); }
+        x.textAlign = 'left'; x.globalAlpha = 1;
+      };
+      half(true, () => pill(o.langs?.[1] || '', 70));
+      half(false, () => pill(o.langs?.[0] || '', 70));
+      (o.turns || []).forEach((tn, i) => {
+        const a1 = clamp((t - tn.at) / 0.3), a2 = clamp((t - tn.at - 1.0) / 0.3); if (a1 <= 0) return;
+        const y = 170 + Math.floor(i / 1) * 0; // one turn per half
+        const meSide = tn.side === 'me';
+        half(!meSide, () => bubble(tn.said, 160 + (i > 1 ? 150 : 0), true, a1, 'you said'));
+        if (a2 > 0) half(meSide, () => bubble(tn.heard, 160 + (i > 1 ? 150 : 0), false, a2, '🔊 translated'));
+      });
     };
   },
   update(o) {
@@ -496,6 +560,92 @@ const BUILDERS = {
         grp.rotation.y = Math.sin(lt * 0.6) * 0.25; grp.position.y = 1.6 + Math.sin(lt) * 0.05;
         camera.position.set(lerp(-2, 2, p), lerp(1.4, 2.1, p), lerp(7.5, 6.2, p)); camera.lookAt(0, 1.4, 0);
         if (sub) sub.material.opacity = clamp((lt - 1) / 0.5);
+      },
+    };
+  },
+
+  // langs: a glowing studio mic with sound rings; language chips (native script) slide in one by one in a fanned column in front of it.
+  // opts: {chips:[...], chipAt:[...], center:'…' (chip under the mic), centerAt}
+  langs(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const mic = new THREE.Group(); mic.position.y = 0.05; scene.add(mic);
+    const metal = glossy(0x2a2a38, { metal: 0.9, rough: 0.2 });
+    const head = new THREE.Mesh(new THREE.CapsuleGeometry(0.42, 0.55, 12, 32), glossy(0x1c1c28, { metal: 0.95, rough: 0.35 })); head.position.y = 2.25; mic.add(head);
+    const grille = new THREE.Mesh(new THREE.CapsuleGeometry(0.435, 0.55, 10, 28), new THREE.MeshBasicMaterial({ color: new THREE.Color(SAF).multiplyScalar(1.4), wireframe: true, transparent: true, opacity: 0.55, toneMapped: false })); grille.position.y = 2.25; mic.add(grille);
+    const band = new THREE.Mesh(new THREE.TorusGeometry(0.44, 0.035, 12, 64), glow(SAF, 3)); band.rotation.x = Math.PI / 2; band.position.y = 2.05; mic.add(band);
+    const yoke = new THREE.Mesh(new THREE.TorusGeometry(0.62, 0.05, 12, 48, Math.PI), metal); yoke.rotation.z = Math.PI; yoke.position.y = 2.05; mic.add(yoke);
+    const stem = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 1.35, 16), metal); stem.position.y = 0.78; mic.add(stem);
+    const base = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.7, 0.12, 48), metal); base.position.y = 0.06; mic.add(base);
+    const waves = [0, 1, 2, 3].map(() => { const m = new THREE.Mesh(new THREE.TorusGeometry(1, 0.012, 8, 120), new THREE.MeshBasicMaterial({ color: new THREE.Color(YEL).multiplyScalar(2), transparent: true, toneMapped: false })); m.position.y = 2.25; scene.add(m); return m; });
+    const chips = (o.chips || []).map((c, i) => { const sp = label(c, { size: 50, dot: i % 2 ? '#FFD60A' : '#FF8A1F', scale: o.chipScale ?? 0.0036 }); sp.material.depthTest = false; sp.renderOrder = 20; scene.add(sp); return sp; });
+    const center = o.center ? label(o.center, { size: 48, bg: 'rgba(255,138,31,0.95)', fg: '#0A0A14', border: 'rgba(255,214,10,1)', scale: 0.0036 }) : null; if (center) { center.position.set(0, o.centerY ?? 3.45, 0.4); scene.add(center); }
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt); const p = ease(lt / dur);
+        const ang = lerp(-0.2, 0.2, p), r = lerp(o.r0 ?? 9.6, o.r1 ?? 8.4, p);
+        camera.position.set(Math.sin(ang) * r, lerp(3.6, 2.6, p), Math.cos(ang) * r); camera.lookAt(0, 1.9, 0);
+        mic.rotation.y = Math.sin(lt * 0.5) * 0.2; band.material.color.set(SAF).multiplyScalar(2.5 + Math.sin(lt * 6) * 1.2);
+        waves.forEach((w, i) => { const k = ((lt * 0.55 + i / 4) % 1); w.scale.setScalar(0.6 + k * 2.6); w.material.opacity = (1 - k) * 0.45; w.rotation.set(Math.PI / 2, 0, 0); });
+        chips.forEach((sp, i) => { // fanned column in front of the mic, alternating sides, gentle drift
+          const at = o.chipAt?.[i] ?? 0.5 + i * 0.9, a = easeOut((lt - at) / 0.45); sp.visible = a > 0;
+          const side = i % 2 ? 1 : -1, y = 3.0 - i * 0.5;
+          sp.position.set(side * (0.6 + Math.sin(lt * 0.7 + i) * 0.04) + side * (1 - a) * 0.8, y + Math.sin(lt * 1.2 + i) * 0.04, 1.3);
+          sp.material.opacity = a; sp.scale.copy(sp.userData.baseScale).multiplyScalar(0.6 + 0.4 * a);
+        });
+        if (center) { const a = easeOut((lt - (o.centerAt ?? 4)) / 0.4); center.visible = a > 0; center.material.opacity = a; center.scale.copy(center.userData.baseScale).multiplyScalar(0.6 + 0.4 * a); }
+      },
+    };
+  },
+
+  // watch: generic smartwatch (no logos) with an AI agent screen; slow orbit + dolly.
+  // opts: {title, msgs:[{me, text, at}], buttons:['Message','Call'], time:'7:00', tags, tagAt}
+  watch(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(36);
+    const W = new THREE.Group(); W.position.y = 1.85; scene.add(W);
+    const caseM = glossy(0x2a2a34, { metal: 0.95, rough: 0.22 });
+    const body = new THREE.Mesh(new RoundedBoxGeometry(1.5, 1.8, 0.42, 8, 0.32), caseM); W.add(body);
+    const glass = new THREE.Mesh(new RoundedBoxGeometry(1.36, 1.66, 0.04, 6, 0.26), new THREE.MeshPhysicalMaterial({ color: 0x050508, roughness: 0.05, metalness: 0.2, clearcoat: 1 })); glass.position.z = 0.2; W.add(glass);
+    const wrap = (x, s, maxW) => { const out = []; let line = ''; for (const wd of s.split(' ')) { const tt = line ? line + ' ' + wd : wd; if (x.measureText(tt).width > maxW && line) { out.push(line); line = wd; } else line = tt; } if (line) out.push(line); return out; };
+    const tex = canvasTex(420, 520, () => {});
+    const draw = (t) => {
+      const { x } = tex.userData, w = 420, h = 520; x.fillStyle = '#000'; x.fillRect(0, 0, w, h);
+      x.fillStyle = '#FF8A1F'; x.beginPath(); x.arc(46, 46, 20, 0, 7); x.fill();
+      x.fillStyle = '#fff'; x.font = FONT(800, 28); x.fillText(o.title || 'AI agent', 78, 56);
+      x.fillStyle = '#9a9ab0'; x.font = FONT(700, 24); x.textAlign = 'right'; x.fillText(o.time || '7:00', w - 24, 54); x.textAlign = 'left';
+      let y = 92;
+      for (const m of o.msgs || []) {
+        if (t < m.at) break; const a = clamp((t - m.at) / 0.3); x.font = FONT(700, 25);
+        const ls = wrap(x, m.text, w * 0.7), bw = Math.max(...ls.map((l) => x.measureText(l).width)) + 36, bh = ls.length * 32 + 24, bx = m.me ? w - 16 - bw : 16;
+        x.globalAlpha = a; x.fillStyle = m.me ? '#FF8A1F' : '#26263a'; rr(x, bx, y, bw, bh, 20); x.fill();
+        x.fillStyle = m.me ? '#0a0a14' : '#fff'; ls.forEach((l, k) => x.fillText(l, bx + 18, y + 38 + k * 32)); x.globalAlpha = 1; y += bh + 12;
+      }
+      (o.buttons || ['Message', 'Call']).forEach((b, i) => {
+        const bx = 16 + i * 200, by = h - 92, pulse = i === 1 && t > (o.callAt ?? 99) ? 0.5 + 0.5 * Math.sin(t * 8) : 0;
+        x.fillStyle = i ? `rgba(126,224,160,${0.85 + pulse * 0.15})` : 'rgba(255,255,255,0.16)'; rr(x, bx, by, 188, 72, 36); x.fill();
+        x.fillStyle = i ? '#0a0a14' : '#fff'; x.font = FONT(800, 26); x.textAlign = 'center'; x.fillText((i ? '📞 ' : '💬 ') + b, bx + 94, by + 46); x.textAlign = 'left';
+      });
+      tex.needsUpdate = true;
+    };
+    const scr = new THREE.Mesh(new THREE.PlaneGeometry(1.26, 1.56), new THREE.MeshBasicMaterial({ map: tex, toneMapped: false, color: new THREE.Color(0.8, 0.8, 0.8) })); scr.position.z = 0.225; W.add(scr);
+    const crown = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.16, 32), glossy(0x3a3a46, { metal: 1, rough: 0.3 })); crown.rotation.z = Math.PI / 2; crown.position.set(0.8, 0.35, 0); W.add(crown);
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(0.115, 0.012, 8, 32), glow(SAF, 3)); ring.rotation.y = Math.PI / 2; ring.position.set(0.885, 0.35, 0); W.add(ring);
+    const btn = new THREE.Mesh(new RoundedBoxGeometry(0.06, 0.4, 0.14, 2, 0.03), caseM); btn.position.set(0.77, -0.2, 0); W.add(btn);
+    const strapM = new THREE.MeshPhysicalMaterial({ color: 0x1d1d2a, roughness: 0.55, metalness: 0.05, sheen: 1, sheenColor: new THREE.Color(SAF).multiplyScalar(0.25) });
+    for (const sgn of [1, -1]) for (let k = 0; k < 5; k++) {
+      const seg = new THREE.Mesh(new RoundedBoxGeometry(1.18, 0.42, 0.12, 3, 0.05), strapM);
+      const a = k * 0.32; seg.position.set(0, sgn * (0.95 + Math.sin(a) * 0.55 + k * 0.05), -Math.max(0, 1 - Math.cos(a)) * 0.75 - 0.08); seg.rotation.x = -sgn * a; W.add(seg);
+    }
+    const halo = new THREE.Mesh(new THREE.TorusGeometry(1.45, 0.012, 8, 128), glow(SAF, 4)); halo.rotation.x = Math.PI / 2; halo.position.y = 0.02; scene.add(halo);
+    const tags = (o.tags || []).map((t, i) => { const s = label(t, { size: 46, dot: i % 2 ? '#FFD60A' : '#FF8A1F', scale: 0.0032 }); scene.add(s); return s; });
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt); draw(lt); const p = ease(lt / dur);
+        W.rotation.y = lerp(o.spinFrom ?? -0.6, o.spinTo ?? 0.25, p) + Math.sin(lt * 0.9) * 0.03; W.rotation.x = -0.08; W.position.y = 1.85 + Math.sin(lt * 1.2) * 0.05;
+        const ang = lerp(0.35, -0.15, p), r = lerp(7.4, 5.6, p);
+        camera.position.set(Math.sin(ang) * r, lerp(2.8, 2.15, p), Math.cos(ang) * r); camera.lookAt(0, 1.95, 0);
+        tags.forEach((s, i) => { const a = easeOut((lt - (o.tagAt?.[i] ?? 1 + i)) / 0.5); s.visible = a > 0; s.material.opacity = a; s.position.set(i % 2 ? 0.7 : -0.7, 0.55 - i * 0.0, 1.3); });
       },
     };
   },

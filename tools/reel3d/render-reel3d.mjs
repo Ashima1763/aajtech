@@ -18,7 +18,7 @@ const data = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
 const fps = +opt('fps', data.fps || 30);
 fs.mkdirSync(outDir, { recursive: true });
 
-const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json' };
+const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.woff2': 'font/woff2' };
 const server = http.createServer((req, res) => {
   const p = path.join(KIT, decodeURIComponent(req.url.split('?')[0]));
   if (!p.startsWith(KIT) || !fs.existsSync(p) || fs.statSync(p).isDirectory()) { res.writeHead(404); return res.end(); }

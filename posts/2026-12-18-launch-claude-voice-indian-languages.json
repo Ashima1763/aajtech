@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-18",
+ "time": "19:05",
+ "slot": "7pm",
+ "type": "reel",
+ "format": "launch",
+ "embed_reel": true,
+ "category": "AI News",
+ "emoji": "🗣️",
+ "headline": "Now you can speak to Claude in *Tamil*, and it talks back",
+ "sub": "Claude's voice mode adds five Indian languages and dictation adds ten. Plus: Lovable builds real phone apps, and ChatGPT lands on Apple Watch.",
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Anthropic has added Tamil, Telugu, Marathi, Kannada and Urdu to Claude's voice mode, so you can talk to it out loud and hear it answer in those languages. The new languages are in beta and available on every plan, including the free one, PTI (via YourStory) and ANI (via The Tribune) report.",
+    "Dictation gets ten Indian languages: those five plus Bengali, Gujarati, Punjabi, Malayalam and Assamese. Overall, voice mode now covers 50 languages (up from 15) and dictation 60 (up from 23)."
+   ]
+  },
+  {
+   "heading": "How it works",
+   "points": [
+    "*Voice mode*: tap the mic in the Claude app, speak, and Claude replies out loud",
+    "*Quick Write (beta)*: in the Claude desktop app on Mac, Windows or Linux, click where you want to write, hold a shortcut and speak; Claude types cleaned-up text into almost any app, or drafts a reply. It isn't available on Team or Enterprise plans",
+    "*Live translation (beta)*: two people share one phone and Claude translates aloud for both, on paid Pro, Max and Ultra plans",
+    "Quick Write listens only while you hold the shortcut, takes no screenshots and doesn't store audio, the reports say"
+   ]
+  },
+  {
+   "heading": "Why it matters",
+   "paragraphs": [
+    "Most AI tools still work best if you type in English. Talking to one in the language you grew up with makes it useful to far more people, from parents asking quick questions to anyone who'd rather dictate than type."
+   ],
+   "quote": "India speaks in many languages, and people should be able to use Claude in the one they think in",
+   "by": "Irina Ghose, Managing Director, Anthropic India (via YourStory)"
+  },
+  {
+   "heading": "The catch",
+   "paragraphs": [
+    "It's all still in beta. Live translation is for paid plans only, Quick Write doesn't work in terminals or password fields, and Anthropic advises telling people when Claude is translating and double-checking anything important, because it can make mistakes."
+   ]
+  },
+  {
+   "heading": "Also new",
+   "points": [
+    "*Lovable now builds native iPhone and Android apps* from a prompt, using Expo and React Native, and helps with app-store submission: signing, screenshots, store listing and reviewer notes. It's on all subscription plans, and a first mobile app is free until the end of the year (up to 20 credits) (TechCrunch)",
+    "*ChatGPT's first Apple Watch app* lets you read and send messages to your Dot, OpenAI's personal AI agent, or call it from your wrist. It needs watchOS 26 or later and a paid ChatGPT plan (Engadget, 9to5Mac)"
+   ]
+  }
+ ],
+ "question": "Which language would you *talk to AI* in first?",
+ "sources": [
+  {
+   "name": "YourStory (PTI) — Anthropic's Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu (18 Dec 2026)",
+   "url": "https://yourstory.com/2026/12/anthropic-claude-voice-support-tamil-telugu-marathi-kannada-urdu"
+  },
+  {
+   "name": "The Tribune (ANI) — Claude expands voice features to 10 more Indian languages, adds live translation and voice-based writing (18 Dec 2026)",
+   "url": "https://www.tribuneindia.com/news/business/claude-expands-voice-features-to-10-more-indian-languages-adds-live-translation-and-voice-based-writing/amp/?utm=relatedarticles"
+  },
+  {
+   "name": "The Decoder — Claude's new Quick Write feature lets you dictate into almost any desktop app (17 Dec 2026)",
+   "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/"
+  },
+  {
+   "name": "FoneArena — Claude rolls out Quick Write for desktop with live translation and expanded voice language support (18 Dec 2026)",
+   "url": "https://www.fonearena.com/blog/498984/claude-quick-write-desktop.html"
+  },
+  {
+   "name": "TechCrunch — Lovable now lets you vibe-code native iOS and Android apps (17 Dec 2026)",
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+  },
+  {
+   "name": "Engadget — ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents (18 Dec 2026)",
+   "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/"
+  },
+  {
+   "name": "9to5Mac — ChatGPT for Apple Watch lets you call or message your Dot (17 Dec 2026)",
+   "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/"
+  }
+ ],
+ "captions": {
+  "instagram": "Now you can speak to Claude in Tamil, and it talks back 🗣️🇮🇳\n\nAnthropic just added Tamil, Telugu, Marathi, Kannada and Urdu to Claude's voice mode, in beta, on every plan, even free.\nDictation gets ten Indian languages, including Bengali, Gujarati, Punjabi, Malayalam and Assamese.\nOn a laptop, hold a shortcut and speak, and your words appear in almost any app. On paid plans, two people can share one phone and Claude translates for both.\nWhy it matters to you: you can use AI in the language you actually think in.\nThe catch: it's all still in beta, so double-check anything important.\n\nAlso new:\n📱 Lovable now builds real iPhone and Android apps from a prompt, and helps you send them to the app stores\n⌚ ChatGPT got its first Apple Watch app: message or call your AI agent from your wrist (paid plans)\n\nWhich language would you talk to AI in first? 👇 Send this to the friend who'd rather talk than type.\n\nSources: YourStory (PTI), The Tribune (ANI), The Decoder, FoneArena, TechCrunch, Engadget, 9to5Mac\nVoiceover is AI-generated.\nFollow @aaj__tech for the tech that matters\n\n#tech #ai #technews #aajtech #claude #indianlanguages #tamil #voiceai",
+  "facebook": "Now you can speak to Claude in Tamil, and it talks back 🗣️🇮🇳\n\nAnthropic just added Tamil, Telugu, Marathi, Kannada and Urdu to Claude's voice mode, in beta, on every plan, even free.\nDictation gets ten Indian languages, including Bengali, Gujarati, Punjabi, Malayalam and Assamese.\nOn a laptop, hold a shortcut and speak, and your words appear in almost any app. On paid plans, two people can share one phone and Claude translates for both.\nWhy it matters to you: you can use AI in the language you actually think in.\nThe catch: it's all still in beta, so double-check anything important.\n\nAlso new:\n📱 Lovable now builds real iPhone and Android apps from a prompt, and helps you send them to the app stores\n⌚ ChatGPT got its first Apple Watch app: message or call your AI agent from your wrist (paid plans)\n\nWhich language would you talk to AI in first? 👇 Send this to the friend who'd rather talk than type.\n\nSources: YourStory (PTI), The Tribune (ANI), The Decoder, FoneArena, TechCrunch, Engadget, 9to5Mac\nVoiceover is AI-generated.\nFollow @aaj__tech for the tech that matters\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-18-launch-claude-voice-indian-languages.html\n\n#tech #ai #technews #aajtech #claude #indianlanguages",
+  "threads": "Now you can speak to Claude in Tamil, and it talks back 🗣️ Voice mode adds Tamil, Telugu, Marathi, Kannada and Urdu (beta, all plans) and dictation adds 10 Indian languages. Plus: Lovable builds real phone apps, and ChatGPT lands on Apple Watch.\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-18-launch-claude-voice-indian-languages.html\n\n#AI #tech",
+  "linkedin": "Now you can speak to Claude in Tamil, and it talks back.\n\nAnthropic's Claude adds five Indian languages to voice mode and ten to dictation, in beta on every plan, plus Quick Write dictation into almost any desktop app.\n\nPlus two more launches worth knowing: https://ashima1763.github.io/aajtech/articles/2026-12-18-launch-claude-voice-indian-languages.html\n\n#AI #VoiceAI #India"
+ }
+}
