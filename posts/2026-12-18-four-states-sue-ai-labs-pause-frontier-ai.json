@@ -75,9 +75,18 @@
         "tag": "By the numbers",
         "title": "What they *want*",
         "stats": [
-          ["4", "states: 2 Republican, 2 Democrat AGs"],
-          ["9", "AI companies named, per Fortune"],
-          ["10%", "of compute they want spent on safety"]
+          [
+            "4",
+            "states: 2 Republican, 2 Democrat AGs"
+          ],
+          [
+            "9",
+            "AI companies named, per Fortune"
+          ],
+          [
+            "10%",
+            "of compute they want spent on safety"
+          ]
         ]
       },
       {
@@ -101,5 +110,6 @@
     "facebook": "Four US states just sued the AI giants to pause frontier AI ⚖️\n\nThe attorneys general of Kentucky, Rhode Island, New Mexico and New Hampshire (two Republicans, two Democrats) filed in federal court on 16 Dec. They're suing OpenAI, Anthropic, Google, Meta and SpaceX, plus Chinese labs including DeepSeek and Alibaba.\n\nThey want a judge to halt training of new high-risk models until the companies prove they're safe, with independent checks, safety monitors, whistleblower protection and at least 10% of compute spent on safety.\n\nThe catch: it's only a request so far. Today's chatbots aren't targeted, no fines are sought, and Anthropic says it disagrees with the claims.\n\nShould a court decide when AI is safe enough?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-18-four-states-sue-ai-labs-pause-frontier-ai.html",
     "threads": "Four US states just sued OpenAI, Anthropic, Google, Meta, SpaceX and Chinese labs to pause frontier AI ⚖️\n\nThey want a judge to halt new high-risk models until they're proven safe. Today's chatbots aren't targeted.\n\nShould a court decide when AI is safe enough?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-18-four-states-sue-ai-labs-pause-frontier-ai.html\n\n#AI #AISafety",
     "linkedin": "Four US state attorneys general (Kentucky, Rhode Island, New Mexico, New Hampshire) have asked a federal court to halt training of new high-risk AI models at OpenAI, Anthropic, Google, Meta, SpaceX and several Chinese labs until the companies prove they are safe.\n\nThe asks go beyond a pause: independent third-party verification, incident and near-miss disclosure, whistleblower protection, and at least 10% of compute spent on safety research. No fines are sought and consumer chatbots are not targeted.\n\nFor builders: safety evidence that an outsider can verify is moving from good practice towards something courts may demand.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-18-four-states-sue-ai-labs-pause-frontier-ai.html\n\n#AI #AISafety #AIRegulation"
-  }
+  },
+  "instagram_url": "https://www.instagram.com/p/DhFef_tkfUS/"
 }
