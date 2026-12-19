@@ -319,7 +319,7 @@ const BUILDERS = {
         const ang = lerp(0.45, -0.2, p), r = lerp(o.r0 ?? 8.4, o.r1 ?? 7.0, ease(p));
         camera.position.set(Math.sin(ang) * r, lerp(2.9, 2.3, p), Math.cos(ang) * r); camera.lookAt(0, 2.1, 0);
         ring.scale.setScalar(1 + Math.sin(lt * 2) * 0.03); ring2.material.color.setScalar(1).multiplyScalar(0); ring2.material.color.set(YEL).multiplyScalar(1 + Math.sin(lt * 3) * 0.6);
-        tags.forEach((s, i) => { const a = easeOut((lt - (o.tagAt?.[i] ?? 1 + i)) / 0.5); s.visible = a > 0; const side = i % 2 ? 1 : -1; s.position.set(side * 0.62, 2.75 - i * 0.55, 0.9); s.material.opacity = a; s.scale.copy(s.userData.baseScale).multiplyScalar(0.6 + 0.4 * a); });
+        tags.forEach((s, i) => { const a = easeOut((lt - (o.tagAt?.[i] ?? 1 + i)) / 0.5); s.visible = a > 0; const side = i % 2 ? 1 : -1; s.position.set(side * 0.62, (o.tagY ?? 2.75) - i * 0.55, 0.9); /* tagY moves tags off the screen title */ s.material.opacity = a; s.scale.copy(s.userData.baseScale).multiplyScalar(0.6 + 0.4 * a); });
       },
     };
   },

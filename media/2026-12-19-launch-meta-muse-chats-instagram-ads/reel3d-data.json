@@ -1,0 +1,499 @@
+{
+ "date": "19 Dec 2026",
+ "end": 58.84,
+ "fps": 30,
+ "renderScale": 0.6667,
+ "headline": "What you tell Meta's AI could soon pick your *Instagram ads*",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 3.58,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "Engadget, Axios, MacRumors",
+   "type": "phone",
+   "opts": {
+    "screen": {
+     "type": "chat",
+     "title": "AI agent",
+     "sub": "online",
+     "msgs": [
+      {
+       "me": true,
+       "text": "Planning a trek this weekend 🥾 any easy trails?",
+       "at": 0.3
+      },
+      {
+       "me": false,
+       "text": "Sure! Here are 3 beginner trails near you 🏔️",
+       "at": 1.9
+      }
+     ]
+    },
+    "r0": 9.2,
+    "r1": 7.6,
+    "spinFrom": -0.5,
+    "spinTo": 0.25
+   }
+  },
+  {
+   "start": 3.58,
+   "end": 10.21,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "Engadget, Axios, MacRumors",
+   "type": "phone",
+   "opts": {
+    "screen": {
+     "type": "update",
+     "top": "Settings › Connectors",
+     "version": "Interests",
+     "status": "New connector · rolling out",
+     "items": [
+      [
+       "🧩",
+       "Interests",
+       "Shares a summary of your chats"
+      ],
+      [
+       "📲",
+       "Facebook + Instagram",
+       "Meta’s other apps"
+      ],
+      [
+       "🌍",
+       "Most regions",
+       "In the coming days"
+      ]
+     ]
+    },
+    "r0": 8.8,
+    "r1": 7.4,
+    "spinFrom": 0.5,
+    "spinTo": -0.2
+   }
+  },
+  {
+   "start": 10.21,
+   "end": 16.92,
+   "label": "02 · HOW IT WORKS",
+   "src": "Engadget, Axios, MacRumors",
+   "type": "signal",
+   "opts": {
+    "srcTitle": "Your chats",
+    "ask": "Planning a trek…",
+    "targets": [
+     {
+      "shape": "ticket",
+      "label": "Hobbies",
+      "at": 0.6
+     },
+     {
+      "shape": "bowl",
+      "label": "Tastes",
+      "at": 1.6
+     },
+     {
+      "shape": "shop",
+      "label": "Shopping plans",
+      "at": 2.6
+     }
+    ],
+    "stagger": 0.25
+   }
+  },
+  {
+   "start": 16.92,
+   "end": 20.17,
+   "label": "02 · HOW IT WORKS",
+   "src": "Engadget, Axios, MacRumors",
+   "type": "phone",
+   "opts": {
+    "screen": {
+     "type": "chat",
+     "title": "AI agent",
+     "sub": "online",
+     "msgs": [
+      {
+       "me": true,
+       "text": "Best hiking shoes for the hills?",
+       "at": 0.2
+      },
+      {
+       "me": false,
+       "text": "Here are 3 picks for rocky trails 👟",
+       "at": 1.2
+      }
+     ]
+    },
+    "r0": 8.6,
+    "r1": 7.4,
+    "spinFrom": -0.4,
+    "spinTo": 0.3,
+    "tags": [
+     "More hiking reels",
+     "Hiking gear ads"
+    ],
+    "tagAt": [
+     1.4,
+     2.2
+    ],
+    "tagY": 1.45
+   }
+  },
+  {
+   "start": 20.17,
+   "end": 26.03,
+   "label": "03 · WHY IT MATTERS",
+   "src": "Engadget, Axios, MacRumors",
+   "type": "phone",
+   "opts": {
+    "screen": {
+     "type": "update",
+     "top": "Settings › Connectors",
+     "version": "Interests",
+     "status": "ON by default for new users",
+     "items": [
+      [
+       "👀",
+       "See your summary",
+       "Hobbies · tastes · shopping"
+      ],
+      [
+       "✏️",
+       "Edit it",
+       "Ask it to remove interests"
+      ],
+      [
+       "🔒",
+       "Left out",
+       "e.g. sexual orientation, politics"
+      ]
+     ]
+    },
+    "r0": 8.8,
+    "r1": 7.3,
+    "spinFrom": 0.45,
+    "spinTo": -0.25
+   }
+  },
+  {
+   "start": 26.03,
+   "end": 28.42,
+   "label": "03 · WHY IT MATTERS",
+   "src": "Engadget, Axios, MacRumors",
+   "type": "counter",
+   "opts": {
+    "text": "31 MAR",
+    "size": 0.55,
+    "sub": "Ads use it no earlier than this",
+    "subScale": 0.0026
+   }
+  },
+  {
+   "start": 28.42,
+   "end": 34.15,
+   "label": "04 · THE CATCH",
+   "src": "Engadget, Axios, MacRumors",
+   "type": "phone",
+   "opts": {
+    "screen": {
+     "type": "update",
+     "top": "Settings › Connectors › Interests",
+     "version": "OFF",
+     "status": "Stops sharing new chats",
+     "items": [
+      [
+       "🗂️",
+       "Already shared?",
+       "Meta can keep using it"
+      ],
+      [
+       "🕰️",
+       "Older chats",
+       "Count once it is on"
+      ]
+     ]
+    },
+    "r0": 8.8,
+    "r1": 7.2,
+    "spinFrom": -0.45,
+    "spinTo": 0.2
+   }
+  },
+  {
+   "start": 34.15,
+   "end": 43.42,
+   "label": "05 · ALSO NEW",
+   "src": "The Verge",
+   "type": "laptop",
+   "opts": {
+    "title": "Weekly report",
+    "fields": [
+     [
+      "You say",
+      "Open my report and email it to Riya"
+     ],
+     [
+      "Status",
+      "Done by voice"
+     ]
+    ],
+    "panel": "Voice control",
+    "steps": [
+     "Listening",
+     "Clicking for you",
+     "Done"
+    ],
+    "tags": [
+     "Now on Windows"
+    ],
+    "tagY": 2.05
+   }
+  },
+  {
+   "start": 43.42,
+   "end": 46.43,
+   "label": "06 · ALSO NEW",
+   "src": "Gizbot",
+   "type": "counter",
+   "opts": {
+    "from": 0,
+    "to": 7000,
+    "suffix": " mAh",
+    "countDur": 1.4,
+    "size": 0.36,
+    "sub": "Battery · 90W charging",
+    "subScale": 0.0026
+   }
+  },
+  {
+   "start": 46.43,
+   "end": 52.56,
+   "label": "06 · ALSO NEW",
+   "src": "Gizbot",
+   "type": "phone",
+   "opts": {
+    "screen": {
+     "type": "update",
+     "top": "New phone · India",
+     "version": "₹52,999",
+     "status": "On sale 23 Dec",
+     "items": [
+      [
+       "🔋",
+       "7,000 mAh",
+       "90W charging"
+      ],
+      [
+       "📷",
+       "50MP + 50MP",
+       "Main + ultra-wide"
+      ],
+      [
+       "🛒",
+       "Flipkart, Amazon",
+       "and stores"
+      ]
+     ]
+    },
+    "r0": 8.8,
+    "r1": 7.4,
+    "spinFrom": 0.5,
+    "spinTo": -0.2
+   }
+  },
+  {
+   "start": 52.56,
+   "end": 58.84,
+   "label": "07 · FOLLOW",
+   "src": "",
+   "type": "outro",
+   "opts": {}
+  }
+ ],
+ "captions": [
+  [
+   0.05,
+   "What you tell Meta's"
+  ],
+  [
+   1.3,
+   "AI could soon pick"
+  ],
+  [
+   2.44,
+   "your Instagram ads."
+  ],
+  [
+   3.63,
+   "Meta just launched Interests,"
+  ],
+  [
+   5.39,
+   "a new connector for"
+  ],
+  [
+   6.56,
+   "its AI agent Muse."
+  ],
+  [
+   7.68,
+   "It reaches most regions"
+  ],
+  [
+   9.08,
+   "in the coming days."
+  ],
+  [
+   10.26,
+   "Muse turns your chats"
+  ],
+  [
+   11.4,
+   "into a summary of"
+  ],
+  [
+   12.34,
+   "your hobbies,"
+  ],
+  [
+   13.07,
+   "tastes and shopping plans,"
+  ],
+  [
+   14.48,
+   "and shares it with"
+  ],
+  [
+   15.47,
+   "Facebook and Instagram."
+  ],
+  [
+   16.73,
+   "Chat about hiking,"
+  ],
+  [
+   17.72,
+   "and you may see"
+  ],
+  [
+   18.55,
+   "more hiking reels and"
+  ],
+  [
+   19.7,
+   "gear ads."
+  ],
+  [
+   20.22,
+   "It's on by default"
+  ],
+  [
+   21.3,
+   "for new Muse users."
+  ],
+  [
+   22.43,
+   "So check your Interests"
+  ],
+  [
+   23.78,
+   "summary in Muse settings,"
+  ],
+  [
+   25.25,
+   "and edit it."
+  ],
+  [
+   25.98,
+   "Ads won't use it"
+  ],
+  [
+   26.94,
+   "before March thirty-first."
+  ],
+  [
+   28.47,
+   "The catch?"
+  ],
+  [
+   29.16,
+   "Switching it off stops"
+  ],
+  [
+   30.59,
+   "new sharing,"
+  ],
+  [
+   31.4,
+   "but Meta can keep"
+  ],
+  [
+   32.52,
+   "using what it already has."
+  ],
+  [
+   34.2,
+   "Two more launches worth knowing."
+  ],
+  [
+   35.94,
+   "ChatGPT's Skydive now runs"
+  ],
+  [
+   37.77,
+   "Windows PCs by voice,"
+  ],
+  [
+   39.26,
+   "and Plus users get"
+  ],
+  [
+   40.55,
+   "one free hour a"
+  ],
+  [
+   41.64,
+   "week until January second."
+  ],
+  [
+   43.47,
+   "And Vivo's V80 FE,"
+  ],
+  [
+   44.61,
+   "with a seven thousand"
+  ],
+  [
+   45.93,
+   "milliamp-hour battery,"
+  ],
+  [
+   47.32,
+   "goes on sale in"
+  ],
+  [
+   48.28,
+   "India on December twenty-third,"
+  ],
+  [
+   50.2,
+   "from about fifty-three thousand rupees."
+  ],
+  [
+   52.61,
+   "Send this to the"
+  ],
+  [
+   53.61,
+   "friend who tells AI"
+  ],
+  [
+   54.8,
+   "everything. Follow Aaj Tech"
+  ],
+  [
+   56.45,
+   "for the tech that matters."
+  ]
+ ]
+}

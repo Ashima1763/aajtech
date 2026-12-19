@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-19",
+ "time": "19:05",
+ "slot": "7pm",
+ "type": "reel",
+ "format": "launch",
+ "embed_reel": true,
+ "category": "AI News",
+ "emoji": "👀",
+ "headline": "What you tell Meta's AI could soon pick your *Instagram ads*",
+ "sub": "Meta's new Interests connector shares a summary of your Muse chats with Facebook and Instagram. Plus: ChatGPT Skydive lands on Windows, and Vivo's V80 FE hits India.",
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Meta has announced Interests, which it calls an \"optional new connector\" for Muse, its personal AI agent. It's rolling out to most regions over the coming days, Engadget reports.",
+    "Interests are summaries of your conversations with Muse. With the connector on, Meta can share them with its other apps, like Facebook and Instagram, to show you more personalised content, including ads and shopping recommendations."
+   ]
+  },
+  {
+   "heading": "How it works",
+   "points": [
+    "*Your chats become a summary*: Muse lists your tastes, hobbies and shopping preferences",
+    "*Facebook and Instagram use it*: Meta's example: talk to Muse about hiking and you might see more Reels of scenic trails and ads for hiking gear",
+    "*On by default for new users*: Axios says it is on for new Muse users with other profiles in their Meta account; existing users can opt in",
+    "*You can see and edit it*: open Muse's Settings, then the Interests connector, and ask the agent to remove interests you don't want shared",
+    "*Some topics are left out*: Meta says sensitive information such as sexual orientation and political beliefs is excluded"
+   ]
+  },
+  {
+   "heading": "Why it matters",
+   "paragraphs": [
+    "People tell AI agents a lot about their lives and plans. This is the first big step towards turning those chats into fuel for Meta's ad business, Axios notes. Meta says it won't use Interests to personalise ads before 31 March, so there's time to check your settings."
+   ],
+   "quote": "We are introducing Interests now so you have time to learn how it works and curate your interests",
+   "by": "Meta (via Engadget)"
+  },
+  {
+   "heading": "The catch",
+   "paragraphs": [
+    "Switching Interests off stops Meta sharing information from new chats, but it can keep using what was already shared, Meta's Vishal Shah told Axios. The connector also draws on chats you had before turning it on, and Shah wouldn't promise that people who opt out will always get the same features, pricing or usage limits."
+   ]
+  },
+  {
+   "heading": "Also new",
+   "points": [
+    "*ChatGPT's Skydive is now on Windows*: OpenAI's voice control for your computer arrived in the ChatGPT Windows app days after the Mac. Until 2 January, Plus and Business Standard subscribers can try it free for one hour a week (The Verge)",
+    "*Vivo V80 FE comes to India*: a 7,000 mAh battery with 90W charging, a 50MP main and 50MP ultra-wide camera, from ₹52,999 (8GB/128GB). It goes on sale on 23 December (Gizbot)"
+   ]
+  }
+ ],
+ "question": "Would you switch *Interests* on or off?",
+ "sources": [
+  {
+   "name": "Engadget — Meta can use your Muse conversations to personalize ads on Facebook and Instagram (18 Dec 2026)",
+   "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/"
+  },
+  {
+   "name": "Axios — Meta's AI ambitions circle back to advertising (19 Dec 2026)",
+   "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
+  },
+  {
+   "name": "MacRumors — Meta to Use Muse AI Chats for Facebook and Instagram Ads (18 Dec 2026)",
+   "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/"
+  },
+  {
+   "name": "The Verge — ChatGPT's Skydive voice control is now on Windows (18 Dec 2026)",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+  },
+  {
+   "name": "Gizbot — Vivo V80 FE Launched In India, Price Starts From Rs 52,999 (17 Dec 2026)",
+   "url": "https://www.gizbot.com/mobile/news/vivo-v80-fe-launched-in-india-price-starts-from-rs-52-999-130447.html"
+  }
+ ],
+ "captions": {
+  "instagram": "What you tell Meta's AI could soon pick your Instagram ads 👀📲\n\nMeta just launched Interests, an optional new connector for Muse, its personal AI agent. It's rolling out to most regions over the coming days.\nHow it works: Muse sums up your chats (hobbies, tastes, shopping plans) and shares that summary with Facebook and Instagram. Chat about hiking, and you may see more hiking reels and gear ads.\nWhy it matters to you: it's on by default for new Muse users. You can see and edit your summary in Muse settings, and Meta says ads won't use it before 31 March.\nThe catch: switching it off stops new sharing, but Meta can keep using what it already has.\n\nAlso new:\n💻 ChatGPT's Skydive now controls Windows PCs by voice; Plus users get 1 free hour a week until 2 Jan\n🔋 Vivo V80 FE with a 7,000 mAh battery goes on sale in India on 23 Dec, from ₹52,999\n\nWould you switch it on or off? 👇 Send this to the friend who tells AI everything.\n\nSources: Engadget, Axios, MacRumors, The Verge, Gizbot\nVoiceover is AI-generated.\nFollow @aaj__tech for the tech that matters\n\n#tech #ai #technews #aajtech #meta #instagram #privacy #aiagents",
+  "facebook": "What you tell Meta's AI could soon pick your Instagram ads 👀📲\n\nMeta just launched Interests, an optional new connector for Muse, its personal AI agent. It's rolling out to most regions over the coming days.\nHow it works: Muse sums up your chats (hobbies, tastes, shopping plans) and shares that summary with Facebook and Instagram. Chat about hiking, and you may see more hiking reels and gear ads.\nWhy it matters to you: it's on by default for new Muse users. You can see and edit your summary in Muse settings, and Meta says ads won't use it before 31 March.\nThe catch: switching it off stops new sharing, but Meta can keep using what it already has.\n\nAlso new:\n💻 ChatGPT's Skydive now controls Windows PCs by voice; Plus users get 1 free hour a week until 2 Jan\n🔋 Vivo V80 FE with a 7,000 mAh battery goes on sale in India on 23 Dec, from ₹52,999\n\nWould you switch it on or off? 👇 Send this to the friend who tells AI everything.\n\nSources: Engadget, Axios, MacRumors, The Verge, Gizbot\nVoiceover is AI-generated.\nFollow Aaj Tech for the tech that matters\n\n#tech #ai #technews #aajtech #meta #instagram #privacy #aiagents\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-19-launch-meta-muse-chats-instagram-ads.html",
+  "threads": "What you tell Meta's AI could soon pick your Instagram ads 👀\n\nMeta's new Interests connector lets its AI agent Muse share a summary of your chats with Facebook and Instagram, for content and, from 31 March, ads. It's on by default for new users. Here's how to check yours, plus 2 more launches:\nhttps://ashima1763.github.io/aajtech/articles/2026-12-19-launch-meta-muse-chats-instagram-ads.html",
+  "linkedin": "What you tell Meta's AI could soon pick your Instagram ads.\n\nMeta is rolling out Interests, an optional connector that lets its AI agent Muse share a summary of users' chats with Facebook and Instagram, on by default for new Muse users, with ads personalisation from no earlier than 31 March. Full story, plus ChatGPT Skydive on Windows and Vivo's V80 FE:\nhttps://ashima1763.github.io/aajtech/articles/2026-12-19-launch-meta-muse-chats-instagram-ads.html\n\n#AI #Privacy #Meta"
+ }
+}
