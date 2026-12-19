@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-19",
+  "time": "23:12",
+  "slot": "midnight",
+  "type": "post",
+  "category": "Big Tech",
+  "emoji": "📦",
+  "headline": "Amazon just teamed up with drone rival *Zipline* to fly your orders",
+  "sub": "Its first outside drone partner will carry ultrafast Amazon Now orders in the US from 2027.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Amazon and Zipline announced on 18 December that Zipline's drones will deliver Amazon orders, mostly for Amazon Now, Amazon's ultrafast delivery service, at locations around the US. Starting in 2027, eligible orders from select Amazon Now and Same-Day sites will get a Zipline drone option, with more locations added over time.",
+        "Axios reports it is Amazon's first partnership with an outside drone company. The deal is non-exclusive: Amazon will keep flying its own Prime Air drones from larger fulfilment sites, and Zipline will keep serving its other customers."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*2027*: when Zipline deliveries for Amazon begin",
+        "*About 300* US cities and towns get 30-minute Amazon Now delivery, Axios reports",
+        "*About a dozen* US states are reached by Amazon's own Prime Air drones, Amazon said",
+        "*Every 15 seconds*: how often Zipline says it makes a delivery somewhere in the world",
+        "*Nearly 150 million* autonomous miles flown, according to Zipline"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Amazon first announced Prime Air in 2013, a year before Zipline was founded, yet it is now bringing in a rival to grow faster. The two fly very differently: Zipline's drones stay more than 300 feet up and lower a pod on a tether, while Amazon's heavier drones hover around 13 feet before dropping a package, Axios reports. An Amazon spokesperson said noise was not the reason for the deal."
+      ]
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "Nothing changes until 2027, only select sites are included, and no cities have been named. The deal covers the US only, so drone delivery of Amazon orders in India is not part of it."
+      ]
+    }
+  ],
+  "question": "Would you take your Amazon order from a *drone*?",
+  "sources": [
+    {
+      "name": "Axios — Exclusive: Amazon taps Zipline for its first drone delivery partnership (18 Dec 2026)",
+      "url": "https://www.axios.com/2026/12/18/exclusive-amazon-zipline-first-drone-delivery-partnership"
+    },
+    {
+      "name": "Zipline Newsroom — Zipline, Amazon sign agreement for drone delivery across the country (18 Dec 2026)",
+      "url": "https://www.zipline.com/newsroom/zipline-amazon-sign-agreement-for-drone-delivery-across-the-country"
+    }
+  ],
+  "carousel": {
+    "category": "Big Tech",
+    "date": "19 Dec 2026",
+    "emoji": "📦",
+    "headline": "Amazon just teamed up with drone rival *Zipline* to fly your orders",
+    "sub": "Its first outside drone partner, for ultrafast Amazon Now orders",
+    "source": "Axios",
+    "sources": "Axios, Zipline",
+    "slides": [
+      {
+        "type": "stats",
+        "tag": "What happened",
+        "title": "A *first* for Amazon",
+        "stats": [
+          ["2027", "Zipline deliveries begin"],
+          ["~300", "US towns with 30-min Amazon Now"],
+          ["~12", "US states Prime Air reaches"]
+        ]
+      },
+      {
+        "type": "points",
+        "tag": "How it works",
+        "title": "Drones that *don't land*",
+        "points": [
+          "Zipline flies Amazon Now and Same-Day orders",
+          "Drone stays 300+ ft up, lowers a pod on a tether",
+          "Amazon's own drones hover ~13 ft to drop parcels",
+          "Non-exclusive: Amazon keeps its own drones too"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "Zipline says",
+        "title": "Built for *scale*",
+        "stats": [
+          ["15s", "one delivery somewhere, every 15 seconds"],
+          ["~150M", "autonomous miles flown"],
+          ["500+", "businesses and governments served"]
+        ]
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "US only, from *2027*",
+        "body": "Deliveries start in 2027, only from select Amazon Now and Same-Day sites, and no cities are named yet. It's US-only. Fun fact: Amazon announced Prime Air in 2013, a year before Zipline was founded.",
+        "red": true
+      }
+    ],
+    "question": "Would you take your Amazon order from a *drone*?"
+  },
+  "captions": {
+    "instagram": "Amazon just called in its drone rival 📦\n\nAmazon and Zipline signed a deal on 18 December: from 2027, Zipline's drones will deliver orders from select Amazon Now (30-minute delivery) and Same-Day sites in the US. Axios reports it's Amazon's first partnership with an outside drone company.\n\nZipline's drones stay 300+ feet up and lower a pod on a tether, while Amazon's own drones hover around 13 feet to drop parcels. Amazon will keep flying its own Prime Air drones too.\n\nThe catch: it starts only in 2027, at select sites, and it's US-only for now.\n\nWould you take your Amazon order from a drone? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Axios, Zipline\n\n#AajTech #Amazon #Zipline #Drones #DroneDelivery #AmazonNow #QuickCommerce #Ecommerce #Logistics #BigTech #TechNews #TechNewsIndia #Tech #Technology",
+    "facebook": "Amazon just called in its drone rival 📦\n\nAmazon and Zipline signed a deal on 18 December: from 2027, Zipline's drones will deliver orders from select Amazon Now (30-minute delivery) and Same-Day sites in the US. Axios reports it's Amazon's first partnership with an outside drone company.\n\nZipline's drones stay 300+ feet up and lower a pod on a tether, while Amazon's own drones hover around 13 feet to drop parcels. Amazon will keep flying its own Prime Air drones too.\n\nThe catch: it starts only in 2027, at select sites, and it's US-only for now.\n\nWould you take your Amazon order from a drone?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-19-amazon-taps-drone-rival-zipline.html",
+    "threads": "Amazon just signed its first deal with an outside drone company: rival Zipline 📦\n\nFrom 2027, Zipline drones will deliver orders from select Amazon Now and Same-Day sites in the US. Amazon keeps its own drones too.\n\nWould you take your order from a drone?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-19-amazon-taps-drone-rival-zipline.html\n\n#Amazon #Drones",
+    "linkedin": "Amazon has signed Zipline as its first outside drone delivery partner. From 2027, Zipline drones will carry eligible orders from select Amazon Now and Same-Day sites in the US, alongside Amazon's own Prime Air fleet.\n\nThe deal is non-exclusive, and Zipline keeps serving its 500+ other customers.\n\nFor operators: even the company that announced drone delivery in 2013 is choosing to partner rather than build everything in-house to scale faster. Expect more \"buy, don't build\" moves in last-mile logistics.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-19-amazon-taps-drone-rival-zipline.html\n\n#Logistics #DroneDelivery #Ecommerce"
+  }
+}
