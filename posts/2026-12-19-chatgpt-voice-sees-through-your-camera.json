@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-19",
+  "time": "16:30",
+  "slot": "1pm",
+  "type": "post",
+  "category": "AI News",
+  "emoji": "👀",
+  "headline": "ChatGPT can now *see* through your camera while you talk",
+  "sub": "OpenAI's new voice model listens, speaks and watches live video at the same time.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "OpenAI launched GPT-Live-1.2 on 18 December 2026, calling it its smartest and most natural-sounding voice model yet. The big change: during a voice chat, ChatGPT can now watch a live camera feed or your shared phone screen and talk you through what it sees, in real time.",
+        "OpenAI's examples include assembling furniture step by step, fixing a dishwasher, translating a menu or street sign while travelling, and getting help with an unfamiliar phone setting. To use it, you start a voice chat and tap the video icon; screen sharing sits in the + menu."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*41 voices* across 11 languages in ChatGPT, after 15 new ones, including Indian English",
+        "*40 voices* in the developer API, after 10 new ones, including Indian English",
+        "*4 of 5* video benchmarks where OpenAI says the model scored higher than or tied every rival it tested (its own evaluations)"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Voice assistants have mostly been blind. A model that can see and speak at once can coach you through a task as it happens, and developers can now build the same kind of agents through the OpenAI API. OpenAI highlights Be My Eyes, an app for blind and low-vision people, which has been testing it."
+      ],
+      "quote": "GPT-Live-1.2 gives people greater independence in everyday life",
+      "by": "Mike Buckley, CEO, Be My Eyes (via OpenAI)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "Live video and screen sharing are only for Plus, Pro, Business and Enterprise users, on iOS and Android. Free and Go users get a lighter model, GPT-Live-1.2 Quip, as their default voice. OpenAI also warns the model may miss quick movements, misread small text, or say you finished a step you actually skipped."
+      ]
+    }
+  ],
+  "question": "Would you let ChatGPT *see* your world?",
+  "sources": [
+    {
+      "name": "OpenAI — Introducing GPT-Live-1.2 with full-duplex video (18 Dec 2026)",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+      "name": "The Next Web — OpenAI's GPT-Live-1.2 lets ChatGPT see through your camera as it talks (18 Dec 2026)",
+      "url": "https://thenextweb.com/news/gpt-live-1-2-chatgpt-live-video-screen-sharing"
+    }
+  ],
+  "carousel": {
+    "category": "AI News",
+    "date": "19 Dec 2026",
+    "emoji": "👀",
+    "headline": "ChatGPT can now *see* through your camera while you talk",
+    "sub": "OpenAI's new voice model listens, speaks and watches at once",
+    "source": "OpenAI",
+    "sources": "OpenAI, The Next Web",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "A voice that *sees*",
+        "points": [
+          "New voice model GPT-Live-1.2, out 18 Dec",
+          "Point your camera, it guides you live",
+          "Share your phone screen for help",
+          "On iOS and Android, and in the API"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "More *voices* too",
+        "stats": [
+          ["41", "voices across 11 languages"],
+          ["15", "new ones, incl. Indian English"],
+          ["4/5", "video tests led or tied (OpenAI's own)"]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "Why it matters",
+        "quote": "GPT-Live-1.2 gives people greater independence in everyday life",
+        "by": "Mike Buckley, CEO, Be My Eyes (via OpenAI)"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Not on *free* plans",
+        "body": "Live video and screen sharing are only for Plus, Pro, Business and Enterprise. Free and Go get a lighter model without video. OpenAI warns it can miss quick moves or misread small text.",
+        "red": true
+      }
+    ],
+    "question": "Would you let ChatGPT *see* your world?"
+  },
+  "captions": {
+    "instagram": "ChatGPT can now SEE through your camera while you talk 👀🎙️\n\nOpenAI just launched GPT-Live-1.2, a voice model that listens, speaks and watches live video at the same time. Start a voice chat, tap the video icon, and point your phone at furniture you're assembling, a broken dishwasher or a menu in another language, and it talks you through it. You can also share your phone screen.\n\nThere are 15 new voices too, including Indian English, for 41 voices across 11 languages.\n\nThe catch: live video and screen sharing are only for Plus, Pro, Business and Enterprise users on iOS and Android. Free and Go users get a lighter model without video.\n\nWould you let ChatGPT see your world? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: OpenAI, The Next Web\n\n#AajTech #ChatGPT #OpenAI #GPTLive #AI #VoiceAI #AIAssistant #ArtificialIntelligence #AINews #TechNews #TechNewsIndia #AIIndia #NewFeature",
+    "facebook": "ChatGPT can now see through your camera while you talk 👀\n\nOpenAI just launched GPT-Live-1.2, a voice model that listens, speaks and watches live video at the same time. Start a voice chat, tap the video icon, and point your phone at furniture you're assembling, a broken dishwasher or a menu in another language, and it talks you through it. You can also share your phone screen.\n\nThere are 15 new voices too, including Indian English, for 41 voices across 11 languages.\n\nThe catch: live video and screen sharing are only for Plus, Pro, Business and Enterprise users on iOS and Android. Free and Go users get a lighter model without video.\n\nWould you let ChatGPT see your world?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-19-chatgpt-voice-sees-through-your-camera.html",
+    "threads": "ChatGPT can now see through your camera while you talk 👀\n\nOpenAI's new GPT-Live-1.2 voice model watches live video or your shared screen and guides you in real time. Plus a new Indian English voice.\n\nCatch: video is only on paid plans (Plus, Pro, Business, Enterprise).\n\nWould you let it watch?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-19-chatgpt-voice-sees-through-your-camera.html\n\n#ChatGPT #AI",
+    "linkedin": "OpenAI has launched GPT-Live-1.2, a full-duplex voice model that can listen, speak and watch a live camera feed or shared phone screen at the same time.\n\nIt is now ChatGPT's default voice model for Plus, Pro, Business and Enterprise users, with live video on iOS and Android, and it is available in the OpenAI API with video. A new speech_eagerness setting lets developers control how quickly the model jumps in.\n\nFor builders: real-time support agents that can see what the customer sees (a router, a form, a dashboard) are now buildable on a mainstream API. OpenAI says it can still miss quick movements or misread small text.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-19-chatgpt-voice-sees-through-your-camera.html\n\n#AI #OpenAI #VoiceAI"
+  }
+}
