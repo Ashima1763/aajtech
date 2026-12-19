@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-18",
+  "time": "23:12",
+  "slot": "midnight",
+  "type": "post",
+  "category": "Big Tech",
+  "emoji": "🔐",
+  "headline": "Microsoft just pulled its quantum-safe deadline to *2027*",
+  "sub": "Its critical products should switch to stronger encryption by the end of 2027, not 2029.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Microsoft said on 18 December that it now aims to move its critical products and services to quantum-safe, or post-quantum, cryptography (PQC) by the end of 2027. In June it had set 2029 as the target.",
+        "The plan uses hybrid cryptography, where today's algorithms and new PQC algorithms run together. Microsoft also joined the Post-Quantum Cryptography Alliance, a Linux Foundation project working on a standard way to swap encryption algorithms without rewriting apps. A detailed roadmap is due in late January 2027."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*End of 2027*: new target, down from 2029",
+        "*9 companies*, including Microsoft, Amazon, Apple, Google, Meta, OpenAI and Anthropic, backed a joint statement on faster PQC adoption",
+        "*2014*: the year Microsoft says its PQC research began",
+        "*2035 to 2030*: how far the US federal government has pulled in its own timeline, CyberScoop reports"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Encryption protects logins, payments and messages. Microsoft says it faces an AI-accelerated threat landscape, after frontier AI labs found that AI can find new attacks on the mathematics behind cryptography. Windows 11 24H2 and Windows Server 2025 already support new PQC algorithms such as ML-KEM, and Edge uses hybrid post-quantum key exchange by default, Neowin reports."
+      ],
+      "quote": "one of the most consequential security transitions our industry has faced",
+      "by": "Mark Russinovich, Microsoft Azure CTO (Microsoft Security Blog)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "Today's encryption has not been broken, and the US government says the AI discoveries do not pose an immediate, widespread threat, according to Neowin. The 2027 target covers Microsoft's critical products and services, and the full plan only arrives in late January."
+      ]
+    }
+  ],
+  "question": "Should *every* app go quantum-safe by 2027?",
+  "sources": [
+    {
+      "name": "Microsoft Security Blog — Accelerating the transition to stronger cryptography (18 Dec 2026)",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+    },
+    {
+      "name": "CyberScoop — Microsoft joins tech industry push for faster post-quantum encryption adoption (18 Dec 2026)",
+      "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
+    },
+    {
+      "name": "Neowin — Microsoft accelerates its post-quantum cryptography transition by two years (19 Dec 2026)",
+      "url": "https://www.neowin.net/news/microsoft-accelerates-its-post-quantum-cryptography-transition-by-two-years/"
+    }
+  ],
+  "carousel": {
+    "category": "Big Tech",
+    "date": "18 Dec 2026",
+    "emoji": "🔐",
+    "headline": "Microsoft just pulled its quantum-safe deadline to *2027*",
+    "sub": "Critical products switch to stronger encryption by end-2027",
+    "source": "Microsoft",
+    "sources": "Microsoft, CyberScoop, Neowin",
+    "slides": [
+      {
+        "type": "stats",
+        "tag": "What happened",
+        "title": "A *faster* switch",
+        "stats": [
+          [
+            "2027",
+            "new target, was 2029"
+          ],
+          [
+            "9",
+            "tech giants backing faster PQC"
+          ],
+          [
+            "Jan",
+            "detailed roadmap due"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "tag": "Why now",
+        "title": "*AI* changed the maths",
+        "body": "Microsoft says frontier AI labs found AI can find new attacks on the maths behind encryption. So it will run old and new quantum-safe algorithms together, and it joined a Linux Foundation group to make swapping them easier."
+      },
+      {
+        "type": "quote",
+        "tag": "Microsoft says",
+        "quote": "one of the most consequential security transitions our industry has faced",
+        "by": "Mark Russinovich, Microsoft Azure CTO"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Not broken *yet*",
+        "body": "Today's encryption has not been broken, and the US government says the AI finds are not an immediate, widespread threat. The 2027 goal covers critical products; the full plan comes in late January.",
+        "red": true
+      }
+    ],
+    "question": "Should *every* app go quantum-safe by 2027?"
+  },
+  "captions": {
+    "instagram": "Microsoft just hit fast-forward on encryption 🔐\n\nMicrosoft says its critical products and services should move to quantum-safe (post-quantum) cryptography by the end of 2027. The target it set in June was 2029.\n\nThe reason: frontier AI labs found that AI can find new attacks on the maths behind encryption. Microsoft will run old and new algorithms together, and it joined a Linux Foundation alliance to make swapping them easier. Amazon, Apple, Google, Meta, OpenAI and Anthropic also backed faster adoption.\n\nThe catch: today's encryption hasn't been broken, and the full roadmap only comes in late January.\n\nShould every app go quantum-safe by 2027? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Microsoft Security Blog, CyberScoop, Neowin\n\n#AajTech #Microsoft #Cybersecurity #Encryption #QuantumComputing #PostQuantum #AI #InfoSec #TechNews #TechNewsIndia #BigTech #Windows #Tech #Technology",
+    "facebook": "Microsoft just hit fast-forward on encryption 🔐\n\nMicrosoft says its critical products and services should move to quantum-safe (post-quantum) cryptography by the end of 2027. The target it set in June was 2029.\n\nThe reason: frontier AI labs found that AI can find new attacks on the maths behind encryption. Microsoft will run old and new algorithms together, and it joined a Linux Foundation alliance to make swapping them easier. Amazon, Apple, Google, Meta, OpenAI and Anthropic also backed faster adoption.\n\nThe catch: today's encryption hasn't been broken, and the full roadmap only comes in late January.\n\nShould every app go quantum-safe by 2027?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-18-microsoft-quantum-safe-deadline-2027.html",
+    "threads": "Microsoft moved its quantum-safe encryption deadline from 2029 to the end of 2027 🔐\n\nWhy: AI labs found AI can find new attacks on the maths behind encryption. Today's encryption isn't broken, but the switch is speeding up.\n\nShould every app go quantum-safe by 2027?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-18-microsoft-quantum-safe-deadline-2027.html\n\n#Microsoft #Cybersecurity",
+    "linkedin": "Microsoft has pulled its post-quantum cryptography target forward two years: critical products and services should move to hybrid quantum-safe cryptography by the end of 2027, instead of 2029.\n\nThe trigger, per Microsoft: frontier AI labs found AI can find new attacks on the mathematics behind cryptography. Microsoft also joined the Linux Foundation's Post-Quantum Cryptography Alliance, and a detailed roadmap is due in late January.\n\nFor builders: crypto agility (swapping algorithms by configuration, not rewrites) is becoming a near-term requirement, not a 2030s project.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-18-microsoft-quantum-safe-deadline-2027.html\n\n#Cybersecurity #PostQuantum #Microsoft"
+  }
+}
