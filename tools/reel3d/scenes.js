@@ -278,6 +278,47 @@ export const SCREENS = {
       });
     };
   },
+  // generic sign-in page asking for a one-time code; an AI assistant finds it in email, waits for the user's OK, fills it.
+  // o: {top, title, sub, code:'482916', findAt, okAt, fillAt, doneAt, find:'Code found in your email', done:'Signed in'}
+  otp(o) {
+    return (x, w, h, t) => {
+      const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#15152a'); gr.addColorStop(1, '#0a0a14'); x.fillStyle = gr; x.fillRect(0, 0, w, h);
+      x.fillStyle = '#9a9ab0'; x.font = FONT(600, 26); x.fillText(o.top || 'Sign in', 40, 100);
+      x.fillStyle = '#fff'; x.font = FONT(800, 44); x.fillText(o.title || 'Enter the code', 40, 175);
+      x.fillStyle = '#9a9ab0'; x.font = FONT(500, 25); x.fillText(o.sub || 'We sent a 6-digit code to your email', 40, 222);
+      const code = o.code || '482916', fillAt = o.fillAt ?? 2.2, bw = 66, gap = (w - 80 - bw * 6) / 5;
+      for (let i = 0; i < 6; i++) {
+        const bx = 40 + i * (bw + gap), by = 270, on = t > fillAt + i * 0.13;
+        x.fillStyle = on ? 'rgba(255,138,31,0.18)' : 'rgba(255,255,255,0.07)'; rr(x, bx, by, bw, 92, 16); x.fill();
+        x.strokeStyle = on ? '#FF8A1F' : 'rgba(255,255,255,0.25)'; x.lineWidth = 3; rr(x, bx, by, bw, 92, 16); x.stroke();
+        if (on) { x.fillStyle = '#fff'; x.font = FONT(800, 50); x.textAlign = 'center'; x.fillText(code[i], bx + bw / 2, by + 64); x.textAlign = 'left'; }
+      }
+      // assistant card
+      const a = clamp((t - (o.findAt ?? 0.6)) / 0.4);
+      if (a > 0) {
+        const y = 420 + (1 - easeOut(a)) * 30; x.globalAlpha = a;
+        x.fillStyle = 'rgba(255,255,255,0.08)'; rr(x, 30, y, w - 60, 250, 28); x.fill();
+        x.strokeStyle = 'rgba(255,214,10,0.7)'; x.lineWidth = 3; rr(x, 30, y, w - 60, 250, 28); x.stroke();
+        x.font = FONT(400, 46); x.fillStyle = '#fff'; x.fillText('✉️', 54, y + 72);
+        x.font = FONT(700, 29); x.fillText(o.find || 'Code found in your email', 125, y + 58);
+        x.fillStyle = '#9a9ab0'; x.font = FONT(500, 23); x.fillText(o.findSub || 'AI assistant · browser task', 125, y + 96);
+        const ok = t > (o.okAt ?? 1.6);
+        x.fillStyle = ok ? '#FF8A1F' : 'rgba(255,255,255,0.12)'; rr(x, 54, y + 140, w - 108, 76, 38); x.fill();
+        x.fillStyle = ok ? '#0a0a14' : '#fff'; x.font = FONT(800, 30); x.textAlign = 'center';
+        x.fillText(ok ? 'Approved ✓' : 'Allow it to fill the code?', w / 2, y + 189); x.textAlign = 'left';
+        x.globalAlpha = 1;
+      }
+      const d = clamp((t - (o.doneAt ?? 3.2)) / 0.4);
+      if (d > 0) {
+        x.globalAlpha = d; const y = 720;
+        x.fillStyle = 'rgba(255,138,31,0.16)'; rr(x, 30, y, w - 60, 130, 28); x.fill();
+        x.fillStyle = '#FF8A1F'; x.beginPath(); x.arc(100, y + 65, 30, 0, 7); x.fill();
+        x.strokeStyle = '#0a0a14'; x.lineWidth = 8; x.beginPath(); x.moveTo(86, y + 65); x.lineTo(97, y + 77); x.lineTo(116, y + 52); x.stroke();
+        x.fillStyle = '#fff'; x.font = FONT(800, 34); x.fillText(o.done || 'Signed in', 155, y + 78);
+        x.globalAlpha = 1;
+      }
+    };
+  },
   update(o) {
     return (x, w, h, t) => {
       x.fillStyle = '#0e0e18'; x.fillRect(0, 0, w, h);

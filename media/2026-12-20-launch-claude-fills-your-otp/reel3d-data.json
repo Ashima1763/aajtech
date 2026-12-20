@@ -1,0 +1,527 @@
+{
+ "date": "20 Dec 2026",
+ "end": 60.65,
+ "fps": 30,
+ "renderScale": 0.6667,
+ "headline": "This AI can now find your *OTP* and type it in for you",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 3.93,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "Anthropic, ProPakistani, BigGo",
+   "type": "phone",
+   "opts": {
+    "screen": {
+     "type": "otp",
+     "top": "Sign in · booking site",
+     "title": "Enter the code",
+     "code": "482916",
+     "findAt": 0.4,
+     "okAt": 1.5,
+     "fillAt": 1.9,
+     "doneAt": 2.9
+    },
+    "r0": 9.2,
+    "r1": 7.6,
+    "spinFrom": -0.5,
+    "spinTo": 0.25
+   }
+  },
+  {
+   "start": 3.93,
+   "end": 10.06,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "Anthropic, ProPakistani, BigGo",
+   "type": "phone",
+   "opts": {
+    "screen": {
+     "type": "update",
+     "top": "Claude · browser tasks",
+     "version": "2 tricks",
+     "status": "Rolling out now",
+     "items": [
+      [
+       "🔑",
+       "Saved logins",
+       "Signs in for you"
+      ],
+      [
+       "🔢",
+       "Verification codes",
+       "Finds them and fills them"
+      ],
+      [
+       "✅",
+       "Your OK first",
+       "Before it fills a code"
+      ]
+     ]
+    },
+    "r0": 8.8,
+    "r1": 7.4,
+    "spinFrom": 0.5,
+    "spinTo": -0.2
+   }
+  },
+  {
+   "start": 10.06,
+   "end": 13.92,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "Anthropic, ProPakistani, BigGo",
+   "type": "counter",
+   "opts": {
+    "text": "TEAM PLANS",
+    "size": 0.27,
+    "sub": "Finds two-step codes",
+    "subScale": 0.0026
+   }
+  },
+  {
+   "start": 13.92,
+   "end": 19.52,
+   "label": "02 · HOW IT WORKS",
+   "src": "Anthropic, ProPakistani, BigGo",
+   "type": "signal",
+   "opts": {
+    "srcTitle": "AI assistant",
+    "ask": "This site needs a code…",
+    "targets": [
+     {
+      "shape": "mail",
+      "label": "Checks your email",
+      "at": 0.6
+     },
+     {
+      "shape": "box",
+      "label": "Finds the code",
+      "at": 2.0
+     },
+     {
+      "shape": "ticket",
+      "label": "Fills it in",
+      "at": 3.4
+     }
+    ],
+    "stagger": 0.25
+   }
+  },
+  {
+   "start": 19.52,
+   "end": 21.61,
+   "label": "02 · HOW IT WORKS",
+   "src": "Anthropic, ProPakistani, BigGo",
+   "type": "phone",
+   "opts": {
+    "screen": {
+     "type": "otp",
+     "top": "Sign in · booking site",
+     "title": "Enter the code",
+     "code": "730154",
+     "findAt": 0.0,
+     "okAt": 0.9,
+     "fillAt": 1.1,
+     "doneAt": 1.7
+    },
+    "r0": 8.2,
+    "r1": 7.0,
+    "spinFrom": -0.35,
+    "spinTo": 0.2
+   }
+  },
+  {
+   "start": 21.61,
+   "end": 27.32,
+   "label": "03 · WHY IT MATTERS",
+   "src": "Anthropic, ProPakistani, BigGo",
+   "type": "phone",
+   "opts": {
+    "screen": {
+     "type": "agent",
+     "title": "Your tasks",
+     "sub": "Hand off the boring stuff",
+     "ask": "Fill this form for me",
+     "gap": 1.3,
+     "tasks": [
+      [
+       "Signed in for you",
+       "Saved login, your OK",
+       "🔑"
+      ],
+      [
+       "Code filled",
+       "Found in your email",
+       "🔢"
+      ],
+      [
+       "Form done",
+       "No copy-paste",
+       "📝"
+      ]
+     ]
+    },
+    "r0": 8.4,
+    "r1": 7.2,
+    "spinFrom": -0.45,
+    "spinTo": 0.25
+   }
+  },
+  {
+   "start": 27.32,
+   "end": 31.4,
+   "label": "04 · THE CATCH",
+   "src": "Anthropic, ProPakistani, BigGo",
+   "type": "phone",
+   "opts": {
+    "screen": {
+     "type": "update",
+     "top": "Before you switch it on",
+     "version": "The catch",
+     "status": "Worth knowing",
+     "items": [
+      [
+       "👀",
+       "It sees the codes",
+       "Claude reads them to fill them"
+      ],
+      [
+       "🔐",
+       "You still approve",
+       "Each code, each time"
+      ]
+     ]
+    },
+    "r0": 8.8,
+    "r1": 7.4,
+    "spinFrom": 0.5,
+    "spinTo": -0.2
+   }
+  },
+  {
+   "start": 31.4,
+   "end": 35.32,
+   "label": "04 · THE CATCH",
+   "src": "Anthropic, ProPakistani, BigGo",
+   "type": "counter",
+   "opts": {
+    "text": "US ONLY",
+    "size": 0.36,
+    "sub": "Saved logins, for now",
+    "subScale": 0.0022
+   }
+  },
+  {
+   "start": 35.32,
+   "end": 37.46,
+   "label": "05 · ALSO NEW",
+   "src": "EFF, Digital Trends",
+   "type": "counter",
+   "opts": {
+    "text": "+2",
+    "size": 1.0,
+    "sub": "More launches worth knowing",
+    "subScale": 0.0026
+   }
+  },
+  {
+   "start": 37.46,
+   "end": 44.65,
+   "label": "05 · ALSO NEW",
+   "src": "EFF, Digital Trends",
+   "type": "laptop",
+   "opts": {
+    "title": "Search results",
+    "fields": [
+     [
+      "AI Overview",
+      "Hidden"
+     ],
+     [
+      "You get",
+      "Just the links"
+     ]
+    ],
+    "panel": "Free extension",
+    "steps": [
+     "Searching",
+     "AI summary removed",
+     "Links only"
+    ],
+    "tags": [
+     "Free · open source"
+    ],
+    "tagY": 2.05
+   }
+  },
+  {
+   "start": 44.65,
+   "end": 48.33,
+   "label": "06 · ALSO NEW",
+   "src": "MySmartPrice, Gizbot",
+   "type": "counter",
+   "opts": {
+    "from": 0,
+    "to": 6000,
+    "suffix": " mAh",
+    "countDur": 1.4,
+    "size": 0.27,
+    "sub": "Lava Bold N4 5G · ₹13,999",
+    "subScale": 0.0026
+   }
+  },
+  {
+   "start": 48.33,
+   "end": 53.99,
+   "label": "06 · ALSO NEW",
+   "src": "MySmartPrice, Gizbot",
+   "type": "phone",
+   "opts": {
+    "screen": {
+     "type": "update",
+     "top": "New phone · India",
+     "version": "₹13,999",
+     "status": "On sale now · Amazon",
+     "items": [
+      [
+       "🔋",
+       "6,000 mAh",
+       "18W charging"
+      ],
+      [
+       "📱",
+       "6.75-inch, 120Hz",
+       "HD+ display"
+      ],
+      [
+       "🗣️",
+       "Vayu AI assistant",
+       "12+ Indian languages"
+      ]
+     ]
+    },
+    "r0": 8.8,
+    "r1": 7.4,
+    "spinFrom": 0.5,
+    "spinTo": -0.2
+   }
+  },
+  {
+   "start": 53.99,
+   "end": 60.65,
+   "label": "07 · FOLLOW",
+   "src": "",
+   "type": "outro",
+   "opts": {}
+  }
+ ],
+ "captions": [
+  [
+   0.27,
+   "This AI can"
+  ],
+  [
+   0.88,
+   "now find your"
+  ],
+  [
+   1.59,
+   "OTP and type it"
+  ],
+  [
+   2.42,
+   "in for you."
+  ],
+  [
+   3.88,
+   "Anthropic's Claude just"
+  ],
+  [
+   4.92,
+   "got two new tricks"
+  ],
+  [
+   5.74,
+   "for browser tasks."
+  ],
+  [
+   7.34,
+   "It can save"
+  ],
+  [
+   7.82,
+   "your logins and sign"
+  ],
+  [
+   8.71,
+   "in for you."
+  ],
+  [
+   10.01,
+   "And on Team plans,"
+  ],
+  [
+   10.95,
+   "it can find"
+  ],
+  [
+   11.53,
+   "a two-step verification code."
+  ],
+  [
+   13.87,
+   "When a site"
+  ],
+  [
+   14.41,
+   "asks for a code,"
+  ],
+  [
+   15.2,
+   "Claude checks your"
+  ],
+  [
+   16.08,
+   "connected apps, like"
+  ],
+  [
+   17.07,
+   "email, finds it, and"
+  ],
+  [
+   18.05,
+   "fills it in."
+  ],
+  [
+   19.47,
+   "But only after"
+  ],
+  [
+   20.14,
+   "you say okay."
+  ],
+  [
+   21.56,
+   "So you can"
+  ],
+  [
+   22.09,
+   "hand off boring jobs,"
+  ],
+  [
+   23.19,
+   "like filling forms,"
+  ],
+  [
+   24.2,
+   "without jumping between apps"
+  ],
+  [
+   25.67,
+   "to copy codes."
+  ],
+  [
+   27.27,
+   "The catch?"
+  ],
+  [
+   28.56,
+   "Claude can"
+  ],
+  [
+   28.99,
+   "see those codes."
+  ],
+  [
+   30.47,
+   "And saved logins"
+  ],
+  [
+   31.36,
+   "work only in"
+  ],
+  [
+   32.03,
+   "the US for now,"
+  ],
+  [
+   32.86,
+   "and many banks"
+  ],
+  [
+   33.64,
+   "can't be saved."
+  ],
+  [
+   35.27,
+   "Two more"
+  ],
+  [
+   35.61,
+   "launches worth knowing."
+  ],
+  [
+   37.41,
+   "A free extension"
+  ],
+  [
+   38.4,
+   "from digital rights group"
+  ],
+  [
+   39.6,
+   "EFF hides Google's"
+  ],
+  [
+   40.5,
+   "AI Overviews,"
+  ],
+  [
+   41.78,
+   "on Chrome,"
+  ],
+  [
+   42.62,
+   "Firefox and Safari."
+  ],
+  [
+   44.6,
+   "And Lava's Bold N4 5G"
+  ],
+  [
+   46.4,
+   "is on sale on Amazon"
+  ],
+  [
+   48.28,
+   "for ₹13,999,"
+  ],
+  [
+   51.12,
+   "with a 6,000 mAh battery."
+  ],
+  [
+   53.94,
+   "Send this to"
+  ],
+  [
+   54.58,
+   "the friend who"
+  ],
+  [
+   55.33,
+   "always asks you"
+  ],
+  [
+   56.13,
+   "for the OTP."
+  ],
+  [
+   57.64,
+   "Follow Aaj Tech for"
+  ],
+  [
+   58.45,
+   "the tech that matters."
+  ]
+ ]
+}

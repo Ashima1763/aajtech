@@ -1,0 +1,45 @@
+{
+ "voice_source": "Kokoro on Ashima's Mac (default voice and speed, file reel-2026-12-20)",
+ "note": "Voice sped up 8% (atempo 1.08) in the cloud; visuals rendered with tools/reel3d (Three.js, new 'otp' phone screen). No AI-video hero shot (vidIQ balance 32 credits).",
+ "lines": [
+  "This AI can now find your OTP and type it in for you.",
+  "Anthropic's Claude just got two new tricks for browser tasks. It can save your logins and sign in for you. And on Team plans, it can find a two-step verification code.",
+  "When a site asks for a code, Claude checks your connected apps, like email, finds it, and fills it in. But only after you say okay.",
+  "So you can hand off boring jobs, like filling forms, without jumping between apps to copy codes.",
+  "The catch? Claude can see those codes. And saved logins work only in the US for now, and many banks can't be saved.",
+  "Two more launches worth knowing.",
+  "A free extension from digital rights group EFF hides Google's AI Overviews, on Chrome, Firefox and Safari.",
+  "And Lava's Bold N4 5G is on sale on Amazon for thirteen thousand nine hundred ninety-nine rupees, with a six thousand milliamp-hour battery.",
+  "Send this to the friend who always asks you for the OTP. Follow Aaj Tech for the tech that matters."
+ ],
+ "sources": [
+  {
+   "name": "Anthropic — Saved logins for Claude's browser tasks, Claude changelog (18 Dec 2026)",
+   "url": "https://claude.com/changelog/saved-logins-for-browser-tasks"
+  },
+  {
+   "name": "ProPakistani — Claude can now read the codes you're told never to share (19 Dec 2026)",
+   "url": "https://propakistani.pk/2026/12/19/claude-can-now-read-the-codes-youre-told-never-to-share/"
+  },
+  {
+   "name": "BigGo Finance — Claude now automatically retrieves and enters two-factor authentication codes, launched on Team plan (19 Dec 2026)",
+   "url": "https://finance.biggo.com/news/193279be-091d-46ad-abdf-3dce99b935a6"
+  },
+  {
+   "name": "EFF — EFF launches tool to help people take control of AI (14 Dec 2026)",
+   "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai"
+  },
+  {
+   "name": "Digital Trends — Google just let schools avoid AI in Search. EFF's free extension lets you do the same (18 Dec 2026)",
+   "url": "https://www.digitaltrends.com/computing/google-just-let-schools-avoid-ai-in-search-effs-free-extension-lets-you-do-the-same-on-mobile-and-desktop/"
+  },
+  {
+   "name": "MySmartPrice — Lava Bold N4 5G goes on sale in India at ₹12,499 with 6,000mAh battery (18 Dec 2026)",
+   "url": "https://www.mysmartprice.com/personal-tech/mobiles/mobiles-news/lava-bold-n4-5g-goes-on-sale-in-india-at-₹12499-with-6000mah-battery-120hz-display/"
+  },
+  {
+   "name": "Gizbot — Lava Bold N4 5G and Bold N4 Pro 4G launched in India (9 Dec 2026)",
+   "url": "https://www.gizbot.com/mobile/news/lava-bold-n4-5g-bold-n4-pro-4g-launched-india-price-specs-130211.html"
+  }
+ ]
+}
