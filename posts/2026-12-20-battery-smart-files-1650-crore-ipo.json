@@ -63,9 +63,18 @@
         "tag": "What happened",
         "title": "Draft papers sent to *Sebi*",
         "stats": [
-          ["₹1,650 Cr", "total IPO size"],
-          ["₹1,500 Cr", "new shares (fresh money)"],
-          ["₹150 Cr", "sold by existing holders"]
+          [
+            "₹1,650 Cr",
+            "total IPO size"
+          ],
+          [
+            "₹1,500 Cr",
+            "new shares (fresh money)"
+          ],
+          [
+            "₹150 Cr",
+            "sold by existing holders"
+          ]
         ]
       },
       {
@@ -84,9 +93,18 @@
         "tag": "By the numbers",
         "title": "Growing *fast*",
         "stats": [
-          ["₹315 Cr", "FY26 revenue, up 33%"],
-          ["3 lakh+", "batteries deployed"],
-          ["1,310", "swap stations, 80+ cities"]
+          [
+            "₹315 Cr",
+            "FY26 revenue, up 33%"
+          ],
+          [
+            "3 lakh+",
+            "batteries deployed"
+          ],
+          [
+            "1,310",
+            "swap stations, 80+ cities"
+          ]
         ]
       },
       {
@@ -115,5 +133,6 @@
     "facebook": "An Indian EV startup is heading for the stock market 🔋\n\nBattery Smart, which lets e-rickshaw and e-scooter drivers swap a drained battery for a charged one, has filed draft papers with Sebi for a ₹1,650 crore IPO: ₹1,500 crore of new shares and ₹150 crore sold by existing shareholders.\n\nIts FY26 revenue was ₹315 crore, up 33%. It has 3 lakh+ batteries out, 1 lakh+ monthly active drivers and about 1,310 swap stations across 80+ cities. Founded in 2019 by IIT Kanpur alumni Pulkit Khurana and Siddharth Sikka, it's backed by Tiger Global and Blume Ventures.\n\nThe catch: Sebi still has to review the papers, and there's no listing date or valuation yet.\n\nBattery swapping or home charging: which is the future of India's EVs?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-20-battery-smart-files-1650-crore-ipo.html",
     "threads": "Battery Smart, the EV battery-swapping startup for e-rickshaws and e-scooters, just filed for a ₹1,650 crore IPO 🔋\n\nFY26 revenue: ₹315 crore (+33%). 1,310 swap stations in 80+ cities.\n\nSwapping or home charging: which wins in India?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-20-battery-smart-files-1650-crore-ipo.html\n\n#BatterySmart #EV",
     "linkedin": "Battery Smart has filed its DRHP with Sebi for a ₹1,650 crore IPO, of which ₹1,500 crore is fresh capital to expand its battery-swapping network and repay debt.\n\nFY26 revenue rose 33% to ₹315 crore, with 3 lakh+ batteries deployed and 1 lakh+ monthly active drivers across 80+ cities. Entrackr reports the EBITDA margin improved from -11% to -3%, and turned positive in the June 2026 quarter.\n\nFor builders: energy-as-a-service for India's commercial two- and three-wheelers is moving from venture bet to public-market test. How investors price it will set the bar for the next wave of EV infrastructure startups.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-20-battery-smart-files-1650-crore-ipo.html\n\n#EV #Startups #IPO"
-  }
+  },
+  "instagram_url": "https://www.instagram.com/p/DhLf1Lzk2qy/"
 }
