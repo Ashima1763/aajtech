@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-20",
+  "time": "23:55",
+  "slot": "1pm",
+  "type": "post",
+  "category": "Tech News",
+  "emoji": "⚛️",
+  "headline": "India is about to unveil its own homegrown *quantum chip*",
+  "sub": "Andhra Pradesh will show an indigenously designed quantum processor at Amaravati's Quantum Leap Day on 21 December.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "The Andhra Pradesh government said on Sunday that an indigenously designed quantum processor will be unveiled on Monday, 21 December, at Quantum Leap Day in Vijayawada, IANS reports. The packaged processor will be handed to Chief Minister N. Chandrababu Naidu, and IT Minister Nara Lokesh will give the keynote.",
+        "The event is run by Amaravati Quantum Valley, the state's quantum hub, under the theme \"Built in Amaravati. Made for the World.\" The reports do not yet name the chip's builder or say how many qubits it has."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*13* MoUs to be signed with tech firms, IIT and IIIT hubs, chip design firms and quantum start-ups",
+        "*18* launches and announcements planned on the day, WION reports",
+        "*7* quantum start-ups pitching, alongside 8 Indian quantum builders",
+        "*2* quantum algorithms to be run live in collaboration with IBM",
+        "*7* research hubs under the new Amaravati Quantum and AI Innovation Centre"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Beyond the chip, the state plans to flag off export orders for Amaravati-built quantum systems to the US and Europe, announce an open quantum foundry so researchers and start-ups can make chips at home, and show a homegrown quantum control system, parts India mostly imports today. A national open-source quantum operating system, Bharat Quantum OS, and a C-DAC quantum centre for cybersecurity with a public sector bank will also launch."
+      ]
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "Key details are still missing: who designed the processor, how many qubits it has and what it can do have not been disclosed. Until it is shown and tested, it is an announcement, not a benchmark."
+      ]
+    }
+  ],
+  "question": "Can India become a *quantum superpower*?",
+  "sources": [
+    {
+      "name": "IANS via Morung Express — India's own quantum processor set to be unveiled in Vijayawada on Monday (20 Dec 2026)",
+      "url": "https://www.morungexpress.com/indias-own-quantum-processor-set-to-be-unveiled-in-vijayawada-on-monday"
+    },
+    {
+      "name": "WION — India's own quantum chip to debut as Amaravati prepares to unveil homegrown technology (20 Dec 2026)",
+      "url": "https://www.wionews.com/world/india-s-own-quantum-chip-to-debut-as-amaravati-prepares-to-unveil-homegrown-technology-1797762054845"
+    },
+    {
+      "name": "ETV Bharat — Andhra Pradesh to hold 'Quantum Leap Day' on December 21 (18 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/state/andhra-pradesh-to-hold-quantum-leap-day-on-december-21-enn26121804217"
+    }
+  ],
+  "carousel": {
+    "category": "Tech News",
+    "date": "20 Dec 2026",
+    "emoji": "⚛️",
+    "headline": "India is about to unveil its own homegrown *quantum chip*",
+    "sub": "An indigenously designed processor debuts in Amaravati on 21 Dec",
+    "source": "IANS",
+    "sources": "IANS, WION, ETV Bharat",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "Made in *Amaravati*",
+        "points": [
+          "Unveiling on Monday, 21 Dec, in Vijayawada",
+          "Packaged processor goes to CM Chandrababu Naidu",
+          "IT Minister Nara Lokesh gives the keynote",
+          "Run by Amaravati Quantum Valley"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "A big *quantum day*",
+        "stats": [
+          ["13", "MoUs to be signed"],
+          ["18", "launches and announcements"],
+          ["7", "quantum start-ups pitching"]
+        ]
+      },
+      {
+        "type": "points",
+        "tag": "Why it matters",
+        "title": "Not just *a chip*",
+        "points": [
+          "Quantum system exports to the US and Europe",
+          "An open quantum foundry to make chips at home",
+          "Bharat Quantum OS, open source",
+          "2 algorithms run live with IBM"
+        ]
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Details still *missing*",
+        "body": "Who designed the processor, how many qubits it has and what it can do haven't been disclosed yet. Until it's shown and tested, it's an announcement, not a benchmark.",
+        "red": true
+      }
+    ],
+    "question": "Can India become a *quantum superpower*?"
+  },
+  "captions": {
+    "instagram": "India is about to show off its own quantum chip ⚛️\n\nOn Monday, 21 December, an indigenously designed quantum processor will be unveiled at Quantum Leap Day in Vijayawada and handed to Andhra Pradesh CM Chandrababu Naidu, IANS reports.\n\nIt's a big day for Amaravati Quantum Valley: 13 MoUs, 18 launches, export orders for quantum systems to the US and Europe, an open quantum foundry, Bharat Quantum OS (open source) and 2 quantum algorithms run live with IBM.\n\nThe catch: the builder, the qubit count and what the chip can do haven't been disclosed yet.\n\nCan India become a quantum superpower? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: IANS, WION, ETV Bharat\n\n#AajTech #Quantum #QuantumComputing #QuantumChip #MadeInIndia #Amaravati #AndhraPradesh #DeepTech #Semiconductors #IndiaTech #TechNews #TechNewsIndia #Technology",
+    "facebook": "India is about to show off its own quantum chip ⚛️\n\nOn Monday, 21 December, an indigenously designed quantum processor will be unveiled at Quantum Leap Day in Vijayawada and handed to Andhra Pradesh CM Chandrababu Naidu, IANS reports.\n\nIt's a big day for Amaravati Quantum Valley: 13 MoUs, 18 launches, export orders for quantum systems to the US and Europe, an open quantum foundry, Bharat Quantum OS (open source) and 2 quantum algorithms run live with IBM.\n\nThe catch: the builder, the qubit count and what the chip can do haven't been disclosed yet.\n\nCan India become a quantum superpower?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-20-india-unveils-own-quantum-chip-amaravati.html",
+    "threads": "India is about to unveil its own quantum chip ⚛️\n\nAn indigenously designed quantum processor debuts on 21 Dec at Quantum Leap Day in Vijayawada, with quantum exports to the US and Europe and an open quantum foundry also planned. Qubit count not disclosed yet.\n\nCan India become a quantum superpower?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-20-india-unveils-own-quantum-chip-amaravati.html\n\n#Quantum #MadeInIndia",
+    "linkedin": "Andhra Pradesh will unveil an indigenously designed quantum processor on 21 December at Quantum Leap Day in Vijayawada, run by Amaravati Quantum Valley.\n\nThe day also brings 13 MoUs, export orders for Amaravati-built quantum systems to the US and Europe, an open quantum foundry for domestic chip-making and an open-source Bharat Quantum OS.\n\nFor builders: a shared foundry and homegrown control systems could lower the barrier for Indian quantum start-ups. The open question is the chip's specs, which haven't been disclosed yet.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-20-india-unveils-own-quantum-chip-amaravati.html\n\n#QuantumComputing #DeepTech #India"
+  }
+}
