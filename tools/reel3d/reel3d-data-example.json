@@ -1,447 +1,451 @@
 {
- "theme": "neon-grid",
- "date": "15 Dec 2026",
- "end": 64.3,
+ "date": "20 Dec 2026",
+ "end": 60.65,
  "fps": 30,
  "renderScale": 0.6667,
- "headline": "Google's free AI will now *phone a shop* and book for you",
+ "headline": "This AI can now find your *OTP* and type it in for you",
  "scenes": [
   {
    "start": 0,
-   "end": 10.0,
+   "end": 3.93,
    "label": "01 / 07 · THE LAUNCH",
-   "src": "TechCrunch, Reuters",
-   "type": "phone",
+   "src": "Anthropic, ProPakistani, BigGo",
+   "type": "otpslots",
    "opts": {
-    "screen": {
-     "type": "agent",
-     "title": "Agent",
-     "sub": "One thread. It keeps working.",
-     "ask": "Book a haircut for Saturday",
-     "gap": 1.6,
-     "tasks": [
-      [
-       "Checked your Calendar",
-       "Saturday 5 pm is free",
-       "📅"
-      ],
-      [
-       "Calling the salon",
-       "Asking for a 5 pm slot",
-       "📞"
-      ],
-      [
-       "Booked · 5 pm Saturday",
-       "Summary sent to you",
-       "✅"
-      ]
-     ]
-    },
-    "r0": 7.0,
-    "r1": 5.9
+    "code": "482916",
+    "at": 0.35,
+    "gap": 0.32
    }
   },
   {
-   "start": 10.0,
-   "end": 18.6,
+   "start": 3.93,
+   "end": 10.06,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "Anthropic, ProPakistani, BigGo",
+   "type": "vault",
+   "opts": {
+    "openAt": 1.2
+   },
+   "chips": [
+    [
+     "Saves your logins",
+     2.4
+    ],
+    [
+     "Signs in for you",
+     3.3
+    ]
+   ]
+  },
+  {
+   "start": 10.06,
+   "end": 13.92,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "Anthropic, ProPakistani, BigGo",
+   "type": "counter",
+   "opts": {
+    "text": "TEAM PLANS",
+    "size": 0.27,
+    "sub": "Finds two-step codes",
+    "subScale": 0.0026
+   }
+  },
+  {
+   "start": 13.92,
+   "end": 19.52,
    "label": "02 · HOW IT WORKS",
-   "src": "TechCrunch, Reuters",
+   "src": "Anthropic, ProPakistani, BigGo",
+   "type": "envelopes",
+   "opts": {
+    "code": "730154",
+    "findAt": 1.6
+   },
+   "chips": [
+    [
+     "Checks your email",
+     0.4
+    ],
+    [
+     "Finds the code",
+     1.9
+    ],
+    [
+     "Fills it in",
+     3.1
+    ]
+   ]
+  },
+  {
+   "start": 19.52,
+   "end": 21.61,
+   "label": "02 · HOW IT WORKS",
+   "src": "Anthropic, ProPakistani, BigGo",
+   "type": "approve",
+   "opts": {
+    "onAt": 0.5
+   },
+   "chips": [
+    [
+     "Only after your OK",
+     0.9
+    ]
+   ]
+  },
+  {
+   "start": 21.61,
+   "end": 27.32,
+   "label": "03 · WHY IT MATTERS",
+   "src": "Anthropic, ProPakistani, BigGo",
+   "type": "conveyor",
+   "opts": {},
+   "chips": [
+    [
+     "Boring forms, done for you",
+     0.6
+    ]
+   ]
+  },
+  {
+   "start": 27.32,
+   "end": 31.4,
+   "label": "04 · THE CATCH",
+   "src": "Anthropic, ProPakistani, BigGo",
+   "type": "eye",
+   "opts": {
+    "code": "482916"
+   },
+   "chips": [
+    [
+     "Claude sees the codes",
+     0.7
+    ]
+   ]
+  },
+  {
+   "start": 31.4,
+   "end": 35.32,
+   "label": "04 · THE CATCH",
+   "src": "Anthropic, ProPakistani, BigGo",
+   "type": "bank",
+   "opts": {
+    "noAt": 0.9
+   },
+   "chips": [
+    [
+     "US only, for now",
+     1.5
+    ],
+    [
+     "Many banks can't be saved",
+     2.2
+    ]
+   ]
+  },
+  {
+   "start": 35.32,
+   "end": 37.46,
+   "label": "05 · ALSO NEW",
+   "src": "EFF, Digital Trends",
+   "type": "counter",
+   "opts": {
+    "text": "+2",
+    "size": 1.0,
+    "sub": "More launches worth knowing",
+    "subScale": 0.0026
+   }
+  },
+  {
+   "start": 37.46,
+   "end": 44.65,
+   "label": "05 · ALSO NEW",
+   "src": "EFF, Digital Trends",
+   "type": "searchcards",
+   "opts": {
+    "breakAt": 1.6,
+    "aiTitle": "AI Overview"
+   },
+   "chips": [
+    [
+     "Free extension",
+     0.5
+    ],
+    [
+     "Chrome · Firefox · Safari",
+     2.4
+    ]
+   ]
+  },
+  {
+   "start": 44.65,
+   "end": 48.33,
+   "label": "06 · ALSO NEW",
+   "src": "MySmartPrice, Gizbot",
+   "type": "battery",
+   "opts": {
+    "from": 0,
+    "to": 6000,
+    "suffix": " mAh",
+    "countDur": 2.2
+   },
+   "chips": [
+    [
+     "Lava Bold N4 5G",
+     0.5
+    ],
+    [
+     "₹13,999",
+     1.4
+    ]
+   ]
+  },
+  {
+   "start": 48.33,
+   "end": 53.99,
+   "label": "06 · ALSO NEW",
+   "src": "MySmartPrice, Gizbot",
    "type": "signal",
    "opts": {
-    "ask": "Book a haircut",
+    "srcShape": "orb",
+    "ask": "",
     "targets": [
      {
-      "shape": "mail",
-      "label": "Gmail",
-      "at": 1.7
-     },
-     {
-      "shape": "calendar",
-      "label": "Calendar",
-      "at": 2.4
-     },
-     {
       "shape": "shop",
-      "label": "Calls the shop",
-      "at": 3.6
-     }
-    ]
-   }
-  },
-  {
-   "start": 18.6,
-   "end": 26.1,
-   "label": "03 · WHY IT MATTERS",
-   "src": "TechCrunch, Reuters",
-   "type": "timeline",
-   "opts": {
-    "items": [
-     {
-      "top": "BEFORE",
-      "emoji": "💬",
-      "lines": [
-       "AI that",
-       "answers"
-      ]
+      "label": "On Amazon",
+      "at": 0.4
      },
      {
-      "top": "NOW",
-      "emoji": "🏃",
-      "lines": [
-       "AI that",
-       "runs errands"
-      ],
-      "hl": true
+      "shape": "box",
+      "label": "6,000 mAh",
+      "at": 1.4
      },
      {
-      "top": "NEXT",
-      "emoji": "🌏",
-      "lines": [
-       "More countries",
-       "early 2027"
-      ],
-      "hl": true
+      "shape": "ticket",
+      "label": "₹13,999",
+      "at": 2.4
      }
-    ]
-   }
-  },
-  {
-   "start": 26.1,
-   "end": 35.3,
-   "label": "04 · THE CATCH",
-   "src": "TechCrunch, Reuters",
-   "type": "globe",
-   "opts": {
-    "lit": [
-     [
-      39,
-      -98,
-      "US · calls ✓"
-     ],
-     [
-      60,
-      -108,
-      "Canada"
-     ],
-     [
-      36,
-      128,
-      "South Korea"
-     ],
-     [
-      -25,
-      134,
-      "Australia"
-     ]
     ],
-    "wait": [
-     [
-      21,
-      78,
-      "India · waiting"
-     ]
-    ],
-    "waitAt": 6.8,
-    "rotFrom": 10,
-    "rotTo": 185
+    "stagger": 0.25
    }
   },
   {
-   "start": 35.3,
-   "end": 40.2,
-   "label": "04 · THE CATCH",
-   "src": "TechCrunch, Reuters",
-   "type": "phone",
-   "opts": {
-    "screen": {
-     "type": "agent",
-     "title": "Approve?",
-     "sub": "Nothing is sent or bought without you.",
-     "ask": "",
-     "gap": 0.9,
-     "tasks": [
-      [
-       "Send this message?",
-       "Tap to approve",
-       "✉️"
-      ],
-      [
-       "Buy this item?",
-       "Tap to approve",
-       "🛒"
-      ]
-     ]
-    },
-    "spinFrom": 0.5,
-    "spinTo": -0.3
-   }
-  },
-  {
-   "start": 40.2,
-   "end": 50.6,
-   "label": "05 · ALSO NEW",
-   "src": "MacRumors, TelecomTalk",
-   "type": "phone",
-   "opts": {
-    "screen": {
-     "type": "update",
-     "top": "Software update",
-     "version": "iOS 27.3",
-     "items": [
-      [
-       "📧",
-       "Unsubscribe",
-       "Siri does it in Mail"
-      ],
-      [
-       "🧭",
-       "Close duplicate tabs",
-       "Siri does it in Safari"
-      ],
-      [
-       "❤️",
-       "New Health app",
-       "Insights tab"
-      ]
-     ]
-    },
-    "spinFrom": -0.5,
-    "spinTo": 0.4
-   }
-  },
-  {
-   "start": 50.6,
-   "end": 57.4,
-   "label": "06 · ALSO NEW",
-   "src": "Bloomberg via Techmeme",
-   "type": "chip",
-   "opts": {
-    "dieText": "AI",
-    "tags": [
-     "Free · open model",
-     "Operates a desktop"
-    ],
-    "tagAt": [
-     1.2,
-     3.4
-    ]
-   }
-  },
-  {
-   "start": 57.4,
-   "end": 64.3,
+   "start": 53.99,
+   "end": 60.65,
    "label": "07 · FOLLOW",
    "src": "",
    "type": "outro",
-   "opts": {
-    "handle": "Follow @aaj__tech"
-   }
+   "opts": {}
   }
  ],
  "captions": [
   [
-   0.35,
-   "GOOGLE'S FREE AI WILL"
+   0.27,
+   "This AI can"
   ],
   [
-   1.37,
-   "NOW PHONE A SHOP"
+   0.88,
+   "now find your"
   ],
   [
-   2.14,
-   "AND BOOK YOUR APPOINTMENT"
+   1.59,
+   "OTP and type it"
   ],
   [
-   4.27,
-   "ON MONDAY"
+   2.42,
+   "in for you."
   ],
   [
-   4.89,
-   "GOOGLE LAUNCHED THE"
+   3.88,
+   "Anthropic's Claude just"
   ],
   [
-   6.07,
-   "GEMINI AGENT"
+   4.92,
+   "got two new tricks"
   ],
   [
-   6.88,
-   "A NEW AGENT TAB"
+   5.74,
+   "for browser tasks."
   ],
   [
-   7.81,
-   "INSIDE THE GEMINI APP"
+   7.34,
+   "It can save"
   ],
   [
-   10.13,
-   "YOU ASK ONCE"
+   7.82,
+   "your logins and sign"
   ],
   [
-   11.73,
-   "IT CHECKS YOUR GMAIL"
+   8.71,
+   "in for you."
   ],
   [
-   12.84,
-   "AND CALENDAR"
+   10.01,
+   "And on Team plans,"
   ],
   [
-   13.56,
-   "CALLS THE BUSINESS"
+   10.95,
+   "it can find"
   ],
   [
-   14.61,
-   "BOOKS THE SLOT"
+   11.53,
+   "a two-step verification code."
   ],
   [
-   15.44,
-   "AND KEEPS WORKING"
+   13.87,
+   "When a site"
   ],
   [
-   16.38,
-   "EVEN WHEN YOUR PHONE"
+   14.41,
+   "asks for a code,"
   ],
   [
-   17.49,
-   "IS LOCKED"
+   15.2,
+   "Claude checks your"
   ],
   [
-   18.95,
-   "THIS IS AI THAT"
+   16.08,
+   "connected apps, like"
   ],
   [
-   19.79,
-   "RUNS YOUR ERRANDS"
+   17.07,
+   "email, finds it, and"
   ],
   [
-   20.8,
-   "NOT JUST ANSWERS QUESTIONS"
+   18.05,
+   "fills it in."
   ],
   [
-   23.21,
-   "GOOGLE SAYS MORE COUNTRIES"
+   19.47,
+   "But only after"
   ],
   [
-   24.44,
-   "GET IT EARLY NEXT YEAR"
+   20.14,
+   "you say okay."
   ],
   [
-   26.52,
-   "THE CATCH?"
+   21.56,
+   "So you can"
   ],
   [
-   27.92,
-   "IT'S FREE ONLY IN"
+   22.09,
+   "hand off boring jobs,"
   ],
   [
-   29.04,
-   "THE US"
+   23.19,
+   "like filling forms,"
   ],
   [
-   29.51,
-   "CANADA, AUSTRALIA AND"
+   24.2,
+   "without jumping between apps"
   ],
   [
-   30.89,
-   "SOUTH KOREA"
+   25.67,
+   "to copy codes."
   ],
   [
-   31.69,
-   "CALLS WORK ONLY IN"
+   27.27,
+   "The catch?"
   ],
   [
-   32.87,
-   "THE US"
+   28.56,
+   "Claude can"
   ],
   [
-   33.34,
-   "AND INDIA HAS TO WAIT"
+   28.99,
+   "see those codes."
   ],
   [
-   35.7,
-   "IT ALSO ASKS YOUR"
+   30.47,
+   "And saved logins"
   ],
   [
-   36.64,
-   "APPROVAL BEFORE SENDING"
+   31.36,
+   "work only in"
   ],
   [
-   37.91,
-   "MESSAGES OR BUYING ANYTHING"
+   32.03,
+   "the US for now,"
   ],
   [
-   40.35,
-   "TWO MORE LAUNCHES"
+   32.86,
+   "and many banks"
   ],
   [
-   41.13,
-   "WORTH KNOWING"
+   33.64,
+   "can't be saved."
   ],
   [
-   42.69,
-   "APPLE'S iOS 27.3 IS"
+   35.27,
+   "Two more"
   ],
   [
-   44.05,
-   "OUT, AND SIRI CAN"
+   35.61,
+   "launches worth knowing."
   ],
   [
-   45.26,
-   "NOW UNSUBSCRIBE YOU"
+   37.41,
+   "A free extension"
   ],
   [
-   46.61,
-   "FROM MAILING LISTS"
+   38.4,
+   "from digital rights group"
   ],
   [
-   47.9,
-   "AND CLOSE DUPLICATE"
+   39.6,
+   "EFF hides Google's"
   ],
   [
-   49.25,
-   "SAFARI TABS"
+   40.5,
+   "AI Overviews,"
   ],
   [
-   51.02,
-   "AND DEEPSEEK RELEASED"
+   41.78,
+   "on Chrome,"
   ],
   [
-   52.35,
-   "A FREE"
+   42.62,
+   "Firefox and Safari."
   ],
   [
-   52.8,
-   "OPEN AI MODEL UPDATE"
+   44.6,
+   "And Lava's Bold N4 5G"
   ],
   [
-   54.07,
-   "THAT CAN OPERATE A"
+   46.4,
+   "is on sale on Amazon"
   ],
   [
-   55.21,
-   "DESKTOP COMPUTER ON"
+   48.28,
+   "for ₹13,999,"
   ],
   [
-   56.42,
-   "ITS OWN"
+   51.12,
+   "with a 6,000 mAh battery."
   ],
   [
-   57.82,
-   "SEND THIS TO THE"
+   53.94,
+   "Send this to"
   ],
   [
-   58.59,
-   "FRIEND WHO NEVER PICKS"
+   54.58,
+   "the friend who"
   ],
   [
-   59.64,
-   "UP THE PHONE"
+   55.33,
+   "always asks you"
   ],
   [
-   61.18,
-   "FOLLOW AAJ TECH FOR"
+   56.13,
+   "for the OTP."
   ],
   [
-   62.05,
-   "THE TECH THAT MATTERS"
+   57.64,
+   "Follow Aaj Tech for"
+  ],
+  [
+   58.45,
+   "the tech that matters."
   ]
- ]
+ ],
+ "theme": "aurora",
+ "note": "Example (22 Dec 2026): the 20 Dec OTP reel told with objects, no phone screens. Copy the structure, never the exact scene sequence."
 }

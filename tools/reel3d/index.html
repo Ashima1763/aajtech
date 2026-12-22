@@ -35,6 +35,9 @@
   #prog div i{display:block;height:100%;background:var(--bar);width:0}
   #cap.box{text-shadow:none}#cap.box b{background:var(--capbox);border-radius:22px;padding:4px 22px;-webkit-box-decoration-break:clone;box-decoration-break:clone;box-shadow:0 10px 30px rgba(0,0,0,.45)}
   #cap b{font-weight:900;display:inline}#cap span{display:inline-block;white-space:pre;margin:0 .09em}
+  #chips{position:absolute;left:60px;right:60px;bottom:458px;display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+  #chips b{display:inline-flex;align-items:center;gap:12px;font:800 36px Inter;color:#fff;background:rgba(var(--bgrgb),.78);border:3px solid var(--a1);border-radius:40px;padding:10px 26px;opacity:0;transform-origin:50% 50%;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+  #chips b i{width:16px;height:16px;border-radius:50%;background:var(--a1)}#chips b:nth-child(2n) i{background:var(--a2)}
   #src{position:absolute;left:0;right:0;top:1800px;text-align:center;font:500 28px Inter;color:var(--sub)}
   #ill{position:absolute;right:60px;top:1700px;font:700 22px Inter;color:#c8c8d8;border:2px solid rgba(255,255,255,.35);border-radius:16px;padding:6px 14px;background:rgba(10,10,20,.6);letter-spacing:1px}
 </style></head>
@@ -43,7 +46,7 @@
 <div class="ov" id="vig"></div><div class="ov" id="shade"></div>
 <div class="ov">
   <div id="hdr"><div id="logo"><b>aaj<i>.</i></b><s>TECH</s></div><div id="nm">Aaj Tech</div><div id="hd"></div><div id="lab"></div><div id="hl"></div></div>
-  <div id="cap"></div><div id="prog"></div><div id="src"></div><div id="ill">ILLUSTRATION</div>
+  <div id="chips"></div><div id="cap"></div><div id="prog"></div><div id="src"></div><div id="ill">ILLUSTRATION</div>
 </div>
 <div class="ov" id="glitch"></div><div class="ov" id="wipe"></div>
 <div class="ov" id="flash"></div>
@@ -131,6 +134,9 @@ window.renderAt = (t) => {
   $('src').textContent = s.src ? 'Source: ' + s.src : '';
   $('ill').style.display = b.illustration ? 'block' : 'none';
   [...$('prog').children].forEach((d, k) => { d.firstChild.style.width = (clamp((t - S[k].start) / (S[k].end - S[k].start)) * 100).toFixed(2) + '%'; });
+  // chips: scene.chips = [[text, at], ...] — short facts popping in under the headline (safe band, never over captions)
+  const ch = $('chips'), key = 'k' + i; if (ch.dataset.k !== key) { ch.innerHTML = (s.chips || []).map((c) => `<b><i></i>${String(c[0]).replace(/</g, '&lt;')}</b>`).join(''); ch.dataset.k = key; }
+  [...ch.children].forEach((el, k) => { const c = s.chips[k], a = clamp((lt - (c[1] ?? 0.6 + k * 0.8)) / 0.28), bk = a <= 0 ? 0 : 1 + 2.7 * Math.pow(a - 1, 3) + 1.7 * Math.pow(a - 1, 2); el.style.opacity = a.toFixed(2); el.style.transform = `scale(${Math.max(0, bk).toFixed(3)}) translateY(${((1 - a) * 20).toFixed(0)}px)`; });
   const C = D.captions || []; let ci = -1; for (let k = 0; k < C.length; k++) if (C[k][0] <= t) ci = k;
   const cap = $('cap');
   const cend = ci + 1 < C.length ? C[ci + 1][0] : D.end;

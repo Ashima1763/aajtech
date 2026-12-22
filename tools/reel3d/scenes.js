@@ -414,6 +414,34 @@ export const SCREENS = {
   },
 };
 
+// ---------- story props (22 Dec 2026) ----------
+// AI shown as a glowing orb with orbiting rings (no logo, no robot face)
+function makeOrb(r = 0.4) {
+  const g = new THREE.Group();
+  const core = new THREE.Mesh(new THREE.SphereGeometry(r, 48, 32), glow(SAF, 2.2)); g.add(core);
+  g.add(new THREE.Mesh(new THREE.SphereGeometry(r * 1.35, 48, 32), new THREE.MeshPhysicalMaterial({ color: 0xffffff, transparent: true, opacity: 0.12, roughness: 0.05, metalness: 0, clearcoat: 1, depthWrite: false })));
+  const rings = [0, 1].map((k) => { const m = new THREE.Mesh(new THREE.TorusGeometry(r * 1.8 + k * 0.18, 0.012, 8, 120), glow(k ? YEL : SAF, 2)); g.add(m); return m; });
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: softDot(), color: new THREE.Color(SAF).multiplyScalar(0.8), transparent: true, opacity: 0.5, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); halo.scale.setScalar(r * 6); g.add(halo);
+  g.userData.tick = (t) => { rings[0].rotation.set(1.2 + Math.sin(t) * 0.2, t * 0.9, 0); rings[1].rotation.set(0.4, -t * 0.7, t * 0.5); core.scale.setScalar(1 + Math.sin(t * 5) * 0.04); };
+  return g;
+}
+function makeKey() {
+  const g = new THREE.Group(), gold = glossy(YEL, { metal: 1, rough: 0.18 });
+  const bow = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.06, 16, 40), gold); bow.position.x = -0.42; g.add(bow);
+  const shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.75, 16), gold); shaft.rotation.z = Math.PI / 2; shaft.position.x = 0.13; g.add(shaft);
+  for (const [x, h] of [[0.36, 0.2], [0.22, 0.14]]) { const t = new THREE.Mesh(new THREE.BoxGeometry(0.07, h, 0.06), gold); t.position.set(x, -h / 2, 0); g.add(t); }
+  return g;
+}
+function makeEnvelope() {
+  const g = new THREE.Group(), paper = new THREE.MeshStandardMaterial({ color: 0xf0f0f6, roughness: 0.55 });
+  g.add(new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.6, 0.04), paper));
+  const tri = new THREE.Shape(); tri.moveTo(-0.45, 0); tri.lineTo(0.45, 0); tri.lineTo(0, -0.34); tri.lineTo(-0.45, 0);
+  const hinge = new THREE.Group(); hinge.position.set(0, 0.3, 0.025); g.add(hinge);
+  const flap = new THREE.Mesh(new THREE.ShapeGeometry(tri), new THREE.MeshStandardMaterial({ color: 0xdcdce6, roughness: 0.6, side: THREE.DoubleSide })); hinge.add(flap);
+  const seal = new THREE.Mesh(new THREE.CircleGeometry(0.06, 24), glow(SAF, 1.4)); seal.position.set(0, -0.3, 0.002); hinge.add(seal);
+  g.userData.flap = hinge; return g;
+}
+
 // ---------- scene types ----------
 const BUILDERS = {
   // product: phone turntable with dolly-in
@@ -508,8 +536,8 @@ const BUILDERS = {
   // signal: waves + particles flowing from a source object to targets with callout labels
   signal(o, kit) {
     const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(50);
-    const src = makePhone(SCREENS.agent({ title: o.srcTitle || 'Agent', tasks: [], ask: o.ask || '' }));
-    src.scale.setScalar(0.55); src.position.set(0, 0.9, 0); src.rotation.y = 0.2; scene.add(src);
+    const src = o.srcShape === 'orb' ? makeOrb(0.32) : makePhone(SCREENS.agent({ title: o.srcTitle || 'Agent', tasks: [], ask: o.ask || '' })); // srcShape:'orb' = AI orb instead of a phone
+    if (o.srcShape !== 'orb') src.scale.setScalar(0.55); src.position.set(0, 0.9, 0); src.rotation.y = 0.2; scene.add(src);
     const targets = (o.targets || []).map((t, i, arr) => {
       const g = new THREE.Group(); const a = (-0.72 + 1.44 * (i / Math.max(1, arr.length - 1))) + Math.PI;
       const R = 1.65; g.position.set(Math.sin(a) * R, 0.75, Math.cos(a) * R * 0.8 - 0.4);
@@ -525,7 +553,7 @@ const BUILDERS = {
     return {
       scene, camera, illustration: true,
       update(lt, dur) {
-        env.tick(lt); src.userData.redraw(lt + 3);
+        env.tick(lt); if (src.userData.redraw) src.userData.redraw(lt + 3); else src.userData.tick(lt);
         const p = lt / dur, ang = lerp(-0.35, 0.35, ease(p));
         camera.position.set(Math.sin(ang) * 6.4, lerp(4.4, 3.2, ease(p)), Math.cos(ang) * 6.4); camera.lookAt(0, 1.25, -0.6);
         waves.forEach((w, i) => { const k = ((lt * 0.6 + i / 3) % 1); w.scale.setScalar(0.4 + k * 3.6); w.material.opacity = (1 - k) * 0.9; });
@@ -766,6 +794,312 @@ const BUILDERS = {
   },
 
   // outro: 3D "aaj." logo turning, saffron dot glowing
+  // ======== STORY SCENES (22 Dec 2026): show the idea with objects and action, not a phone screen ========
+  // otpslots: an AI orb shoots the digits of a code into six glowing slots. opts {code, at, gap, tags, tagAt}
+  otpslots(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const code = String(o.code || '482916'), t0 = o.at ?? 0.5, gap = o.gap ?? 0.3;
+    const orb = makeOrb(0.34); orb.position.set(0, 3.05, -0.7); scene.add(orb);
+    const slots = [], digits = [];
+    for (let i = 0; i < 6; i++) {
+      const x = -0.72 + (i % 3) * 0.72, y = i < 3 ? 1.95 : 0.98;
+      const s = new THREE.Mesh(new RoundedBoxGeometry(0.6, 0.82, 0.16, 4, 0.07), glossy(0x1b1b28, { metal: 0.7 })); s.position.set(x, y, 0); scene.add(s);
+      const tg = new TextGeometry(code[i] || '0', { font: kit.font, size: 0.42, depth: 0.12, curveSegments: 6, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.012, bevelSegments: 2 }); tg.center();
+      const d = new THREE.Mesh(tg, [glow(YEL, 1.5), glossy(SAF, { metal: 0.4 })]); d.visible = false; scene.add(d);
+      slots.push(s); digits.push({ m: d, to: new THREE.Vector3(x, y, 0.2) });
+    }
+    const beamGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]);
+    const beam = new THREE.Line(beamGeo, new THREE.LineBasicMaterial({ color: new THREE.Color(YEL).multiplyScalar(2), toneMapped: false, transparent: true, opacity: 0.8 })); scene.add(beam);
+    const tags = (o.tags || []).map((t, i) => { const s = label(t, { size: 46, dot: i % 2 ? TH.a2 : TH.a1, scale: 0.003 }); s.position.set(0, 0.25 - i * 0.42, 0.9); scene.add(s); return s; });
+    const P = new THREE.Vector3(), M = new THREE.Vector3();
+    return {
+      scene, camera, illustration: false,
+      update(lt, dur) {
+        env.tick(lt); orb.userData.tick(lt); orb.position.y = 3.05 + Math.sin(lt * 1.6) * 0.06;
+        let flying = null;
+        digits.forEach((d, i) => {
+          const a = clamp((lt - t0 - i * gap) / 0.42); d.m.visible = a > 0; if (!d.m.visible) return;
+          const p = easeOut(a); M.copy(orb.position).add(d.to).multiplyScalar(0.5).add(new THREE.Vector3(0, 0.5, 0.9));
+          P.copy(orb.position).multiplyScalar((1 - p) * (1 - p)).addScaledVector(M, 2 * p * (1 - p)).addScaledVector(d.to, p * p); d.m.position.copy(P);
+          d.m.rotation.set(0, (1 - p) * Math.PI * 2, 0); d.m.scale.setScalar(0.3 + 0.7 * p);
+          if (a < 1) flying = d.m.position;
+          const land = clamp((lt - t0 - i * gap - 0.42) / 0.6); slots[i].material.emissive = new THREE.Color(SAF).multiplyScalar(a >= 1 ? 0.25 + 0.6 * (1 - land) : 0);
+        });
+        beam.visible = !!flying; if (flying) { const ar = beamGeo.attributes.position.array; ar.set([orb.position.x, orb.position.y, orb.position.z, flying.x, flying.y, flying.z]); beamGeo.attributes.position.needsUpdate = true; }
+        tags.forEach((s, i) => { s.material.opacity = clamp((lt - (o.tagAt?.[i] ?? 2.6 + i * 0.6)) / 0.4); });
+        const p = ease(lt / dur), ang = lerp(-0.35, 0.3, p), r = lerp(8.0, 6.6, p);
+        camera.position.set(Math.sin(ang) * r, lerp(2.5, 2.1, p), Math.cos(ang) * r); camera.lookAt(0, 1.75, 0);
+      },
+    };
+  },
+
+  // vault: a safe whose dial spins, door swings open, light spills out and a golden key floats to camera. opts {openAt, item:'key'|'card', tags, tagAt}
+  vault(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const grp = new THREE.Group(); grp.position.y = 1.75; scene.add(grp);
+    grp.add(new THREE.Mesh(new RoundedBoxGeometry(2.1, 2.1, 1.3, 5, 0.12), glossy(0x22222e, { metal: 0.9, rough: 0.3 })));
+    const hole = new THREE.Mesh(new THREE.CylinderGeometry(0.76, 0.76, 0.04, 48), new THREE.MeshBasicMaterial({ color: 0x050508 })); hole.rotation.x = Math.PI / 2; hole.position.z = 0.64; grp.add(hole);
+    const inner = new THREE.Sprite(new THREE.SpriteMaterial({ map: softDot(), color: new THREE.Color(YEL).multiplyScalar(1.4), transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); inner.scale.setScalar(2.4); inner.position.z = 0.7; grp.add(inner);
+    const hinge = new THREE.Group(); hinge.position.set(-0.8, 0, 0.7); grp.add(hinge);
+    const door = new THREE.Group(); door.position.x = 0.8; hinge.add(door);
+    const disc = new THREE.Mesh(new THREE.CylinderGeometry(0.8, 0.8, 0.16, 64), glossy(0x3a3a4a, { metal: 0.95, rough: 0.2 })); disc.rotation.x = Math.PI / 2; door.add(disc);
+    for (let k = 0; k < 24; k++) { const tk = new THREE.Mesh(new THREE.BoxGeometry(0.03, 0.09, 0.02), glow(k % 6 ? 0x9a9ab0 : SAF, k % 6 ? 1 : 2)); const a = k / 24 * Math.PI * 2; tk.position.set(Math.sin(a) * 0.7, Math.cos(a) * 0.7, 0.09); tk.rotation.z = -a; door.add(tk); }
+    const dial = new THREE.Group(); dial.position.z = 0.1; door.add(dial);
+    dial.add(new THREE.Mesh(new THREE.TorusGeometry(0.42, 0.035, 12, 64), glossy(SAF, { metal: 0.6 })));
+    for (let k = 0; k < 3; k++) { const sp = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 0.84, 12), glossy(0xd8d8e8, { metal: 1 })); sp.rotation.z = k * Math.PI / 3; dial.add(sp); }
+    const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.13, 0.12, 32), glossy(0xd8d8e8, { metal: 1 })); hub.rotation.x = Math.PI / 2; dial.add(hub);
+    const item = makeKey(); item.position.set(0, 1.75, 0.6); item.visible = false; scene.add(item);
+    const tags = (o.tags || []).map((t, i) => { const s = label(t, { size: 46, dot: i % 2 ? TH.a2 : TH.a1, scale: 0.003 }); s.position.set(i % 2 ? 0.45 : -0.45, 3.05 - i * 0.44, 1.4); scene.add(s); return s; });
+    const openAt = o.openAt ?? 1.3;
+    return {
+      scene, camera, illustration: false,
+      update(lt, dur) {
+        env.tick(lt);
+        dial.rotation.z = -ease(clamp(lt / openAt)) * Math.PI * 2.5;
+        const op = easeOut(clamp((lt - openAt) / 0.9)); hinge.rotation.y = -op * 1.95;
+        inner.material.opacity = op * (0.75 + Math.sin(lt * 6) * 0.08);
+        const a = easeOut(clamp((lt - openAt - 0.35) / 1.0)); item.visible = a > 0;
+        item.position.set(0, 1.75 + a * 0.35 + Math.sin(lt * 1.5) * 0.04 * a, lerp(0.4, 2.0, a)); item.rotation.set(0.25, lt * 1.3, 0.35); item.scale.setScalar(0.5 + 0.5 * a);
+        tags.forEach((s, i) => { s.material.opacity = clamp((lt - (o.tagAt?.[i] ?? openAt + 1 + i * 0.7)) / 0.4); });
+        const p = ease(lt / dur), ang = lerp(0.5, -0.25, p), r = lerp(8.6, 7.0, p);
+        camera.position.set(Math.sin(ang) * r, lerp(2.6, 2.2, p), Math.cos(ang) * r); camera.lookAt(0, 1.85, 0);
+      },
+    };
+  },
+
+  // envelopes: a stream of emails slides past an AI orb's scanner; one stops, opens, and a code card rises to camera. opts {code, findAt, tags, tagAt}
+  envelopes(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(42);
+    const orb = makeOrb(0.3); orb.position.set(0, 3.0, -0.5); scene.add(orb);
+    const cone = new THREE.Mesh(new THREE.ConeGeometry(0.75, 1.7, 40, 1, true), new THREE.MeshBasicMaterial({ color: new THREE.Color(SAF).multiplyScalar(0.8), transparent: true, opacity: 0.16, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false }));
+    cone.position.set(0, 2.15, -0.3); scene.add(cone);
+    const N = 9, K = 5, sp = 1.15, speed = 1.5, findAt = o.findAt ?? 1.8, sStop = speed * findAt + speed * 0.6, c = sStop - K * sp;
+    const envs = Array.from({ length: N }, () => { const e = makeEnvelope(); e.position.set(0, 1.3, 0); scene.add(e); return e; });
+    const card = new THREE.Mesh(new THREE.PlaneGeometry(1.15, 0.62), new THREE.MeshBasicMaterial({ map: canvasTex(460, 248, (x, w, h) => {
+      x.fillStyle = '#ffffff'; rr(x, 0, 0, w, h, 26); x.fill(); x.strokeStyle = TH.a1; x.lineWidth = 10; rr(x, 5, 5, w - 10, h - 10, 22); x.stroke();
+      x.fillStyle = '#55556a'; x.font = FONT(700, 28); x.fillText(o.cardTitle || 'Your verification code', 30, 60);
+      x.fillStyle = '#0a0a14'; x.font = FONT(900, 96); x.fillText(String(o.code || '482916').replace(/(\d{3})(\d{3})/, '$1 $2'), 30, 178);
+    }), transparent: true, toneMapped: false, side: THREE.DoubleSide })); card.visible = false; scene.add(card);
+    const tags = (o.tags || []).map((t, i) => { const s = label(t, { size: 46, dot: i % 2 ? TH.a2 : TH.a1, scale: 0.003 }); s.position.set(0, 0.45 - i * 0.42, 1.0); scene.add(s); return s; });
+    return {
+      scene, camera, illustration: false,
+      update(lt, dur) {
+        env.tick(lt); orb.userData.tick(lt);
+        const s = speed * Math.min(lt, findAt) + (lt > findAt ? speed * 0.6 * (1 - Math.exp(-(lt - findAt) / 0.6)) : 0);
+        envs.forEach((e, i) => { const x = i * sp - s + c; e.position.set(x, 1.3 + Math.sin(lt * 2 + i) * 0.03, -Math.abs(x) * 0.25); e.rotation.set(-0.15, -x * 0.12, 0); e.visible = Math.abs(x) < 4.5; });
+        const op = easeOut(clamp((lt - findAt - 0.7) / 0.5)); envs[K].userData.flap.rotation.x = -op * Math.PI * 0.92;
+        cone.material.opacity = 0.12 + (lt > findAt + 0.5 && lt < findAt + 0.9 ? 0.25 : 0) + Math.sin(lt * 8) * 0.02;
+        const a = easeOut(clamp((lt - findAt - 1.0) / 0.9)); card.visible = a > 0;
+        card.position.set(0, 1.35 + a * 1.0, 0.05 + a * 1.4); card.scale.setScalar(0.6 + 0.75 * a); card.rotation.set(-0.1 * (1 - a), (1 - a) * 0.8, 0);
+        tags.forEach((s, i) => { s.material.opacity = clamp((lt - (o.tagAt?.[i] ?? 0.6 + i * 1.3)) / 0.4); });
+        const p = ease(lt / dur); camera.position.set(lerp(1.2, -0.6, p), lerp(2.4, 2.2, p), lerp(7.4, 6.3, p)); camera.lookAt(0, 1.75, 0);
+      },
+    };
+  },
+
+  // approve: a big 3D toggle flips ON, a checkmark pops out with a shock ring. opts {onAt, text}
+  approve(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const grp = new THREE.Group(); grp.position.y = 1.35; scene.add(grp);
+    const trackMat = glossy(0x2a2a36, { metal: 0.5 }); const track = new THREE.Mesh(new RoundedBoxGeometry(2.2, 1.0, 0.45, 8, 0.22), trackMat); grp.add(track);
+    const knob = new THREE.Mesh(new THREE.SphereGeometry(0.4, 48, 32), glossy(0xf2f2f6, { metal: 0.2, rough: 0.15 })); knob.position.z = 0.28; grp.add(knob);
+    const sh = new THREE.Shape(); [[-0.55, 0.05], [-0.15, -0.35], [0.6, 0.42], [0.47, 0.55], [-0.15, -0.08], [-0.42, 0.18]].forEach(([x, y], i) => (i ? sh.lineTo(x, y) : sh.moveTo(x, y)));
+    const check = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: 0.2, bevelEnabled: true, bevelThickness: 0.03, bevelSize: 0.03, bevelSegments: 2 }), [glow(YEL, 1.5), glossy(SAF, { metal: 0.4 })]);
+    check.position.set(0, 2.85, 0.2); scene.add(check);
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(1, 0.025, 8, 120), glow(YEL, 2)); ring.position.set(0, 1.35, 0.3); scene.add(ring);
+    const txt = o.text ? label(o.text, { size: 52, dot: TH.a1, scale: 0.0034 }) : null; if (txt) { txt.position.set(0, 0.45, 1.0); scene.add(txt); }
+    const onAt = o.onAt ?? 0.7;
+    return {
+      scene, camera, illustration: false,
+      update(lt, dur) {
+        env.tick(lt);
+        const a = ease(clamp((lt - onAt) / 0.35)); knob.position.x = lerp(-0.58, 0.58, a);
+        trackMat.color.set(0x2a2a36).lerp(new THREE.Color(SAF), a); trackMat.emissive = new THREE.Color(SAF).multiplyScalar(0.25 * a);
+        const b = clamp((lt - onAt - 0.25) / 0.5), back = b <= 0 ? 0 : 1 + 2.7 * Math.pow(b - 1, 3) + 1.7 * Math.pow(b - 1, 2);
+        check.scale.setScalar(Math.max(0.001, back)); check.rotation.y = Math.sin(lt * 1.2) * 0.25; check.position.y = 2.85 + Math.sin(lt * 1.8) * 0.05;
+        const r = clamp((lt - onAt - 0.2) / 0.8); ring.scale.setScalar(0.5 + r * 2.2); ring.material.opacity = 1 - r; ring.material.transparent = true; ring.visible = r > 0 && r < 1;
+        if (txt) txt.material.opacity = clamp((lt - onAt - 0.5) / 0.4);
+        const p = ease(lt / dur), ang = lerp(-0.3, 0.25, p);
+        camera.position.set(Math.sin(ang) * 7, lerp(2.2, 2.6, p), Math.cos(ang) * lerp(7.2, 6.4, p)); camera.lookAt(0, 1.9, 0);
+      },
+    };
+  },
+
+  // conveyor: paperwork rides a belt toward the camera; a press stamps each sheet and it comes out ticked. opts {speed, tag}
+  conveyor(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(42);
+    const beltTex = canvasTex(64, 256, (x, w, h) => { x.fillStyle = '#16161f'; x.fillRect(0, 0, w, h); x.fillStyle = '#26263a'; for (let y = 0; y < h; y += 32) x.fillRect(0, y, w, 10); });
+    beltTex.wrapS = beltTex.wrapT = THREE.RepeatWrapping; beltTex.repeat.set(1, 6);
+    const belt = new THREE.Mesh(new THREE.BoxGeometry(1.3, 0.16, 10), [0, 0, new THREE.MeshStandardMaterial({ map: beltTex, roughness: 0.6 }), 0, 0, 0].map((m) => m || glossy(0x1b1b26, { metal: 0.8 }))); belt.position.set(0, 0.8, -2.5); scene.add(belt);
+    const legs = new THREE.Mesh(new THREE.BoxGeometry(1.1, 0.8, 9.6), glossy(0x14141f, { metal: 0.8 })); legs.position.set(0, 0.35, -2.5); scene.add(legs);
+    // press
+    const press = new THREE.Group(); press.position.set(0, 0, -1.2); scene.add(press);
+    for (const s of [-1, 1]) { const pl = new THREE.Mesh(new THREE.BoxGeometry(0.16, 2.6, 0.3), glossy(0x30303e, { metal: 0.9 })); pl.position.set(s * 0.85, 1.3, 0); press.add(pl); }
+    const top = new THREE.Mesh(new THREE.BoxGeometry(1.86, 0.25, 0.4), glossy(0x30303e, { metal: 0.9 })); top.position.y = 2.6; press.add(top);
+    const head = new THREE.Group(); press.add(head);
+    head.add(new THREE.Mesh(new THREE.BoxGeometry(1.0, 0.32, 0.8), glossy(SAF, { metal: 0.5 })));
+    const piston = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 1.2, 16), glossy(0xd8d8e8, { metal: 1 })); piston.position.y = 0.7; head.add(piston);
+    const sheetTex = (done) => canvasTex(200, 260, (x, w, h) => { x.fillStyle = '#f4f4f8'; x.fillRect(0, 0, w, h); x.fillStyle = '#c4c4d0'; for (let i = 0; i < 8; i++) x.fillRect(22, 30 + i * 26, w - 44 - (i % 3) * 30, 9);
+      if (done) { x.strokeStyle = TH.a1; x.lineWidth = 16; x.lineCap = 'round'; x.beginPath(); x.moveTo(60, 150); x.lineTo(95, 190); x.lineTo(160, 100); x.stroke(); } });
+    const tPlain = sheetTex(false), tDone = sheetTex(true), L = 8.4, gap = 1.4, speed = o.speed ?? 1.1;
+    const sheets = Array.from({ length: 6 }, () => { const m = new THREE.Mesh(new THREE.BoxGeometry(0.75, 0.05, 0.95), [0, 0, new THREE.MeshStandardMaterial({ map: tPlain, roughness: 0.7 }), 0, 0, 0].map((q) => q || new THREE.MeshStandardMaterial({ color: 0xe8e8f0 }))); scene.add(m); return m; });
+    const tag = o.tag ? label(o.tag, { size: 48, dot: TH.a1, scale: 0.0032 }) : null; if (tag) { tag.position.set(0, 3.2, -1.2); scene.add(tag); }
+    return {
+      scene, camera, illustration: false,
+      update(lt, dur) {
+        env.tick(lt); beltTex.offset.y = -lt * speed * 0.6;
+        sheets.forEach((m, i) => { const z = ((i * gap + lt * speed) % L) - L / 2 - 2.5 + 1.3; m.position.set(0, 0.91, z); m.material[2].map = z > -1.15 ? tDone : tPlain; });
+        const u = ((lt * speed + 0.1) % gap) / gap, d = u < 0.5 ? u : u - 1;
+        head.position.y = 2.25 - 1.2 * Math.exp(-Math.pow(d / 0.09, 2));
+        if (tag) tag.material.opacity = clamp((lt - 0.6) / 0.4);
+        const p = ease(lt / dur); camera.position.set(lerp(2.6, 1.6, p), lerp(3.4, 2.9, p), lerp(5.4, 4.6, p)); camera.lookAt(0, 1.3, -1.4);
+      },
+    };
+  },
+
+  // eye: a giant glossy eye follows floating code digits; a scan beam locks on. opts {code, text}
+  eye(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const eyeG = new THREE.Group(); eyeG.position.set(0, 1.9, 0); scene.add(eyeG);
+    eyeG.add(new THREE.Mesh(new THREE.SphereGeometry(0.95, 64, 48), new THREE.MeshPhysicalMaterial({ color: 0xf4f4f8, roughness: 0.15, clearcoat: 1, metalness: 0 })));
+    const irisTex = canvasTex(256, 256, (x, w) => { const g = x.createRadialGradient(128, 128, 20, 128, 128, 128); g.addColorStop(0, TH.a2); g.addColorStop(0.55, TH.a1); g.addColorStop(1, '#1a1020'); x.fillStyle = g; x.beginPath(); x.arc(128, 128, 128, 0, 7); x.fill(); x.strokeStyle = 'rgba(0,0,0,.35)'; x.lineWidth = 2; for (let k = 0; k < 48; k++) { const a = k / 48 * 6.283; x.beginPath(); x.moveTo(128 + Math.cos(a) * 46, 128 + Math.sin(a) * 46); x.lineTo(128 + Math.cos(a) * 120, 128 + Math.sin(a) * 120); x.stroke(); } x.fillStyle = '#050508'; x.beginPath(); x.arc(128, 128, 44, 0, 7); x.fill(); });
+    const iris = new THREE.Mesh(new THREE.SphereGeometry(0.955, 48, 32, 0, Math.PI * 2, 0, 0.62), new THREE.MeshBasicMaterial({ map: irisTex, toneMapped: false, color: new THREE.Color(0.9, 0.9, 0.9) }));
+    iris.rotation.x = Math.PI / 2; eyeG.add(iris);
+    const glint = new THREE.Mesh(new THREE.SphereGeometry(0.07, 16, 12), glow(0xffffff, 2)); glint.position.set(0.22, 0.25, 0.92); eyeG.add(glint);
+    const ringL = new THREE.Mesh(new THREE.TorusGeometry(1.15, 0.03, 8, 120), glow(SAF, 2)); ringL.position.copy(eyeG.position); scene.add(ringL);
+    const code = String(o.code || '482916');
+    const digs = [...code].map((ch) => { const g = new TextGeometry(ch, { font: kit.font, size: 0.3, depth: 0.08, curveSegments: 5, bevelEnabled: false }); g.center(); const m = new THREE.Mesh(g, [glow(YEL, 1.4), glossy(SAF)]); scene.add(m); return m; });
+    const beamGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]);
+    const beam = new THREE.Line(beamGeo, new THREE.LineBasicMaterial({ color: new THREE.Color(SAF).multiplyScalar(2), toneMapped: false })); scene.add(beam);
+    const txt = o.text ? label(o.text, { size: 50, dot: TH.a1, scale: 0.0032 }) : null; if (txt) { txt.position.set(0, 0.4, 1.0); scene.add(txt); }
+    const tgt = new THREE.Vector3(), look = new THREE.Vector3();
+    return {
+      scene, camera, illustration: false,
+      update(lt, dur) {
+        env.tick(lt);
+        digs.forEach((m, i) => { const a = i / digs.length * 6.283 + lt * 0.5; m.position.set(Math.cos(a) * 1.75, 1.9 + Math.sin(a * 2 + lt) * 0.35 + Math.sin(a) * 0.9, Math.sin(a) * 0.6 + 0.6); m.rotation.y = -a * 0.3; });
+        const k = Math.floor(lt / 0.8) % digs.length, f = clamp((lt % 0.8) / 0.3);
+        tgt.copy(digs[(k + digs.length - 1) % digs.length].position).lerp(digs[k].position, ease(f));
+        look.copy(tgt).sub(eyeG.position).multiplyScalar(0.35).add(eyeG.position).add(new THREE.Vector3(0, 0, 3)); eyeG.lookAt(look);
+        const ar = beamGeo.attributes.position.array; const from = new THREE.Vector3(0, 0, 0.96).applyQuaternion(eyeG.quaternion).add(eyeG.position);
+        ar.set([from.x, from.y, from.z, digs[k].position.x, digs[k].position.y, digs[k].position.z]); beamGeo.attributes.position.needsUpdate = true; beam.visible = f >= 1;
+        digs.forEach((m, i) => m.scale.setScalar(i === k && f >= 1 ? 1.35 : 1));
+        ringL.rotation.set(Math.sin(lt * 0.7) * 0.3, lt * 0.4, 0);
+        if (txt) txt.material.opacity = clamp((lt - 0.8) / 0.4);
+        const p = ease(lt / dur); camera.position.set(lerp(-0.8, 0.6, p), lerp(2.3, 2.0, p), lerp(7.6, 5.9, p)); camera.lookAt(0, 1.85, 0);
+      },
+    };
+  },
+
+  // bank: a columned bank building; a padlock tries to close and a red "no" sign stamps over it. opts {noAt, tags, tagAt}
+  bank(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const stone = () => glossy(0xd6d6e2, { metal: 0.15, rough: 0.45 });
+    const b = new THREE.Group(); b.position.set(0, 0, -1.0); scene.add(b);
+    [[2.7, 0.1], [2.5, 0.22], [2.3, 0.34]].forEach(([w, y]) => { const s = new THREE.Mesh(new THREE.BoxGeometry(w, 0.12, 1.4), stone()); s.position.y = y; b.add(s); });
+    for (let i = 0; i < 5; i++) { const c = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.11, 1.5, 24), stone()); c.position.set(-0.84 + i * 0.42, 1.15, 0.45); b.add(c); }
+    const wall = new THREE.Mesh(new THREE.BoxGeometry(2.0, 1.5, 0.8), glossy(0x8a8a9c, { metal: 0.2, rough: 0.6 })); wall.position.set(0, 1.15, -0.1); b.add(wall);
+    const slab = new THREE.Mesh(new THREE.BoxGeometry(2.45, 0.18, 1.35), stone()); slab.position.y = 1.99; b.add(slab);
+    const tri = new THREE.Shape(); tri.moveTo(-1.22, 0); tri.lineTo(1.22, 0); tri.lineTo(0, 0.55); tri.lineTo(-1.22, 0);
+    const ped = new THREE.Mesh(new THREE.ExtrudeGeometry(tri, { depth: 1.2, bevelEnabled: false }), stone()); ped.position.set(0, 2.08, -0.6); b.add(ped);
+    const coin = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.2, 0.05, 32), glossy(YEL, { metal: 1, rough: 0.2 })); coin.rotation.x = Math.PI / 2; coin.position.set(0, 2.3, 0.62); b.add(coin);
+    const lock = new THREE.Group(); lock.position.set(0, 1.3, 1.2); scene.add(lock);
+    lock.add(new THREE.Mesh(new RoundedBoxGeometry(0.8, 0.62, 0.3, 4, 0.08), glossy(YEL, { metal: 0.9, rough: 0.2 })));
+    const shackle = new THREE.Mesh(new THREE.TorusGeometry(0.24, 0.055, 12, 40, Math.PI), glossy(0xd8d8e8, { metal: 1 })); shackle.position.y = 0.31; lock.add(shackle);
+    const kh = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.32, 16), new THREE.MeshBasicMaterial({ color: 0x0a0a14 })); kh.rotation.x = Math.PI / 2; kh.position.y = -0.04; lock.add(kh);
+    const no = new THREE.Group(); no.position.set(0, 1.45, 1.55); scene.add(no);
+    const red = glow(0xff3b3b, 1.6); no.add(new THREE.Mesh(new THREE.TorusGeometry(0.72, 0.07, 12, 80), red));
+    const bar = new THREE.Mesh(new THREE.BoxGeometry(1.4, 0.13, 0.1), red); bar.rotation.z = -Math.PI / 4; no.add(bar);
+    const tags = (o.tags || []).map((t, i) => { const s = label(t, { size: 46, dot: i % 2 ? TH.a2 : TH.a1, scale: 0.003 }); s.position.set(0, 0.2 - i * 0.42, 1.6); scene.add(s); return s; });
+    const noAt = o.noAt ?? 1.0;
+    return {
+      scene, camera, illustration: false,
+      update(lt, dur) {
+        env.tick(lt);
+        shackle.position.y = 0.31 + 0.18 * Math.abs(Math.sin(Math.min(lt, noAt) * 4));
+        const a = clamp((lt - noAt) / 0.35), back = a <= 0 ? 0 : 1 + 2.7 * Math.pow(a - 1, 3) + 1.7 * Math.pow(a - 1, 2); no.scale.setScalar(Math.max(0.001, back * 1.0)); no.rotation.z = (1 - a) * 0.6;
+        lock.rotation.z = lt > noAt ? Math.sin((lt - noAt) * 18) * 0.12 * Math.exp(-(lt - noAt) * 3) : 0;
+        coin.rotation.y = lt * 2;
+        tags.forEach((s, i) => { s.material.opacity = clamp((lt - (o.tagAt?.[i] ?? noAt + 0.4 + i * 0.6)) / 0.4); });
+        const p = ease(lt / dur), ang = lerp(-0.45, 0.2, p);
+        camera.position.set(Math.sin(ang) * 7.4, lerp(1.5, 2.1, p), Math.cos(ang) * lerp(7.6, 6.6, p)); camera.lookAt(0, 1.55, 0);
+      },
+    };
+  },
+
+  // searchcards: a stack of search results; a shield flies in and the top "AI summary" card shatters, the plain links slide up. opts {breakAt, aiTitle, tag}
+  searchcards(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const cardTex = (kind) => canvasTex(512, kind === 'ai' ? 230 : 128, (x, w, h) => {
+      x.fillStyle = kind === 'ai' ? '#1d1a33' : '#f4f4f8'; rr(x, 0, 0, w, h, 22); x.fill();
+      if (kind === 'ai') { const g = x.createLinearGradient(0, 0, w, 0); g.addColorStop(0, TH.a1); g.addColorStop(1, TH.a2); x.fillStyle = g; rr(x, 0, 0, w, 54, 22); x.fill(); x.fillStyle = '#0a0a14'; x.font = FONT(800, 30); x.fillText('✨ ' + (o.aiTitle || 'AI summary'), 24, 38); x.fillStyle = 'rgba(255,255,255,.55)'; for (let i = 0; i < 5; i++) x.fillRect(24, 80 + i * 28, w - 60 - (i % 2) * 90, 12); }
+      else if (kind === 'bar') { x.fillStyle = '#9a9ab0'; x.font = FONT(600, 34); x.fillText('🔍  search…', 28, 76); }
+      else { x.fillStyle = '#3b5bdb'; x.fillRect(24, 26, 300, 18); x.fillStyle = '#2f9e44'; x.fillRect(24, 56, 180, 10); x.fillStyle = '#b8b8c4'; x.fillRect(24, 80, w - 80, 10); x.fillRect(24, 100, w - 160, 10); }
+    });
+    const mk = (kind, hgt) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(2.1, hgt), new THREE.MeshBasicMaterial({ map: cardTex(kind), transparent: true, toneMapped: false, color: new THREE.Color(0.86, 0.86, 0.86), side: THREE.DoubleSide })); scene.add(m); return m; };
+    const bar = mk('bar', 0.46); bar.position.set(0, 2.72, 0);
+    const links = [0, 1].map(() => mk('link', 0.44));
+    // AI card as fragments so it can shatter
+    const aiTex = cardTex('ai'), FX = 7, FY = 4, frags = [], W = 2.1, H = 0.94, r = rng(5);
+    for (let j = 0; j < FY; j++) for (let i = 0; i < FX; i++) {
+      const g = new THREE.PlaneGeometry(W / FX, H / FY), uv = g.attributes.uv.array; for (let k = 0; k < uv.length; k += 2) { uv[k] = (i + uv[k]) / FX; uv[k + 1] = (FY - 1 - j + uv[k + 1]) / FY; }
+      const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ map: aiTex, transparent: true, toneMapped: false, color: new THREE.Color(0.9, 0.9, 0.9), side: THREE.DoubleSide }));
+      m.userData = { x: -W / 2 + (i + 0.5) * W / FX, y: H / 2 - (j + 0.5) * H / FY, v: new THREE.Vector3((r() - 0.5) * 4, (r() - 0.2) * 3, 1 + r() * 3), rot: new THREE.Vector3(r() * 8, r() * 8, r() * 4) }; scene.add(m); frags.push(m);
+    }
+    const ss = new THREE.Shape(); ss.moveTo(0, 0.5); ss.bezierCurveTo(0.25, 0.42, 0.42, 0.42, 0.42, 0.38); ss.lineTo(0.42, 0.05); ss.bezierCurveTo(0.42, -0.25, 0.2, -0.42, 0, -0.52); ss.bezierCurveTo(-0.2, -0.42, -0.42, -0.25, -0.42, 0.05); ss.lineTo(-0.42, 0.38); ss.bezierCurveTo(-0.42, 0.42, -0.25, 0.42, 0, 0.5);
+    const shield = new THREE.Mesh(new THREE.ExtrudeGeometry(ss, { depth: 0.14, bevelEnabled: true, bevelThickness: 0.03, bevelSize: 0.03, bevelSegments: 2 }), [glow(SAF, 1.3), glossy(YEL, { metal: 0.6 })]); scene.add(shield);
+    const tag = o.tag ? label(o.tag, { size: 48, dot: TH.a1, scale: 0.0032 }) : null; if (tag) { tag.position.set(0, 0.0, 1.0); scene.add(tag); }
+    const breakAt = o.breakAt ?? 1.4;
+    return {
+      scene, camera, illustration: false,
+      update(lt, dur) {
+        env.tick(lt);
+        const bt = lt - breakAt;
+        frags.forEach((m) => { const u = m.userData; if (bt <= 0) { m.position.set(u.x, 1.98 + u.y + Math.sin(lt * 2) * 0.02, 0); m.rotation.set(0, 0, 0); m.material.opacity = 1; }
+          else { m.position.set(u.x + u.v.x * bt, 1.98 + u.y + u.v.y * bt - 2.2 * bt * bt, u.v.z * bt); m.rotation.set(u.rot.x * bt, u.rot.y * bt, u.rot.z * bt); m.material.opacity = clamp(1 - bt / 1.2); } });
+        const s = easeOut(clamp((lt - breakAt - 0.3) / 0.7));
+        links.forEach((m, i) => { m.position.set(0, lerp(1.27 - i * 0.52, 1.98 - i * 0.52, s), 0); m.material.color.setScalar(0.86 + 0.1 * s); });
+        const a = clamp(lt / breakAt); shield.position.set(lerp(2.6, 0, ease(a)), lerp(0.8, 1.98, ease(a)), lerp(2.5, 0.3, ease(a))); shield.rotation.set(0, lerp(2.5, 0, a) + (bt > 0 ? bt * 2 : 0), 0);
+        if (bt > 0) shield.position.set(lerp(0, 0.95, easeOut(clamp(bt / 0.8))), lerp(1.98, 2.5, easeOut(clamp(bt / 0.8))), 0.6);
+        if (tag) tag.material.opacity = clamp((lt - breakAt - 0.6) / 0.4);
+        const p = ease(lt / dur); camera.position.set(lerp(1.0, -0.6, p), lerp(1.8, 2.3, p), lerp(6.9, 6.0, p)); camera.lookAt(0, 1.75, 0);
+      },
+    };
+  },
+
+  // battery: a glass battery fills with glowing charge, bubbles rise, the number counts up. opts {from,to,suffix,countDur,sub}
+  battery(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const grp = new THREE.Group(); grp.position.y = 0.55; scene.add(grp);
+    const Hh = 1.9;
+    grp.add(new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.62, Hh, 48, 1, true), new THREE.MeshPhysicalMaterial({ color: 0xffffff, transparent: true, opacity: 0.18, roughness: 0.05, clearcoat: 1, side: THREE.DoubleSide, depthWrite: false })));
+    for (const [y, h, rr2] of [[Hh / 2, 0.12, 0.64], [-Hh / 2, 0.12, 0.64], [Hh / 2 + 0.12, 0.14, 0.22]]) { const c = new THREE.Mesh(new THREE.CylinderGeometry(rr2, rr2, h, 48), glossy(0xd8d8e8, { metal: 1, rough: 0.2 })); c.position.y = y; grp.add(c); }
+    const fill = new THREE.Mesh(new THREE.CylinderGeometry(0.56, 0.56, 1, 48), new THREE.MeshStandardMaterial({ color: SAF, emissive: new THREE.Color(SAF).multiplyScalar(0.7), roughness: 0.3, transparent: true, opacity: 0.92 })); grp.add(fill);
+    const NB = 40, bp = new Float32Array(NB * 3), rb = rng(9), bb = Array.from({ length: NB }, () => [(rb() - 0.5) * 0.8, rb(), (rb() - 0.5) * 0.8, 0.3 + rb() * 0.6]);
+    const bg = new THREE.BufferGeometry(); bg.setAttribute('position', new THREE.BufferAttribute(bp, 3));
+    grp.add(new THREE.Points(bg, new THREE.PointsMaterial({ color: YEL, size: 0.06, map: softDot(), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })));
+    const bolt = new THREE.Shape(); [[0.05, 0.42], [-0.22, -0.02], [-0.02, -0.02], [-0.1, -0.42], [0.22, 0.06], [0.02, 0.06], [0.05, 0.42]].forEach(([x, y], i) => (i ? bolt.lineTo(x, y) : bolt.moveTo(x, y)));
+    const boltM = new THREE.Mesh(new THREE.ExtrudeGeometry(bolt, { depth: 0.08, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.02, bevelSegments: 2 }), glow(YEL, 2)); boltM.position.set(0, 0, 0.66); grp.add(boltM);
+    const numG = new THREE.Group(); numG.position.set(0, 2.45, 0); scene.add(numG);
+    let mesh = null, last = '';
+    const make = (txt) => { if (txt === last) return; last = txt; if (mesh) { numG.remove(mesh); mesh.geometry.dispose(); } const g = new TextGeometry(txt, { font: kit.font, size: o.size || 0.3, depth: 0.12, curveSegments: 5, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.012, bevelSegments: 2 }); g.center(); mesh = new THREE.Mesh(g, [glow(YEL, 1.5), glossy(SAF, { metal: 0.4 })]); numG.add(mesh); };
+    const sub = o.sub ? label(o.sub, { size: 48, dot: TH.a1, scale: 0.0028 }) : null; if (sub) { sub.position.set(0, 0.25, 1.1); scene.add(sub); }
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt);
+        const lv = easeOut(lt / (o.countDur || 1.8)); fill.scale.y = Math.max(0.001, lv * (Hh - 0.1)); fill.position.y = -Hh / 2 + 0.05 + fill.scale.y / 2;
+        fill.material.emissive.set(SAF).multiplyScalar(0.55 + Math.sin(lt * 6) * 0.1);
+        for (let i = 0; i < NB; i++) { const b = bb[i], top = fill.scale.y; bp.set([b[0] * 0.6, -Hh / 2 + ((b[1] + lt * b[3] * 0.4) % 1) * top, b[2] * 0.6], i * 3); } bg.attributes.position.needsUpdate = true;
+        make((o.prefix || '') + Math.round(lerp(o.from || 0, o.to ?? 100, lv)).toLocaleString('en-IN') + (o.suffix || ''));
+        boltM.scale.setScalar(lv >= 0.98 ? 1 + Math.sin(lt * 8) * 0.06 : 0.001 + lv * 0.6); numG.rotation.y = Math.sin(lt * 0.7) * 0.2;
+        grp.rotation.y = lt * 0.35;
+        if (sub) sub.material.opacity = clamp((lt - 1.2) / 0.4);
+        const p = ease(lt / dur); camera.position.set(lerp(-1.2, 1.0, p), lerp(2.3, 2.0, p), lerp(7.2, 6.2, p)); camera.lookAt(0, 1.75, 0);
+      },
+    };
+  },
+
   outro(o, kit) {
     const scene = new THREE.Scene(), env = environment(scene, kit, { key: 0.9, envI: 0.12, rim: 30, ...o.env }), camera = cam(38);
     const grp = new THREE.Group(); grp.position.y = 1.7; scene.add(grp);
