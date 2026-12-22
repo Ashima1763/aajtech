@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-22",
+  "time": "23:12",
+  "slot": "midnight",
+  "type": "post",
+  "category": "Startups",
+  "emoji": "💇",
+  "headline": "Hair-loss startup Traya just raised *₹500 crore* in one go",
+  "sub": "Belgian investor Verlinvest is the only backer in Traya's Series C round.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Traya, the Mumbai-based startup that treats hair loss as a health problem rather than a cosmetic one, has raised ₹500 crore (about $54 million) in a Series C round, YourStory, Entrackr and Indian Startup News report. The whole round came from Verlinvest, a Belgium-based consumer investment firm.",
+        "Only about 30% of the money (roughly ₹150 crore) is fresh capital for the company. The other 70% (about ₹350 crore) is Verlinvest buying shares from existing shareholders. Indian Startup News reports the deal values Traya at ₹3,000–3,200 crore."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*₹585 crore*: FY26 operating revenue, up about 73% from ₹338.4 crore (Inc42)",
+        "*₹29 crore*: FY26 net loss, up from ₹23.5 crore",
+        "*20 lakh+* customers in India so far",
+        "*42* offline centres today"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Founded in 2019 by Saloni Anand and Altaf Saiyed, Traya starts users with a free online hair test, then sells a personalised plan that mixes dermatology, nutrition and Ayurveda, with hair coaches and app reminders to keep people on track. It plans to use the new money to open more offline centres, set up an R&D facility and launch abroad, and it is expanding into gut health and skin care. Verlinvest sees India's consumer health market shifting towards personalised products."
+      ],
+      "quote": "India's consumer health and wellness market is moving towards personalised, evidence-based solutions",
+      "by": "Arjun Anand, Verlinvest (via YourStory)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "Most of the ₹500 crore goes to earlier shareholders, not into Traya's bank account. The company is still loss-making, and its loss grew in FY26, even though it shrank as a share of revenue."
+      ]
+    }
+  ],
+  "question": "Would you trust an *app* to fix your hair fall?",
+  "sources": [
+    {
+      "name": "YourStory — Hair health startup Traya raises Rs 500 Cr from Verlinvest (22 Dec 2026)",
+      "url": "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
+    },
+    {
+      "name": "Entrackr — Traya raises $54 Mn from Verlinvest in Series C round (22 Dec 2026)",
+      "url": "https://entrackr.com/news/traya-raises-54-mn-from-verlinvest-in-series-c-round-12936072"
+    },
+    {
+      "name": "Indian Startup News — Hair health startup Traya gets Rs 500 crore in fresh funding from Belgian investor Verlinvest (22 Dec 2026)",
+      "url": "https://indianstartupnews.com/funding/hair-health-startup-traya-gets-rs-500-crore-in-fresh-funding-from-belgian-investor-verlinvest-12935588"
+    },
+    {
+      "name": "Inc42 — Traya's FY26 Revenue Jumps 73% YoY To ₹585 Cr, Loss Up 23% (21 Nov 2026)",
+      "url": "https://inc42.com/buzz/trayas-fy26-revenue-jumps-73-yoy-to-%E2%82%B9585-cr-loss-up-23/"
+    }
+  ],
+  "carousel": {
+    "category": "Startups",
+    "date": "22 Dec 2026",
+    "emoji": "💇",
+    "headline": "Hair-loss startup Traya just raised *₹500 crore* in one go",
+    "sub": "Belgian investor Verlinvest is the only backer in its Series C",
+    "source": "YourStory, Entrackr",
+    "sources": "YourStory, Entrackr, Indian Startup News, Inc42",
+    "slides": [
+      {
+        "type": "stats",
+        "tag": "What happened",
+        "title": "A *Series C* from one investor",
+        "stats": [
+          ["₹500 Cr", "about $54M, all from Verlinvest"],
+          ["30%", "fresh money, about ₹150 Cr"],
+          ["₹3,000 Cr+", "valuation, reportedly ₹3,000–3,200 Cr"]
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "Growing *fast*",
+        "stats": [
+          ["₹585 Cr", "FY26 revenue, up about 73%"],
+          ["20 lakh+", "customers in India"],
+          ["42", "offline centres today"]
+        ]
+      },
+      {
+        "type": "points",
+        "tag": "Where the money goes",
+        "title": "Bigger, and *abroad*",
+        "points": [
+          "More offline centres across India",
+          "A dedicated R&D facility",
+          "Launching in overseas markets",
+          "Moving into gut health and skin care"
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "Why it matters",
+        "quote": "India's consumer health and wellness market is moving towards personalised, evidence-based solutions",
+        "by": "Arjun Anand, Verlinvest"
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Most cash goes to *old investors*",
+        "body": "About 70% (roughly ₹350 Cr) buys shares from existing shareholders, so it doesn't reach Traya. The company is still loss-making: its FY26 loss grew to ₹29 Cr from ₹23.5 Cr.",
+        "red": true
+      }
+    ],
+    "question": "Would you trust an *app* to fix your hair fall?"
+  },
+  "captions": {
+    "instagram": "Hair fall is now a ₹500 crore business 💇\n\nTraya, the Mumbai startup that treats hair loss as a health problem, has raised ₹500 crore (about $54M) in a Series C round, all from Belgian investor Verlinvest. Only about 30% (roughly ₹150 crore) is fresh money; the rest buys shares from existing shareholders. The deal reportedly values Traya at ₹3,000–3,200 crore.\n\nTraya's FY26 revenue jumped about 73% to ₹585 crore, but its loss grew to ₹29 crore. It has 20 lakh+ customers and 42 offline centres, and wants to open more, build an R&D facility and go global.\n\nWould you trust an app to fix your hair fall? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: YourStory, Entrackr, Indian Startup News, Inc42\n\n#AajTech #Traya #Funding #SeriesC #Startups #IndianStartups #StartupIndia #D2C #HealthTech #Verlinvest #StartupFunding #TechNews #TechNewsIndia #Business",
+    "facebook": "Hair fall is now a ₹500 crore business 💇\n\nTraya, the Mumbai startup that treats hair loss as a health problem, has raised ₹500 crore (about $54M) in a Series C round, all from Belgian investor Verlinvest. Only about 30% (roughly ₹150 crore) is fresh money; the rest buys shares from existing shareholders. The deal reportedly values Traya at ₹3,000–3,200 crore.\n\nTraya's FY26 revenue jumped about 73% to ₹585 crore, but its loss grew to ₹29 crore. It has 20 lakh+ customers and 42 offline centres, and wants to open more, build an R&D facility and go global.\n\nWould you trust an app to fix your hair fall?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-22-hair-startup-traya-raises-500-crore.html",
+    "threads": "Hair-loss startup Traya just raised ₹500 crore 💇\n\nAll from Verlinvest; only ~30% is fresh money, the rest buys out old shareholders. FY26 revenue: ₹585 crore (+73%), loss ₹29 crore. 20 lakh+ customers, 42 centres.\n\nWould you trust an app to fix your hair fall?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-22-hair-startup-traya-raises-500-crore.html\n\n#Traya #Startups",
+    "linkedin": "Traya has raised ₹500 crore (about $54M) in a Series C led solely by Verlinvest. About 30% is primary capital and 70% is a secondary purchase from existing shareholders; the deal reportedly values the company at ₹3,000–3,200 crore.\n\nFY26 operating revenue rose about 73% to ₹585 crore while the net loss widened to ₹29 crore. Traya has 20 lakh+ customers and 42 offline centres.\n\nFor builders: a digital-first D2C health brand is now putting fresh capital into offline centres, R&D and international expansion, while a large secondary gives early backers liquidity without an IPO.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-22-hair-startup-traya-raises-500-crore.html\n\n#Startups #D2C #VentureCapital"
+  }
+}
