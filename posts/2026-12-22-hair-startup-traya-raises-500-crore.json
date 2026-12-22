@@ -72,9 +72,18 @@
         "tag": "What happened",
         "title": "A *Series C* from one investor",
         "stats": [
-          ["₹500 Cr", "about $54M, all from Verlinvest"],
-          ["30%", "fresh money, about ₹150 Cr"],
-          ["₹3,000 Cr+", "valuation, reportedly ₹3,000–3,200 Cr"]
+          [
+            "₹500 Cr",
+            "about $54M, all from Verlinvest"
+          ],
+          [
+            "30%",
+            "fresh money, about ₹150 Cr"
+          ],
+          [
+            "₹3,000 Cr+",
+            "valuation, reportedly ₹3,000–3,200 Cr"
+          ]
         ]
       },
       {
@@ -82,9 +91,18 @@
         "tag": "By the numbers",
         "title": "Growing *fast*",
         "stats": [
-          ["₹585 Cr", "FY26 revenue, up about 73%"],
-          ["20 lakh+", "customers in India"],
-          ["42", "offline centres today"]
+          [
+            "₹585 Cr",
+            "FY26 revenue, up about 73%"
+          ],
+          [
+            "20 lakh+",
+            "customers in India"
+          ],
+          [
+            "42",
+            "offline centres today"
+          ]
         ]
       },
       {
@@ -119,5 +137,6 @@
     "facebook": "Hair fall is now a ₹500 crore business 💇\n\nTraya, the Mumbai startup that treats hair loss as a health problem, has raised ₹500 crore (about $54M) in a Series C round, all from Belgian investor Verlinvest. Only about 30% (roughly ₹150 crore) is fresh money; the rest buys shares from existing shareholders. The deal reportedly values Traya at ₹3,000–3,200 crore.\n\nTraya's FY26 revenue jumped about 73% to ₹585 crore, but its loss grew to ₹29 crore. It has 20 lakh+ customers and 42 offline centres, and wants to open more, build an R&D facility and go global.\n\nWould you trust an app to fix your hair fall?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-22-hair-startup-traya-raises-500-crore.html",
     "threads": "Hair-loss startup Traya just raised ₹500 crore 💇\n\nAll from Verlinvest; only ~30% is fresh money, the rest buys out old shareholders. FY26 revenue: ₹585 crore (+73%), loss ₹29 crore. 20 lakh+ customers, 42 centres.\n\nWould you trust an app to fix your hair fall?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-22-hair-startup-traya-raises-500-crore.html\n\n#Traya #Startups",
     "linkedin": "Traya has raised ₹500 crore (about $54M) in a Series C led solely by Verlinvest. About 30% is primary capital and 70% is a secondary purchase from existing shareholders; the deal reportedly values the company at ₹3,000–3,200 crore.\n\nFY26 operating revenue rose about 73% to ₹585 crore while the net loss widened to ₹29 crore. Traya has 20 lakh+ customers and 42 offline centres.\n\nFor builders: a digital-first D2C health brand is now putting fresh capital into offline centres, R&D and international expansion, while a large secondary gives early backers liquidity without an IPO.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-22-hair-startup-traya-raises-500-crore.html\n\n#Startups #D2C #VentureCapital"
-  }
+  },
+  "instagram_url": "https://www.instagram.com/aaj__tech/p/DhQoF-Fn4fm/"
 }
