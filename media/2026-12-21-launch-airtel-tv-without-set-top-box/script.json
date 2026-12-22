@@ -1,0 +1,46 @@
+{
+ "voice_source": "Kokoro on Ashima's Mac (default voice and speed, file reel-2026-12-21)",
+ "theme": "city-lights",
+ "note": "Missed 21 Dec 7 PM slot, posted on 22 Dec at Ashima's request. Voice sped up 8% (atempo 1.08) in the cloud. Theme city-lights (pick-theme suggested neon-grid; city-lights chosen to fit a TV story and avoid clashing with the 7:30 PM run happening at the same time). Visuals rendered with tools/reel3d (Three.js); new scene types settopbox, smarttv, printer3d; signal got a Wi-Fi router source. No AI-video hero shot (vidIQ balance 3 credits).",
+ "lines": [
+  "Airtel just made the set-top box disappear.",
+  "Its new virtual I P T V puts live TV channels and OTT apps straight on your Android smart TV. No set-top box, no cables, no extra hardware.",
+  "It runs over your Airtel Wi-Fi, through the Airtel Digital TV app. Wi-Fi plus TV plans start at five hundred ninety-nine rupees, with over seven hundred channels and more than twenty-two apps.",
+  "So that's one less box, one less tangle of wires, and less e-waste under your TV.",
+  "The catch? It only works on Android smart TVs connected to Airtel Wi-Fi. It starts in Chandigarh today, and reaches the rest of India over the next few weeks.",
+  "Two more launches worth knowing.",
+  "Claude's new 3D Builds turns a sketch or a sentence into a 3D model you can print. It's in beta on paid plans.",
+  "And WhatsApp is testing emails that tell you about messages and calls that haven't reached your phone yet.",
+  "Send this to the friend who still can't find the set-top box remote. Follow Aaj Tech for the tech that matters."
+ ],
+ "sources": [
+  {
+   "name": "Bharti Airtel — Airtel launches virtual IPTV service, eliminating the need for a set-top box (press release via NSE, 22 Dec 2026)",
+   "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_22122026113333_BhartiAirtelSTXdisclosure.pdf"
+  },
+  {
+   "name": "ETTelecom — Airtel launches virtual IPTV service, rolls out plans priced from ₹599 (22 Dec 2026)",
+   "url": "https://telecom.economictimes.indiatimes.com/news/airtel-launches-virtual-iptv-service-rolls-out-plans-priced-from-599/136941861"
+  },
+  {
+   "name": "Impact — Airtel launches virtual IPTV service for Android TVs, removes need for set-top box (22 Dec 2026)",
+   "url": "https://www.impactonnet.com/more-from-impact/airtel-launches-virtual-iptv-service-for-android-tvs-removes-need-for-set-top-box-18222.html"
+  },
+  {
+   "name": "Anthropic — Claude 3D Builds (21 Dec 2026)",
+   "url": "https://claude.com/resources/articles/claude-3d-builds"
+  },
+  {
+   "name": "The New Stack — Anthropic's Claude can now design 3D objects and simulate how they work (21 Dec 2026)",
+   "url": "https://thenewstack.io/claude-3d-builds-cad/"
+  },
+  {
+   "name": "9to5Mac — WhatsApp is testing a new way to alert you about incoming messages and calls (21 Dec 2026)",
+   "url": "https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls/"
+  },
+  {
+   "name": "Beebom — WhatsApp may soon send you emails when you miss important chats (21 Dec 2026)",
+   "url": "https://gadgets.beebom.com/news/whatsapp-email-reminders-unread-chats-missed-calls"
+  }
+ ]
+}

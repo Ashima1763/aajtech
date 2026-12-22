@@ -1,0 +1,512 @@
+{
+ "date": "22 Dec 2026",
+ "theme": "city-lights",
+ "end": 63.23,
+ "fps": 30,
+ "renderScale": 0.6667,
+ "headline": "Airtel just made the *set-top box* disappear",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 3.07,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "Airtel, ET Telecom, Impact",
+   "type": "settopbox",
+   "opts": {
+    "dissolveAt": 1.0,
+    "screenOnAt": 1.5
+   },
+   "chips": [
+    [
+     "No box needed",
+     1.7
+    ]
+   ]
+  },
+  {
+   "start": 3.07,
+   "end": 9.91,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "Airtel, ET Telecom, Impact",
+   "type": "smarttv",
+   "opts": {
+    "outAt": 1.0,
+    "tiles": [
+     "LIVE TV",
+     "MOVIES",
+     "SPORTS",
+     "NEWS",
+     "SERIES",
+     "KIDS"
+    ]
+   },
+   "chips": [
+    [
+     "Live TV channels",
+     1.3
+    ],
+    [
+     "OTT apps",
+     2.9
+    ],
+    [
+     "Android smart TVs",
+     4.6
+    ]
+   ]
+  },
+  {
+   "start": 9.91,
+   "end": 13.5,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "Airtel, ET Telecom, Impact",
+   "type": "counter",
+   "opts": {
+    "text": "NO BOX",
+    "size": 0.48
+   },
+   "chips": [
+    [
+     "No cables",
+     1.0
+    ],
+    [
+     "No extra hardware",
+     1.9
+    ]
+   ]
+  },
+  {
+   "start": 13.5,
+   "end": 17.77,
+   "label": "02 · HOW IT WORKS",
+   "src": "Airtel, ET Telecom, Impact",
+   "type": "signal",
+   "opts": {
+    "srcShape": "router",
+    "targets": [
+     {
+      "shape": "tv",
+      "label": "Live TV",
+      "at": 0.6
+     },
+     {
+      "shape": "ticket",
+      "label": "OTT apps",
+      "at": 1.5
+     }
+    ],
+    "stagger": 0.35
+   },
+   "chips": [
+    [
+     "Airtel Wi-Fi",
+     0.2
+    ],
+    [
+     "Airtel Digital TV app",
+     1.8
+    ]
+   ]
+  },
+  {
+   "start": 17.77,
+   "end": 25.43,
+   "label": "02 · HOW IT WORKS",
+   "src": "Airtel, ET Telecom, Impact",
+   "type": "counter",
+   "opts": {
+    "to": 599,
+    "prefix": "Rs ",
+    "countDur": 1.8,
+    "size": 0.6,
+    "sub": "Wi-Fi + TV plans from",
+    "subScale": 0.0028,
+    "from": 0
+   },
+   "chips": [
+    [
+     "700+ channels",
+     4.6
+    ],
+    [
+     "22+ apps",
+     6.0
+    ]
+   ]
+  },
+  {
+   "start": 25.43,
+   "end": 30.5,
+   "label": "03 · WHY IT MATTERS",
+   "src": "Airtel, ET Telecom, Impact",
+   "type": "settopbox",
+   "opts": {
+    "pile": true,
+    "dissolveAt": 1.6,
+    "screenOnAt": -1
+   },
+   "chips": [
+    [
+     "One less box",
+     0.4
+    ],
+    [
+     "Fewer wires",
+     1.5
+    ],
+    [
+     "Less e-waste",
+     2.7
+    ]
+   ]
+  },
+  {
+   "start": 30.5,
+   "end": 40.85,
+   "label": "04 · THE CATCH",
+   "src": "Airtel, ET Telecom, Impact",
+   "type": "globe",
+   "opts": {
+    "lit": [
+     [
+      30.73,
+      76.78,
+      "Chandigarh · today"
+     ]
+    ],
+    "wait": [
+     [
+      19.08,
+      72.88,
+      "Mumbai"
+     ],
+     [
+      12.97,
+      77.59,
+      ""
+     ],
+     [
+      22.57,
+      88.36,
+      "Kolkata"
+     ],
+     [
+      17.38,
+      78.48,
+      ""
+     ]
+    ],
+    "waitAt": 6.4,
+    "rotFrom": -185,
+    "rotTo": -158,
+    "camFrom": 8.0,
+    "camTo": 6.6
+   },
+   "chips": [
+    [
+     "Android smart TVs only",
+     1.4
+    ],
+    [
+     "Needs Airtel Wi-Fi",
+     3.2
+    ],
+    [
+     "Rest of India: next few weeks",
+     7.2
+    ]
+   ]
+  },
+  {
+   "start": 40.85,
+   "end": 50.45,
+   "label": "05 · ALSO NEW",
+   "src": "Anthropic, The New Stack",
+   "type": "printer3d",
+   "opts": {
+    "sketchAt": 0.3,
+    "printAt": 2.3,
+    "printDur": 5.6,
+    "sketchText": "'a small vase'"
+   },
+   "chips": [
+    [
+     "Claude 3D Builds",
+     0.5
+    ],
+    [
+     "Sketch or words → 3D model",
+     2.6
+    ],
+    [
+     "Beta · paid plans",
+     7.5
+    ]
+   ]
+  },
+  {
+   "start": 50.45,
+   "end": 56.21,
+   "label": "06 · ALSO NEW",
+   "src": "9to5Mac, Beebom",
+   "type": "envelopes",
+   "opts": {
+    "findAt": 1.8,
+    "cardTitle": "Email reminder",
+    "cardLines": [
+     "3 chats waiting",
+     "1 missed call"
+    ]
+   },
+   "chips": [
+    [
+     "WhatsApp beta",
+     0.4
+    ],
+    [
+     "No message text shown",
+     3.4
+    ]
+   ]
+  },
+  {
+   "start": 56.21,
+   "end": 63.23,
+   "label": "07 · FOLLOW",
+   "src": "",
+   "type": "outro",
+   "opts": {}
+  }
+ ],
+ "captions": [
+  [
+   0.26,
+   "Airtel just made"
+  ],
+  [
+   1.01,
+   "the set-top"
+  ],
+  [
+   1.54,
+   "box disappear."
+  ],
+  [
+   3.02,
+   "Its new virtual IPTV"
+  ],
+  [
+   4.4,
+   "puts live TV channels"
+  ],
+  [
+   5.84,
+   "and OTT apps"
+  ],
+  [
+   6.69,
+   "straight on your"
+  ],
+  [
+   7.81,
+   "Android smart TV."
+  ],
+  [
+   9.86,
+   "No set-top box,"
+  ],
+  [
+   10.81,
+   "no cables, no"
+  ],
+  [
+   11.65,
+   "extra hardware."
+  ],
+  [
+   13.45,
+   "It runs over"
+  ],
+  [
+   14.13,
+   "your Airtel Wi-Fi,"
+  ],
+  [
+   15.11,
+   "through the Airtel"
+  ],
+  [
+   16.1,
+   "Digital TV app."
+  ],
+  [
+   17.72,
+   "Wi-Fi + TV plans"
+  ],
+  [
+   19.22,
+   "start at ₹599,"
+  ],
+  [
+   20.54,
+   "with over 700"
+  ],
+  [
+   21.78,
+   "channels and more"
+  ],
+  [
+   23.37,
+   "than 22 apps."
+  ],
+  [
+   25.38,
+   "So that's one less"
+  ],
+  [
+   26.34,
+   "box, one less"
+  ],
+  [
+   27.05,
+   "tangle of wires,"
+  ],
+  [
+   27.91,
+   "and less e-waste"
+  ],
+  [
+   28.77,
+   "under your TV."
+  ],
+  [
+   30.45,
+   "The catch?"
+  ],
+  [
+   31.73,
+   "It only works"
+  ],
+  [
+   32.51,
+   "on Android smart"
+  ],
+  [
+   33.46,
+   "TVs connected to"
+  ],
+  [
+   34.41,
+   "Airtel Wi-Fi."
+  ],
+  [
+   36.02,
+   "It starts in Chandigarh"
+  ],
+  [
+   37.14,
+   "today, and reaches"
+  ],
+  [
+   38.03,
+   "the rest of"
+  ],
+  [
+   38.59,
+   "India over the"
+  ],
+  [
+   39.29,
+   "next few weeks."
+  ],
+  [
+   40.8,
+   "Two more launches"
+  ],
+  [
+   41.53,
+   "worth knowing."
+  ],
+  [
+   42.96,
+   "Claude's new 3D Builds"
+  ],
+  [
+   44.2,
+   "turns a sketch or"
+  ],
+  [
+   45.17,
+   "a sentence into"
+  ],
+  [
+   46.03,
+   "a 3D model"
+  ],
+  [
+   46.62,
+   "you can print."
+  ],
+  [
+   48.24,
+   "It's in beta"
+  ],
+  [
+   48.89,
+   "on paid plans."
+  ],
+  [
+   50.4,
+   "And WhatsApp is"
+  ],
+  [
+   51.13,
+   "testing emails that"
+  ],
+  [
+   52.05,
+   "tell you about"
+  ],
+  [
+   52.73,
+   "messages and calls"
+  ],
+  [
+   53.6,
+   "that haven't reached"
+  ],
+  [
+   54.56,
+   "your phone yet."
+  ],
+  [
+   56.16,
+   "Send this to the"
+  ],
+  [
+   56.96,
+   "friend who still"
+  ],
+  [
+   57.76,
+   "can't find the"
+  ],
+  [
+   58.46,
+   "set-top box remote."
+  ],
+  [
+   60.23,
+   "Follow Aaj Tech"
+  ],
+  [
+   60.88,
+   "for the tech"
+  ],
+  [
+   61.41,
+   "that matters."
+  ]
+ ]
+}
