@@ -34,6 +34,15 @@ Ashima: the voiceover is "a bit slow… increase it a little bit, not very much"
 - Do all timing (scene starts, captions, end = voice length + ~0.8 s) on the sped-up file, and say "Voice sped up 8%" in script.json's note.
 - Scripts can stay up to ~1,000 characters; at this speed that is about 55–60 s.
 
+
+## Reel look and music (Ashima, 22 Dec 2026) — 7 PM launch reel and 7:30 PM curiosity reel
+
+Ashima: "i dont want you to make all reels the same looking it gets boring… use more animations" and "the background music… is a little loud, turn it down a bit so that i dont have to concentrate to hear what you are saying". **This replaces the fixed "dark ink #0A0A14 / saffron / yellow captions" look and the music level (~0.55) written in the 7 PM and 7:30 PM task prompts.**
+
+- **A different theme every reel.** `tools/reel3d/themes.js` has six themes: `saffron-night` (the old look), `neon-grid`, `aurora`, `sunset`, `deep-space` and `city-lights`. Each one changes the colours, floor, particles, moving background, cut transitions, caption style and header colours. Run `node tools/reel3d/pick-theme.mjs` and put its answer in `reel3d-data.json` as `"theme"`. It picks the theme used longest ago across both reels. You may pick another one if it clearly fits the story better, but never the theme used by either of the last 3 reels. Say which theme you used in script.json's note and in the report.
+- **More animation.** The kit now animates these on its own: headline words rise in, the label chip pops on each scene, captions animate (pop / box / karaoke / word-by-word, set by the theme or `"captionStyle"`), the camera sways gently like a handheld shot, and the background keeps moving (grid, rings, rays, aurora, stars, skyline). Cuts cycle through the theme's transitions (whip, zoom-blur, glitch, colour wipe, iris, light flash); one scene can override this with `"transition"`. On top of that, vary the 3D scene types from reel to reel: don't build every reel from phone screens. Use at least 4 different scene types in a reel, and never put the same type in two scenes in a row unless the beat needs it. Add new scene types when a story calls for them.
+- **Quieter music.** Do the final mix with `python3 tools/reel3d/mix.py media/<slug>/reel3d-data.json vo.mp3 visual-noaudio.mp4 visual.mp4`. It plays the voice at 1.0 and the music at 0.32, ducked hard under the voice and with a dip in the speech frequencies (about 8 dB under the voice; it used to be about 1 dB under). Whooshes play at 0.6, 0.35 s before each cut, then loudnorm runs. Never raise the music level without Ashima asking. For a music-only reel add `--music-only`. Then make the under-10 MB upload copy as before.
+
 ---
 
 ## Step 1 — Research (cloud, before touching her computer)

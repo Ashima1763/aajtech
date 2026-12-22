@@ -7,27 +7,35 @@
   @font-face{font-family:'NS Kannada';src:url(fonts/noto-sans-kannada-kannada-700-normal.woff2) format('woff2');font-weight:100 900}
   @font-face{font-family:'NS Deva';src:url(fonts/noto-sans-devanagari-devanagari-700-normal.woff2) format('woff2');font-weight:100 900}
   @font-face{font-family:'NS Arabic';src:url(fonts/noto-sans-arabic-arabic-700-normal.woff2) format('woff2');font-weight:100 900}
-  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A0A14;font-family:Inter,'Noto Color Emoji',sans-serif}
+  :root{--bg:#0A0A14;--a1:#FF8A1F;--a2:#FFD60A;--text:#fff;--sub:#9A9AB0;--cap:#FFD60A;--capbox:transparent;--caphi:#FF8A1F;--chipbg:#FF8A1F;--chipfg:#0A0A14;--bar:#FF8A1F;--em:#FF8A1F;--bgrgb:10,10,20}
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:Inter,'Noto Color Emoji',sans-serif}
   #gl{position:absolute;left:0;top:0;width:1080px;height:1920px}
   .ov{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
   #vig{background:radial-gradient(ellipse 75% 60% at 50% 50%,rgba(0,0,0,0) 55%,rgba(0,0,0,.62) 100%)}
-  #shade{background:linear-gradient(#0A0A14 0,rgba(10,10,20,.92) 330px,rgba(10,10,20,.0) 560px),linear-gradient(0deg,rgba(10,10,20,.9) 0,rgba(10,10,20,0) 420px)}
+  #shade{background:linear-gradient(var(--bg) 0,rgba(var(--bgrgb),.92) 330px,rgba(var(--bgrgb),.0) 560px),linear-gradient(0deg,rgba(var(--bgrgb),.9) 0,rgba(var(--bgrgb),0) 420px)}
+  #glitch{opacity:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.07) 0 2px,transparent 2px 6px);mix-blend-mode:screen}
+  #glitch i{position:absolute;left:0;right:0;display:block;mix-blend-mode:screen}
+  #wipe{opacity:1;transform:translateX(-120%);background:linear-gradient(90deg,transparent 0,var(--a1) 12%,var(--a2) 88%,transparent 100%)}
+  #gl{transform-origin:50% 45%}
   #flash{background:#fff;opacity:0}
   #hdr{position:absolute;left:60px;right:60px;top:92px}
   #logo{position:absolute;left:0;top:0;width:100px;height:100px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
   #logo b{font:900 34px Inter;color:#0A0A14;line-height:30px}#logo b i{font-style:normal;color:#FF8A1F}
   #logo s{text-decoration:none;font:800 11px Inter;color:#0A0A14;letter-spacing:1px}
-  #nm{position:absolute;left:122px;top:12px;font:800 40px Inter;color:#fff}
-  #hd{position:absolute;left:122px;top:62px;font:500 31px Inter;color:#9A9AB0}
-  #lab{position:absolute;right:0;top:24px;background:#FF8A1F;color:#0A0A14;font:800 26px Inter;padding:12px 22px;border-radius:27px;letter-spacing:.5px}
-  #hl{position:absolute;left:0;right:0;top:140px;font:800 62px/1.12 Inter;color:#fff;letter-spacing:-.5px}
-  #hl em{font-style:normal;color:#FF8A1F}
-  #cap{position:absolute;left:40px;right:40px;top:1490px;text-align:center;font:900 82px/1.08 Inter;color:#FFD60A;
+  #nm{position:absolute;left:122px;top:12px;font:800 40px Inter;color:var(--text)}
+  #hd{position:absolute;left:122px;top:62px;font:500 31px Inter;color:var(--sub)}
+  #lab{position:absolute;right:0;top:24px;background:var(--chipbg);color:var(--chipfg);transform-origin:100% 50%;font:800 26px Inter;padding:12px 22px;border-radius:27px;letter-spacing:.5px}
+  #hl{position:absolute;left:0;right:0;top:140px;font:800 62px/1.12 Inter;color:var(--text);letter-spacing:-.5px}
+  #hl em{font-style:normal;color:var(--em)}
+  #hl span{display:inline-block;white-space:pre}#hl span.e{color:var(--em)}
+  #cap{position:absolute;left:40px;right:40px;top:1490px;text-align:center;font:900 82px/1.08 Inter;color:var(--cap);
        -webkit-text-stroke:0;text-shadow:0 0 6px #000,0 4px 0 #000,4px 0 0 #000,-4px 0 0 #000,0 -4px 0 #000,3px 3px 0 #000,-3px 3px 0 #000,3px -3px 0 #000,-3px -3px 0 #000}
   #prog{position:absolute;left:70px;right:70px;top:1760px;display:flex;gap:10px}
   #prog div{flex:1;height:10px;border-radius:5px;background:rgba(255,255,255,.18);overflow:hidden}
-  #prog div i{display:block;height:100%;background:#FF8A1F;width:0}
-  #src{position:absolute;left:0;right:0;top:1800px;text-align:center;font:500 28px Inter;color:#9A9AB0}
+  #prog div i{display:block;height:100%;background:var(--bar);width:0}
+  #cap.box{text-shadow:none}#cap.box b{background:var(--capbox);border-radius:22px;padding:4px 22px;-webkit-box-decoration-break:clone;box-decoration-break:clone;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+  #cap b{font-weight:900;display:inline}#cap span{display:inline-block;white-space:pre;margin:0 .09em}
+  #src{position:absolute;left:0;right:0;top:1800px;text-align:center;font:500 28px Inter;color:var(--sub)}
   #ill{position:absolute;right:60px;top:1700px;font:700 22px Inter;color:#c8c8d8;border:2px solid rgba(255,255,255,.35);border-radius:16px;padding:6px 14px;background:rgba(10,10,20,.6);letter-spacing:1px}
 </style></head>
 <body>
@@ -37,6 +45,7 @@
   <div id="hdr"><div id="logo"><b>aaj<i>.</i></b><s>TECH</s></div><div id="nm">Aaj Tech</div><div id="hd"></div><div id="lab"></div><div id="hl"></div></div>
   <div id="cap"></div><div id="prog"></div><div id="src"></div><div id="ill">ILLUSTRATION</div>
 </div>
+<div class="ov" id="glitch"></div><div class="ov" id="wipe"></div>
 <div class="ov" id="flash"></div>
 <script type="module">
 import * as THREE from 'three';
@@ -46,28 +55,34 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { FontLoader } from 'three/addons/loaders/FontLoader.js';
-import { buildScene } from './scenes.js';
+import { buildScene, setTheme } from './scenes.js';
 
 const $ = (id) => document.getElementById(id);
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const easeOut = (x) => 1 - Math.pow(1 - clamp(x), 3);
-let R, composer, renderPass, D, built = [];
+let R, composer, renderPass, D, TH, CAPSTYLE = 'pop', built = [];
+const rnd = (n) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }; // deterministic noise
 
 function rich(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\*([^*]+)\*/g, '<em>$1</em>'); }
 
 window.setup = async (data) => {
   D = data;
+  TH = setTheme(data.theme || 'saffron-night');
+  const css = document.documentElement.style, u = TH.ui;
+  Object.entries({ '--bg': TH.bgCss, '--a1': TH.a1, '--a2': TH.a2, '--text': u.text, '--sub': u.sub, '--cap': u.capColor, '--capbox': u.capBox || 'transparent', '--caphi': u.capHi || TH.a1, '--chipbg': u.chipBg, '--chipfg': u.chipFg, '--bar': u.bar, '--em': u.em, '--bgrgb': TH.r1 && TH.bgCss.match(/\w\w/g).map((h) => parseInt(h, 16)).join(',') }).forEach(([k, v]) => css.setProperty(k, v));
+  if (u.capStroke === 'none') $('cap').style.textShadow = 'none';
+  CAPSTYLE = data.captionStyle || TH.caption || 'pop'; $('cap').className = CAPSTYLE === 'box' ? 'box' : '';
   const scale = data.renderScale || 0.6667;
   R = new THREE.WebGLRenderer({ canvas: $('gl'), antialias: true, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
   R.setPixelRatio(scale); R.setSize(1080, 1920, false);
-  R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = data.exposure || 1.05;
+  R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = data.exposure || TH.exposure || 1.05;
   const pm = new THREE.PMREMGenerator(R);
   const font = new FontLoader().parse(await (await fetch('./helvetiker_bold.typeface.json')).json());
   const kit = { envMap: pm.fromScene(new RoomEnvironment(), 0.04).texture, font, reflW: Math.round(540 * scale), reflH: Math.round(960 * scale) };
   composer = new EffectComposer(R); composer.setPixelRatio(scale); composer.setSize(1080, 1920);
   renderPass = new RenderPass(new THREE.Scene(), new THREE.PerspectiveCamera());
   composer.addPass(renderPass);
-  composer.addPass(new UnrealBloomPass(new THREE.Vector2(1080 * scale, 1920 * scale), data.bloom ?? 0.55, 0.45, 1.0));
+  composer.addPass(new UnrealBloomPass(new THREE.Vector2(1080 * scale, 1920 * scale), data.bloom ?? TH.bloom ?? 0.55, 0.45, 1.0));
   composer.addPass(new OutputPass());
   await Promise.all(['NS Tamil','NS Telugu','NS Kannada','NS Deva','NS Arabic'].map((f) => document.fonts.load(`700 40px '${f}'`)));
   built = data.scenes.map((s) => buildScene(s.type, s.opts, kit));
@@ -77,29 +92,61 @@ window.setup = async (data) => {
   return built.length;
 };
 
+// Cut transitions (theme.transitions cycled per cut, or scene.transition): whip | zoom | glitch | wipe | iris | flash.
+function transitionOf(i) { const s = D.scenes[i]; if (s.transition) return s.transition; const L = TH.transitions || ['whip']; return L[(i - 1) % L.length]; }
 window.renderAt = (t) => {
   const S = D.scenes; let i = S.findIndex((s) => t < s.end); if (i < 0) i = S.length - 1;
   const s = S[i], b = built[i], lt = t - s.start, dur = s.end - s.start;
   b.update(lt, dur);
-  // whip-in on every cut except the first
-  if (i > 0 && lt < 0.32) {
-    const k = 1 - easeOut(lt / 0.32), dir = i % 2 ? 1 : -1;
-    b.camera.rotateY(dir * 0.55 * k); b.camera.rotateZ(dir * 0.06 * k);
-  }
-  $('flash').style.opacity = i > 0 ? (0.35 * (1 - clamp(lt / 0.14))).toFixed(3) : 0;
+  // handheld sway (theme.sway), deterministic
+  const sw = s.sway ?? TH.sway ?? 0; if (sw) { b.camera.rotateY(Math.sin(t * 0.9) * sw); b.camera.rotateX(Math.sin(t * 1.3 + 1) * sw * 0.6); b.camera.rotateZ(Math.sin(t * 0.7 + 2) * sw * 0.5); }
+  const gl = $('gl'), fl = $('flash'), gli = $('glitch'), wp = $('wipe');
+  gl.style.transform = ''; gl.style.clipPath = ''; gl.style.filter = ''; fl.style.opacity = 0; fl.style.background = '#fff'; gli.style.opacity = 0; wp.style.transform = 'translateX(-120%)';
+  const tr = i > 0 ? transitionOf(i) : null;
+  // the wipe starts 0.18 s before the cut, on the outgoing scene
+  const nx = S[i + 1]; if (nx && transitionOf(i + 1) === 'wipe' && s.end - t < 0.18) wp.style.transform = `translateX(${(-120 + 120 * (1 - (s.end - t) / 0.18)).toFixed(1)}%)`;
+  if (tr && lt < 0.45) {
+    const k = 1 - easeOut(lt / 0.45), dir = i % 2 ? 1 : -1;
+    if (tr === 'whip') { const k2 = 1 - easeOut(lt / 0.32); b.camera.rotateY(dir * 0.55 * k2); b.camera.rotateZ(dir * 0.06 * k2); fl.style.opacity = (0.35 * (1 - clamp(lt / 0.14))).toFixed(3); }
+    else if (tr === 'zoom') { gl.style.transform = `scale(${(1 + 0.35 * k).toFixed(3)})`; gl.style.filter = `blur(${(10 * k * k).toFixed(1)}px)`; fl.style.opacity = (0.25 * (1 - clamp(lt / 0.12))).toFixed(3); }
+    else if (tr === 'glitch' && lt < 0.36) {
+      const f = Math.floor(lt * 30), j = (rnd(f + i * 7) - 0.5) * 80 * k;
+      gl.style.transform = `translateX(${j.toFixed(0)}px) skewX(${((rnd(f + 3) - 0.5) * 8 * k).toFixed(1)}deg)`;
+      gl.style.filter = `hue-rotate(${(rnd(f + 5) * 120 * k).toFixed(0)}deg) saturate(${(1 + k).toFixed(2)})`;
+      gli.style.opacity = k.toFixed(2);
+      gli.innerHTML = [0, 1, 2, 3, 4].map((q) => `<i style="top:${(rnd(f * 5 + q) * 1900).toFixed(0)}px;height:${(10 + rnd(f + q * 9) * 70).toFixed(0)}px;background:${q % 2 ? TH.a1 : TH.a2};opacity:${(0.25 + rnd(q + f) * 0.4).toFixed(2)};transform:translateX(${((rnd(q * 3 + f) - 0.5) * 300).toFixed(0)}px)"></i>`).join('');
+    }
+    else if (tr === 'wipe' && lt < 0.22) { wp.style.transform = `translateX(${(120 * easeOut(lt / 0.22)).toFixed(1)}%)`; }
+    else if (tr === 'iris') { const rr = 8 + 110 * easeOut(lt / 0.45); gl.style.clipPath = `circle(${rr.toFixed(1)}% at 50% 48%)`; }
+    else if (tr === 'flash') { fl.style.background = `radial-gradient(circle at 30% 40%, ${TH.a2}, ${TH.a1} 45%, rgba(0,0,0,0) 80%)`; fl.style.opacity = (0.85 * k * k).toFixed(3); b.camera.fov && (b.camera.zoom = 1 + 0.15 * k, b.camera.updateProjectionMatrix()); }
+  } else if (b.camera.zoom !== 1 && tr === 'flash') { b.camera.zoom = 1; b.camera.updateProjectionMatrix(); }
   renderPass.scene = b.scene; renderPass.camera = b.camera;
   composer.render();
   // overlays
-  $('lab').textContent = s.label || '';
-  const hl = s.headline || D.headline; if ($('hl').dataset.v !== hl) { $('hl').innerHTML = rich(hl); $('hl').dataset.v = hl; }
+  const lab = $('lab'); lab.textContent = s.label || '';
+  const pc = clamp(lt / 0.3); lab.style.transform = i > 0 || t > 0.3 ? `scale(${(0.6 + 0.4 * (1 + 2.2 * Math.pow(pc - 1, 3) + 1.2 * Math.pow(pc - 1, 2))).toFixed(3)})` : '';
+  const hl = s.headline || D.headline; if ($('hl').dataset.v !== hl) { let em = false; $('hl').innerHTML = hl.split(' ').map((w) => { let on = em; for (const ch of w) if (ch === '*') { em = !em; on = on || em; } const c = w.replace(/\*/g, '').replace(/&/g, '&amp;').replace(/</g, '&lt;'); return `<span${on ? ' class="e"' : ''}>${c}</span>`; }).join(' '); $('hl').dataset.v = hl; }
+  // headline words rise in one by one at the start of the reel
+  [...$('hl').querySelectorAll('span')].forEach((sp, k) => { const a = easeOut((t - 0.05 - k * 0.07) / 0.35); sp.style.opacity = a.toFixed(3); sp.style.transform = `translateY(${((1 - a) * 40).toFixed(1)}px)`; });
   $('src').textContent = s.src ? 'Source: ' + s.src : '';
   $('ill').style.display = b.illustration ? 'block' : 'none';
   [...$('prog').children].forEach((d, k) => { d.firstChild.style.width = (clamp((t - S[k].start) / (S[k].end - S[k].start)) * 100).toFixed(2) + '%'; });
   const C = D.captions || []; let ci = -1; for (let k = 0; k < C.length; k++) if (C[k][0] <= t) ci = k;
   const cap = $('cap');
-  if (ci >= 0 && t < (ci + 1 < C.length ? C[ci + 1][0] : D.end)) {
-    const p = clamp((t - C[ci][0]) / 0.16), sc = 0.78 + 0.22 * (1 + 2.7 * Math.pow(p - 1, 3) + 1.7 * Math.pow(p - 1, 2));
-    cap.textContent = C[ci][1]; cap.style.transform = `scale(${sc.toFixed(3)})`; cap.style.opacity = 1;
+  const cend = ci + 1 < C.length ? C[ci + 1][0] : D.end;
+  if (ci >= 0 && t < cend) {
+    const txt = C[ci][1], ct = t - C[ci][0], cd = cend - C[ci][0], words = txt.split(' ');
+    const p = clamp(ct / 0.16), back = 1 + 2.7 * Math.pow(p - 1, 3) + 1.7 * Math.pow(p - 1, 2);
+    cap.style.opacity = 1; cap.style.transform = '';
+    if (CAPSTYLE === 'pop') { cap.textContent = txt; cap.style.transform = `scale(${(0.78 + 0.22 * back).toFixed(3)})`; }
+    else if (CAPSTYLE === 'box') { cap.innerHTML = `<b>${txt}</b>`; cap.style.transform = `translateY(${((1 - easeOut(ct / 0.2)) * 60).toFixed(1)}px) scale(${(0.85 + 0.15 * back).toFixed(3)})`; }
+    else if (CAPSTYLE === 'karaoke') { // whole phrase, each word lights up as it is spoken
+      const per = Math.max(0.12, cd * 0.9 / words.length);
+      cap.innerHTML = words.map((w, k) => { const on = ct >= k * per, cur = on && ct < (k + 1) * per; return `<span style="color:${on ? 'var(--caphi)' : 'var(--cap)'};transform:scale(${cur ? 1.04 : 1})">${w}</span>`; }).join('');
+    } else if (CAPSTYLE === 'word') { // words pop up one after another
+      const per = Math.max(0.1, Math.min(0.28, cd * 0.7 / words.length));
+      cap.innerHTML = words.map((w, k) => { const a = easeOut((ct - k * per) / 0.18); return `<span style="opacity:${a.toFixed(2)};transform:translateY(${((1 - a) * 50).toFixed(0)}px) scale(${(0.7 + 0.3 * a).toFixed(2)})">${w}</span>`; }).join('');
+    }
   } else cap.style.opacity = 0;
   return i;
 };
