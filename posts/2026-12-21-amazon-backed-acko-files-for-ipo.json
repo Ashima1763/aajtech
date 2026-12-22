@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-21",
+  "time": "23:12",
+  "slot": "midnight",
+  "type": "post",
+  "category": "Startups",
+  "emoji": "🛡️",
+  "headline": "Amazon-backed insurance app Acko just filed for an *IPO*",
+  "sub": "India's app-first insurer wants ₹1,250 crore of fresh money from the stock market.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Acko, the Bengaluru insurer that sells car, health and travel cover mostly through its app, has filed its draft red herring prospectus (DRHP) with Sebi, Entrackr, Inc42 and Business Today report.",
+        "The IPO has a fresh issue of up to ₹1,250 crore plus an offer for sale of up to 1.9 crore shares by existing investors. Acko may raise up to ₹250 crore in a pre-IPO placement, which would come out of the fresh issue. People familiar with the matter put the total size at about ₹2,700–3,000 crore, Entrackr and Business Today report."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*₹2,611.7 crore*: FY26 insurance revenue, up 32.4% (Inc42)",
+        "*₹225.9 crore*: FY26 consolidated net loss, narrower by 29.8% (Inc42)",
+        "*81.83%* of FY26 gross written premium came via its app, website and digital partners",
+        "*43.36 lakh* shares to be sold by Lightspeed, the biggest seller; Amazon sells 30.66 lakh (Entrackr)",
+        "*~26.5%*: General Atlantic's stake; the largest shareholder is not selling"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Founded in 2016 by Varun Dua and Ruchi Deepak, Acko moved into life insurance in 2024. Of the fresh money, ₹800 crore will go into Acko General Insurance and Acko Life Insurance to strengthen capital and solvency, ₹150 crore will pay salaries of its product engineering, AI and technology teams, and the rest is for acquisitions and general purposes. ICICI Securities, Morgan Stanley India, Kotak Mahindra Capital and Zerodha Corporate Advisors are the lead managers."
+      ]
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "Filing is not listing: Sebi still has to review the papers, and there is no price band, valuation or listing date yet. The ₹2,700–3,000 crore size comes from unnamed sources, and Acko is still loss-making, even though its losses are shrinking."
+      ]
+    }
+  ],
+  "question": "Would you buy insurance *only* through an app?",
+  "sources": [
+    {
+      "name": "Entrackr — Acko files DRHP for Rs 1,250 Cr fresh issue; Amazon, Lightspeed among OFS sellers (22 Dec 2026)",
+      "url": "https://entrackr.com/news/acko-files-drhp-for-rs-1250-cr-fresh-issue-amazon-lightspeed-among-ofs-sellers-12935343"
+    },
+    {
+      "name": "Inc42 — Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue (22 Dec 2026)",
+      "url": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%E2%82%B91250-cr-fresh-issue/"
+    },
+    {
+      "name": "Business Today — ACKO files DRHP with SEBI to launch IPO; eyes Rs 1,250 crore fresh issue (22 Dec 2026)",
+      "url": "https://www.businesstoday.in/markets/ipo-corner/story/acko-files-drhp-with-sebi-to-launch-ipo-eyes-rs-1250-crore-fresh-issue-574910-2026-12-22"
+    }
+  ],
+  "carousel": {
+    "category": "Startups",
+    "date": "22 Dec 2026",
+    "emoji": "🛡️",
+    "headline": "Amazon-backed insurance app Acko just filed for an *IPO*",
+    "sub": "India's app-first insurer wants ₹1,250 crore of fresh money from the market",
+    "source": "Entrackr, Inc42",
+    "sources": "Entrackr, Inc42, Business Today",
+    "slides": [
+      {
+        "type": "stats",
+        "tag": "What happened",
+        "title": "Draft papers sent to *Sebi*",
+        "stats": [
+          [
+            "₹1,250 Cr",
+            "fresh issue (new shares)"
+          ],
+          [
+            "1.9 Cr",
+            "shares sold by existing investors"
+          ],
+          [
+            "~₹3,000 Cr",
+            "total size, reportedly ₹2,700–3,000 Cr"
+          ]
+        ]
+      },
+      {
+        "type": "points",
+        "tag": "Who's selling",
+        "title": "Big backers *cash in*",
+        "points": [
+          "Lightspeed sells the most: 43.36 lakh shares",
+          "Amazon sells 30.66 lakh shares",
+          "Founder Varun Dua sells about 15 lakh",
+          "Top holder General Atlantic (~26.5%) isn't selling"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "Growing, still *losing*",
+        "stats": [
+          [
+            "₹2,611.7 Cr",
+            "FY26 insurance revenue, up 32.4%"
+          ],
+          [
+            "₹225.9 Cr",
+            "FY26 net loss, down 29.8%"
+          ],
+          [
+            "81.83%",
+            "of premiums via app, web & partners"
+          ]
+        ]
+      },
+      {
+        "type": "points",
+        "tag": "Where the money goes",
+        "title": "More *capital*",
+        "points": [
+          "₹800 Cr into its general and life insurance arms",
+          "Keeps solvency levels healthy",
+          "₹150 Cr for product, AI and tech team salaries",
+          "The rest for acquisitions and general use"
+        ]
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Not listed *yet*",
+        "body": "Sebi still has to review the papers. There's no price band, valuation or listing date, and the ₹2,700–3,000 Cr size comes from unnamed sources. Acko is still loss-making, though losses are shrinking.",
+        "red": true
+      }
+    ],
+    "question": "Would you buy insurance *only* through an app?"
+  },
+  "captions": {
+    "instagram": "Another Indian startup is heading for the stock market 🛡️\n\nAcko, the Amazon-backed insurer that sells car, health and travel cover mostly through its app, has filed draft papers with Sebi. The IPO has up to ₹1,250 crore of new shares plus up to 1.9 crore shares sold by existing investors like Lightspeed, Amazon and founder Varun Dua. The total could be about ₹2,700–3,000 crore, reports say.\n\nFY26 insurance revenue grew 32.4% to ₹2,611.7 crore, and its net loss narrowed 29.8% to ₹225.9 crore. ₹800 crore of the new money goes into its insurance arms, ₹150 crore into its product, AI and tech teams.\n\nThe catch: Sebi still has to review the papers, and there's no price band or listing date yet.\n\nWould you buy insurance only through an app? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Entrackr, Inc42, Business Today\n\n#AajTech #Acko #IPO #Insurtech #Insurance #Startups #IndianStartups #StartupIndia #Fintech #StockMarket #Sebi #TechNews #TechNewsIndia #Technology",
+    "facebook": "Another Indian startup is heading for the stock market 🛡️\n\nAcko, the Amazon-backed insurer that sells car, health and travel cover mostly through its app, has filed draft papers with Sebi. The IPO has up to ₹1,250 crore of new shares plus up to 1.9 crore shares sold by existing investors like Lightspeed, Amazon and founder Varun Dua. The total could be about ₹2,700–3,000 crore, reports say.\n\nFY26 insurance revenue grew 32.4% to ₹2,611.7 crore, and its net loss narrowed 29.8% to ₹225.9 crore. ₹800 crore of the new money goes into its insurance arms, ₹150 crore into its product, AI and tech teams.\n\nThe catch: Sebi still has to review the papers, and there's no price band or listing date yet.\n\nWould you buy insurance only through an app?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-21-amazon-backed-acko-files-for-ipo.html",
+    "threads": "Amazon-backed insurance app Acko just filed for an IPO 🛡️\n\nUp to ₹1,250 crore of new shares + 1.9 crore sold by investors. FY26 insurance revenue: ₹2,611.7 crore (+32.4%), loss down to ₹225.9 crore.\n\nWould you buy insurance only through an app?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-21-amazon-backed-acko-files-for-ipo.html\n\n#Acko #IPO",
+    "linkedin": "Acko has filed its DRHP with Sebi: a fresh issue of up to ₹1,250 crore plus an offer for sale of up to 1.9 crore shares by investors including Lightspeed, Amazon and founder Varun Dua. General Atlantic, its largest shareholder at about 26.5%, is not selling.\n\nFY26 insurance revenue rose 32.4% to ₹2,611.7 crore while the net loss narrowed 29.8% to ₹225.9 crore. 81.83% of FY26 premium came through its app, website and digital partners.\n\nFor builders: this is a public-market test of digital-first insurance in India. ₹150 crore of the proceeds is earmarked for product engineering, AI and tech talent, a signal of where insurers expect their edge to come from.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-21-amazon-backed-acko-files-for-ipo.html\n\n#Insurtech #Startups #IPO"
+  }
+}
