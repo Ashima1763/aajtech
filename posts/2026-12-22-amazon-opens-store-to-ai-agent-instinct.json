@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-22",
+  "time": "13:05",
+  "slot": "1pm",
+  "type": "post",
+  "category": "Big Tech",
+  "emoji": "🛒",
+  "headline": "Amazon just let an outside *AI agent* shop its store",
+  "sub": "Instinct, a $10 billion AI assistant, can now pull Amazon product picks for US users.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "On Monday, 21 December, Amazon announced that US users of Instinct, a personal AI assistant that works inside text chats, can now get product recommendations from Amazon's Alexa for Shopping over iMessage and RCS. Users don't need to set anything up or link an Amazon account; Instinct remembers where they like to shop.",
+        "The two assistants talk to each other through what Amazon calls its Shopping Model Context Protocol (MCP). Shoppers then follow a link to Amazon's app or website, and signed-in users check out on Amazon."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*$10 billion*: Instinct's valuation after a $1 billion Series C in September (Fortune)",
+        "*24*: age of Instinct's founder, Noah Shinn (Fortune)",
+        "*~$1 billion*: yearly transaction volume Instinct is approaching, Shinn said on a podcast (Fortune)",
+        "*31%* of shoppers in a Salesforce survey had tried a personal AI agent (Yahoo Finance)"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "It is a U-turn. Amazon spent much of 2026 keeping outside AI shopping agents off its site: it cut off Meta's Muse agent in September (Yahoo Finance, citing Bloomberg) and sued Perplexity over its Comet browser's shopping agent in November 2025 (The Aisle). Rivals have moved faster: Walmart and Best Buy work with Muse, and Target lets people shop through Gemini, Copilot and ChatGPT, Yahoo Finance reports."
+      ],
+      "quote": "Our job isn't to sell people more things—it's to help them find the right things.",
+      "by": "Noah Shinn, founder, Instinct (via Amazon)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "It is US-only for now. Amazon's picks can reportedly include sponsored ads and won't appear next to other retailers' products, an Amazon spokesperson told The Aisle, and Amazon did not disclose the deal's terms. So the agent era is arriving on Amazon's terms."
+      ]
+    }
+  ],
+  "question": "Would you let an *AI agent* do your shopping?",
+  "sources": [
+    {
+      "name": "About Amazon — Amazon and Instinct partner to make agentic shopping easier (21 Dec 2026)",
+      "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+    },
+    {
+      "name": "Yahoo Finance — Amazon opens up to outside AI shopping agents, as long as they show its ads and leave out rivals (21 Dec 2026)",
+      "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-show-its-ads-and-leave-out-rivals-174800169.html"
+    },
+    {
+      "name": "The Aisle — Breaking: Amazon strikes AI shopping deal with Instinct (21 Dec 2026)",
+      "url": "https://www.readtheaisle.com/p/amazon-instinct-agentic-ai-shopping-commerce-deal-sponsored-product-ads"
+    },
+    {
+      "name": "Fortune — Meet Noah Shinn: the 24-year-old college dropout whose viral AI assistant is emerging as a new challenger to Mark Zuckerberg's Muse",
+      "url": "https://fortune.com/article/meet-noah-shinn-the-24-year-old-college-dropout-whose-viral-ai-assistant-is-emerging-as-a-new-challenger-to-mark-zuckerberg-meta/"
+    }
+  ],
+  "carousel": {
+    "category": "Big Tech",
+    "date": "22 Dec 2026",
+    "emoji": "🛒",
+    "headline": "Amazon just let an outside *AI agent* shop its store",
+    "sub": "Instinct, a $10B AI assistant, now pulls Amazon picks for US users",
+    "source": "Amazon, Yahoo Finance",
+    "sources": "Amazon, Yahoo Finance, Fortune, The Aisle",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "Amazon opens the *door*",
+        "points": [
+          "US Instinct users now get Alexa for Shopping picks",
+          "Works inside iMessage and RCS text chats",
+          "No setup or Amazon account link needed",
+          "Checkout still happens on Amazon"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "Who is *Instinct*?",
+        "stats": [
+          ["$10B", "valuation after a $1B round in Sept"],
+          ["24", "age of founder Noah Shinn"],
+          ["~$1B", "yearly transactions it's nearing, says Shinn"]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "In his words",
+        "quote": "Our job isn't to sell people more things—it's to help them find the right things.",
+        "by": "Noah Shinn, founder, Instinct"
+      },
+      {
+        "type": "points",
+        "tag": "Why it matters",
+        "title": "A big *U-turn*",
+        "points": [
+          "Amazon cut off Meta's Muse agent in September",
+          "It sued Perplexity over its shopping agent in 2025",
+          "Now agents talk via Amazon's 'Shopping MCP'",
+          "31% of surveyed shoppers have tried an AI agent"
+        ]
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "On Amazon's *terms*",
+        "body": "US only for now. Amazon's picks can reportedly include sponsored ads and won't sit next to rival stores' products. Amazon didn't disclose the deal's terms.",
+        "red": true
+      }
+    ],
+    "question": "Would you let an *AI agent* do your shopping?"
+  },
+  "captions": {
+    "instagram": "Amazon just let an outside AI agent into its store 🛒\n\nFrom 21 Dec, US users of Instinct, a personal AI assistant that lives in your text chats, can get product picks from Amazon's Alexa for Shopping over iMessage and RCS. No setup, no account linking, and checkout still happens on Amazon.\n\nInstinct is valued at $10 billion after a $1 billion round in September, and its founder Noah Shinn is just 24, Fortune reports.\n\nIt's a U-turn: Amazon cut off Meta's Muse agent in September and sued Perplexity over its shopping agent in 2025.\n\nThe catch: it's US-only, and Amazon's picks can reportedly include sponsored ads and leave out rival stores.\n\nWould you let an AI agent do your shopping? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Amazon, Yahoo Finance, Fortune, The Aisle\n\n#AajTech #Amazon #AIAgents #AgenticAI #Instinct #Alexa #AIShopping #Ecommerce #ArtificialIntelligence #AI #BigTech #TechNews #TechNewsIndia #Technology",
+    "facebook": "Amazon just let an outside AI agent into its store 🛒\n\nFrom 21 Dec, US users of Instinct, a personal AI assistant that lives in your text chats, can get product picks from Amazon's Alexa for Shopping over iMessage and RCS. No setup, no account linking, and checkout still happens on Amazon.\n\nInstinct is valued at $10 billion after a $1 billion round in September, and its founder Noah Shinn is just 24, Fortune reports.\n\nIt's a U-turn: Amazon cut off Meta's Muse agent in September and sued Perplexity over its shopping agent in 2025.\n\nThe catch: it's US-only, and Amazon's picks can reportedly include sponsored ads and leave out rival stores.\n\nWould you let an AI agent do your shopping?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-22-amazon-opens-store-to-ai-agent-instinct.html",
+    "threads": "Amazon just let an outside AI agent into its store 🛒\n\nUS users of Instinct ($10B AI assistant, 24-year-old founder) now get Alexa for Shopping picks right in iMessage. A U-turn after Amazon shut out Meta's Muse in September. Catch: picks can reportedly include ads and skip rivals.\n\nWould you let an AI agent shop for you?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-22-amazon-opens-store-to-ai-agent-instinct.html\n\n#AIAgents #Amazon",
+    "linkedin": "Amazon has opened its store to an outside AI agent. From 21 Dec, US users of Instinct, a personal AI assistant that works in iMessage and RCS, get product recommendations from Alexa for Shopping, with the two agents talking through Amazon's Shopping MCP.\n\nThis follows months of Amazon keeping third-party agents out: it cut off Meta's Muse in September and sued Perplexity over Comet's shopping agent in 2025. Instinct is valued at $10 billion after a $1 billion Series C (Fortune).\n\nFor builders: agentic commerce is arriving on platform terms. Amazon's picks can reportedly include sponsored ads and won't sit beside rival retailers, so access to the big stores will be negotiated, not scraped.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-22-amazon-opens-store-to-ai-agent-instinct.html\n\n#AgenticAI #Ecommerce #AI"
+  }
+}
