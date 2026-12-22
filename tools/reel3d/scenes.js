@@ -149,6 +149,9 @@ function cam(fov = 38) { const c = new THREE.PerspectiveCamera(fov, 1080 / 1920,
 const glossy = (color, o = {}) => new THREE.MeshPhysicalMaterial({ color, metalness: o.metal ?? 0.6, roughness: o.rough ?? 0.22, clearcoat: 1, clearcoatRoughness: 0.08, ...o.extra });
 const glow = (color, k = 3) => new THREE.MeshBasicMaterial({ color: new THREE.Color(color).multiplyScalar(k), toneMapped: false });
 
+// 3D numbers / text: lit, softly self-lit faces instead of over-bright glow (Ashima, 22 Dec 2026: the numbers sparkled too much).
+// matte faces, k scales the self-light (0.12 default); keep it below ~0.3 so numbers read cleanly without a bloom halo.
+const numMats = (k = 0.12) => [new THREE.MeshStandardMaterial({ color: new THREE.Color(YEL).multiplyScalar(0.85), emissive: new THREE.Color(YEL).multiplyScalar(k), roughness: 0.55, metalness: 0.05, envMapIntensity: 0.5 }), new THREE.MeshStandardMaterial({ color: new THREE.Color(SAF).multiplyScalar(0.7), roughness: 0.6, metalness: 0.2, envMapIntensity: 0.4 })];
 // ---------- generic phone (no logos) ----------
 function makePhone(screenDraw) {
   const g = new THREE.Group();
@@ -687,9 +690,9 @@ const BUILDERS = {
 
   // counter: extruded 3D text/number that counts up with glow
   counter(o, kit) {
-    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const scene = new THREE.Scene(), env = environment(scene, kit, { rim: 40, blue: 18, ...o.env }), camera = cam(40);
     const grp = new THREE.Group(); grp.position.y = 1.6; scene.add(grp);
-    const mat = [glow(YEL, 1.6), glossy(SAF, { metal: 0.5, rough: 0.3 })];
+    const mat = numMats();
     let mesh = null, last = '';
     const make = (txt) => { if (txt === last) return; last = txt; if (mesh) { grp.remove(mesh); mesh.geometry.dispose(); }
       const g = new TextGeometry(txt, { font: kit.font, size: o.size || 1.1, depth: 0.35, curveSegments: 6, bevelEnabled: true, bevelThickness: 0.04, bevelSize: 0.025, bevelSegments: 3 }); g.center(); mesh = new THREE.Mesh(g, mat); grp.add(mesh); };
@@ -805,7 +808,7 @@ const BUILDERS = {
       const x = -0.72 + (i % 3) * 0.72, y = i < 3 ? 1.95 : 0.98;
       const s = new THREE.Mesh(new RoundedBoxGeometry(0.6, 0.82, 0.16, 4, 0.07), glossy(0x1b1b28, { metal: 0.7 })); s.position.set(x, y, 0); scene.add(s);
       const tg = new TextGeometry(code[i] || '0', { font: kit.font, size: 0.42, depth: 0.12, curveSegments: 6, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.012, bevelSegments: 2 }); tg.center();
-      const d = new THREE.Mesh(tg, [glow(YEL, 1.5), glossy(SAF, { metal: 0.4 })]); d.visible = false; scene.add(d);
+      const d = new THREE.Mesh(tg, numMats()); d.visible = false; scene.add(d);
       slots.push(s); digits.push({ m: d, to: new THREE.Vector3(x, y, 0.2) });
     }
     const beamGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]);
@@ -904,7 +907,7 @@ const BUILDERS = {
     const trackMat = glossy(0x2a2a36, { metal: 0.5 }); const track = new THREE.Mesh(new RoundedBoxGeometry(2.2, 1.0, 0.45, 8, 0.22), trackMat); grp.add(track);
     const knob = new THREE.Mesh(new THREE.SphereGeometry(0.4, 48, 32), glossy(0xf2f2f6, { metal: 0.2, rough: 0.15 })); knob.position.z = 0.28; grp.add(knob);
     const sh = new THREE.Shape(); [[-0.55, 0.05], [-0.15, -0.35], [0.6, 0.42], [0.47, 0.55], [-0.15, -0.08], [-0.42, 0.18]].forEach(([x, y], i) => (i ? sh.lineTo(x, y) : sh.moveTo(x, y)));
-    const check = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: 0.2, bevelEnabled: true, bevelThickness: 0.03, bevelSize: 0.03, bevelSegments: 2 }), [glow(YEL, 1.5), glossy(SAF, { metal: 0.4 })]);
+    const check = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: 0.2, bevelEnabled: true, bevelThickness: 0.03, bevelSize: 0.03, bevelSegments: 2 }), numMats());
     check.position.set(0, 2.85, 0.2); scene.add(check);
     const ring = new THREE.Mesh(new THREE.TorusGeometry(1, 0.025, 8, 120), glow(YEL, 2)); ring.position.set(0, 1.35, 0.3); scene.add(ring);
     const txt = o.text ? label(o.text, { size: 52, dot: TH.a1, scale: 0.0034 }) : null; if (txt) { txt.position.set(0, 0.45, 1.0); scene.add(txt); }
@@ -968,7 +971,7 @@ const BUILDERS = {
     const glint = new THREE.Mesh(new THREE.SphereGeometry(0.07, 16, 12), glow(0xffffff, 2)); glint.position.set(0.22, 0.25, 0.92); eyeG.add(glint);
     const ringL = new THREE.Mesh(new THREE.TorusGeometry(1.15, 0.03, 8, 120), glow(SAF, 2)); ringL.position.copy(eyeG.position); scene.add(ringL);
     const code = String(o.code || '482916');
-    const digs = [...code].map((ch) => { const g = new TextGeometry(ch, { font: kit.font, size: 0.3, depth: 0.08, curveSegments: 5, bevelEnabled: false }); g.center(); const m = new THREE.Mesh(g, [glow(YEL, 1.4), glossy(SAF)]); scene.add(m); return m; });
+    const digs = [...code].map((ch) => { const g = new TextGeometry(ch, { font: kit.font, size: 0.3, depth: 0.08, curveSegments: 5, bevelEnabled: false }); g.center(); const m = new THREE.Mesh(g, numMats()); scene.add(m); return m; });
     const beamGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]);
     const beam = new THREE.Line(beamGeo, new THREE.LineBasicMaterial({ color: new THREE.Color(SAF).multiplyScalar(2), toneMapped: false })); scene.add(beam);
     const txt = o.text ? label(o.text, { size: 50, dot: TH.a1, scale: 0.0032 }) : null; if (txt) { txt.position.set(0, 0.4, 1.0); scene.add(txt); }
@@ -1079,10 +1082,10 @@ const BUILDERS = {
     const bg = new THREE.BufferGeometry(); bg.setAttribute('position', new THREE.BufferAttribute(bp, 3));
     grp.add(new THREE.Points(bg, new THREE.PointsMaterial({ color: YEL, size: 0.06, map: softDot(), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })));
     const bolt = new THREE.Shape(); [[0.05, 0.42], [-0.22, -0.02], [-0.02, -0.02], [-0.1, -0.42], [0.22, 0.06], [0.02, 0.06], [0.05, 0.42]].forEach(([x, y], i) => (i ? bolt.lineTo(x, y) : bolt.moveTo(x, y)));
-    const boltM = new THREE.Mesh(new THREE.ExtrudeGeometry(bolt, { depth: 0.08, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.02, bevelSegments: 2 }), glow(YEL, 2)); boltM.position.set(0, 0, 0.66); grp.add(boltM);
+    const boltM = new THREE.Mesh(new THREE.ExtrudeGeometry(bolt, { depth: 0.08, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.02, bevelSegments: 2 }), numMats(0.25)[0]); boltM.position.set(0, 0, 0.66); grp.add(boltM);
     const numG = new THREE.Group(); numG.position.set(0, 2.45, 0); scene.add(numG);
     let mesh = null, last = '';
-    const make = (txt) => { if (txt === last) return; last = txt; if (mesh) { numG.remove(mesh); mesh.geometry.dispose(); } const g = new TextGeometry(txt, { font: kit.font, size: o.size || 0.3, depth: 0.12, curveSegments: 5, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.012, bevelSegments: 2 }); g.center(); mesh = new THREE.Mesh(g, [glow(YEL, 1.5), glossy(SAF, { metal: 0.4 })]); numG.add(mesh); };
+    const make = (txt) => { if (txt === last) return; last = txt; if (mesh) { numG.remove(mesh); mesh.geometry.dispose(); } const g = new TextGeometry(txt, { font: kit.font, size: o.size || 0.3, depth: 0.12, curveSegments: 5, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.012, bevelSegments: 2 }); g.center(); mesh = new THREE.Mesh(g, numMats()); numG.add(mesh); };
     const sub = o.sub ? label(o.sub, { size: 48, dot: TH.a1, scale: 0.0028 }) : null; if (sub) { sub.position.set(0, 0.25, 1.1); scene.add(sub); }
     return {
       scene, camera, illustration: true,
