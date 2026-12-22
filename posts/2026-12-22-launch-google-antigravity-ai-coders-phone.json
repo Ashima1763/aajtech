@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-22",
+ "time": "19:05",
+ "slot": "7pm",
+ "type": "reel",
+ "format": "launch",
+ "embed_reel": true,
+ "category": "AI News",
+ "emoji": "🧑‍💻",
+ "headline": "Google's AI can now code while your *laptop is off*",
+ "sub": "Google's new Antigravity app puts AI coding agents on Android and iPhone. Plus: Claude Sonnet 5.6 goes free, and Meta's Muse agents start planning together.",
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Google has launched a native Antigravity app for Android and iOS, announced on 21 December. Antigravity is Google's platform for AI coding agents, and the app is its \"mission control for managing agents\", as Google puts it (via TNW).",
+    "From your phone you can start a coding task, answer the agent's questions, review code changes, file edits and test results, and approve or reject commands before they run. The app pings you when an agent finishes or gets stuck."
+   ]
+  },
+  {
+   "heading": "How it works",
+   "points": [
+    "*Remote agents* run in isolated, Google-managed cloud environments, so the work keeps going with your laptop shut",
+    "*Or pair it* with the Antigravity desktop app or command-line tool on macOS, Windows or Linux over an encrypted connection",
+    "*Personal Google accounts* work on both Android and iPhone; eligible Workspace accounts work on Android now, with iPhone \"coming soon\""
+   ]
+  },
+  {
+   "heading": "Why it matters",
+   "paragraphs": [
+    "Coding with AI no longer needs you to sit at a desk. A side project, an app idea or a college assignment can keep moving on the bus, in class or late at night, and you only step in to check and approve. Remote agents had been limited to paying Google AI Pro and Ultra subscribers since November, and reportedly opened up to free users on 20 December."
+   ],
+   "quote": "Kick off remote agents with no laptop required",
+   "by": "Google Antigravity on X (via Android Headlines)"
+  },
+  {
+   "heading": "The catch",
+   "paragraphs": [
+    "The app isn't available in the European Economic Area, the UK or Switzerland. Gemini Enterprise accounts aren't eligible, and reports differ on whether iPhone users need a paid Google AI plan for remote agents. Google's older coding agent, Jules, shuts down on 31 December, so export your settings before then if you used it."
+   ]
+  },
+  {
+   "heading": "Also new",
+   "points": [
+    "*Claude Sonnet 5.6*: Anthropic's new model is now the default on the free plan at claude.ai, with gains in reading dense charts and documents, front-end work and 3D models. Opus 5.6 launched alongside it at the same price as Opus 5.5 (Anthropic, TechCrunch)",
+    "*Meta Muse Network*: Meta's Muse AI agent can now connect with the Muses of people you trust, so the agents can coordinate plans like a birthday dinner or school pickups. Messages between Muses travel over an encrypted channel, and it's coming to WhatsApp too (Meta Newsroom)"
+   ]
+  }
+ ],
+ "question": "Would you let an AI *code for you* while you sleep?",
+ "sources": [
+  {
+   "name": "TNW — Antigravity's mobile app arrives on Android and iOS, except in Europe (21 Dec 2026)",
+   "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe"
+  },
+  {
+   "name": "Digit — Google Antigravity is now available on Android and iOS as native app (22 Dec 2026)",
+   "url": "https://www.digit.in/news/general/google-antigravity-is-now-available-on-android-and-ios-as-native-app-features-availability-and-more-details.html"
+  },
+  {
+   "name": "Android Headlines — Google finally brings Antigravity to Android and iOS with new mobile apps (21 Dec 2026)",
+   "url": "https://www.androidheadlines.com/2026/12/google-antigravity-mobile-app-android-ios.html"
+  },
+  {
+   "name": "Daily CyberSecurity — Google launches Antigravity mobile app, opens free access (22 Dec 2026)",
+   "url": "https://securityonline.info/google-antigravity-mobile-app/"
+  },
+  {
+   "name": "Anthropic — Claude Opus 5.6 and Sonnet 5.6 (21 Dec 2026)",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "name": "TechCrunch — Anthropic releases new Sonnet and Opus models with enhanced 3D skills (21 Dec 2026)",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+  },
+  {
+   "name": "Meta Newsroom — Muse Network: connect your Muses and get more done together (21 Dec 2026)",
+   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+  }
+ ],
+ "captions": {
+  "instagram": "Google's AI can now write code while your laptop is switched off 🧑‍💻☁️\n\nGoogle just launched its Antigravity app on Android and iPhone: mission control for AI coding agents, right on your phone.\nHow it works: you give an agent a task, it works in Google's cloud and pings you when it's stuck or done. You check the changes and tap to approve.\nWhy it matters to you: your app idea or college project keeps moving on the bus, in class or late at night, without your laptop.\nThe catch: it isn't available in Europe or the UK, and some remote-agent features may still need a paid Google AI plan.\n\nAlso new:\n🤖 Claude Sonnet 5.6 is now the free default on claude.ai, better at charts, documents and 3D\n🎂 Meta's Muse Network lets your AI agent plan things like a birthday dinner with your friends' agents\n\nWould you let an AI code for you while you sleep? 👇 Send this to the friend who carries a laptop everywhere.\n\nSources: Google, TNW, Digit, Android Headlines, Daily CyberSecurity, Anthropic, TechCrunch, Meta\nVoiceover is AI-generated.\nFollow @aaj__tech for the tech that matters\n\n#tech #ai #technews #aajtech #google #coding #aiagents #developers",
+  "facebook": "Google's AI can now write code while your laptop is switched off 🧑‍💻☁️\n\nGoogle just launched its Antigravity app on Android and iPhone: mission control for AI coding agents, right on your phone.\nHow it works: you give an agent a task, it works in Google's cloud and pings you when it's stuck or done. You check the changes and tap to approve.\nWhy it matters to you: your app idea or college project keeps moving on the bus, in class or late at night, without your laptop.\nThe catch: it isn't available in Europe or the UK, and some remote-agent features may still need a paid Google AI plan.\n\nAlso new:\n🤖 Claude Sonnet 5.6 is now the free default on claude.ai, better at charts, documents and 3D\n🎂 Meta's Muse Network lets your AI agent plan things like a birthday dinner with your friends' agents\n\nWould you let an AI code for you while you sleep? 👇 Send this to the friend who carries a laptop everywhere.\n\nSources: Google, TNW, Digit, Android Headlines, Daily CyberSecurity, Anthropic, TechCrunch, Meta\nVoiceover is AI-generated.\nFollow Aaj Tech for the tech that matters\n\n#tech #ai #technews #aajtech #google #coding #aiagents #developers\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-22-launch-google-antigravity-ai-coders-phone.html",
+  "threads": "Google's AI can now write code while your laptop is switched off 🧑‍💻\n\nGoogle's new Antigravity app lets you run AI coding agents from your phone and approve their work with a tap. Plus: Claude Sonnet 5.6 goes free, and Meta's Muse agents plan together.\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-22-launch-google-antigravity-ai-coders-phone.html",
+  "linkedin": "Google's AI can now write code while your laptop is switched off.\n\nGoogle's new Antigravity app for Android and iPhone is mission control for AI coding agents: start a task, let it run in Google's cloud, review the changes and approve from your phone. Plus: Claude Sonnet 5.6 becomes the free default on claude.ai, and Meta's Muse Network lets AI agents coordinate plans.\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-22-launch-google-antigravity-ai-coders-phone.html\n\n#AI #SoftwareDevelopment #AIAgents"
+ }
+}

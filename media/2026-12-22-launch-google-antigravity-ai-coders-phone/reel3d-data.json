@@ -1,0 +1,451 @@
+{
+ "date": "22 Dec 2026",
+ "theme": "deep-space",
+ "end": 55.63,
+ "fps": 30,
+ "renderScale": 0.6667,
+ "headline": "Google's AI now codes while your *laptop is off*",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 4.0,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "Google, TNW, Digit, Android Headlines",
+   "type": "cloudforge",
+   "opts": {
+    "dropAt": 0.35,
+    "gap": 0.22,
+    "cloudY": 2.7
+   },
+   "chips": [
+    [
+     "Laptop off. Code keeps coming.",
+     1.4
+    ]
+   ]
+  },
+  {
+   "start": 4.0,
+   "end": 11.85,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "Google, TNW, Digit, Android Headlines",
+   "type": "phone",
+   "opts": {
+    "screen": {
+     "type": "agent",
+     "title": "Agents",
+     "sub": "Mission control on your phone",
+     "tasks": [
+      [
+       "Build login page",
+       "Running in the cloud",
+       "⚙️"
+      ],
+      [
+       "Fix failing test",
+       "Done · 12 files changed",
+       "✅"
+      ],
+      [
+       "Add dark mode",
+       "Waiting for your OK",
+       "⏳",
+       "wait"
+      ]
+     ],
+     "gap": 1.0,
+     "ask": "Start a new task…"
+    },
+    "tags": [
+     "Android",
+     "iPhone"
+    ],
+    "tagAt": [
+     1.0,
+     1.6
+    ],
+    "tagY": 3.05
+   },
+   "chips": [
+    [
+     "New app: Android + iPhone",
+     0.6
+    ],
+    [
+     "Control AI coding agents",
+     4.4
+    ]
+   ]
+  },
+  {
+   "start": 11.85,
+   "end": 17.35,
+   "label": "02 · HOW IT WORKS",
+   "src": "Google, TNW, Digit, Android Headlines",
+   "type": "conveyor",
+   "opts": {
+    "speed": 1.1,
+    "tag": "Runs in Google's cloud"
+   },
+   "chips": [
+    [
+     "You give a task",
+     0.2
+    ],
+    [
+     "Pings when stuck or done",
+     2.3
+    ]
+   ]
+  },
+  {
+   "start": 17.35,
+   "end": 20.1,
+   "label": "02 · HOW IT WORKS",
+   "src": "Google, TNW, Digit, Android Headlines",
+   "type": "approve",
+   "opts": {
+    "onAt": 1.3,
+    "text": "Approve"
+   },
+   "chips": [
+    [
+     "Check the changes",
+     0.3
+    ],
+    [
+     "Tap to approve",
+     1.4
+    ]
+   ]
+  },
+  {
+   "start": 20.1,
+   "end": 26.4,
+   "label": "03 · WHY IT MATTERS",
+   "src": "Google, TNW, Digit, Android Headlines",
+   "type": "timeline",
+   "opts": {
+    "items": [
+     {
+      "top": "ON THE BUS",
+      "emoji": "🚌",
+      "lines": [
+       "Agent",
+       "keeps going"
+      ]
+     },
+     {
+      "top": "IN CLASS",
+      "emoji": "🎓",
+      "lines": [
+       "Project",
+       "moves on"
+      ]
+     },
+     {
+      "top": "LATE NIGHT",
+      "emoji": "🌙",
+      "lines": [
+       "Laptop",
+       "shut"
+      ],
+      "hl": true
+     }
+    ]
+   },
+   "chips": [
+    [
+     "No laptop needed",
+     3.6
+    ]
+   ]
+  },
+  {
+   "start": 26.4,
+   "end": 34.1,
+   "label": "04 · THE CATCH",
+   "src": "Google, TNW, Digit, Android Headlines",
+   "type": "globe",
+   "opts": {
+    "lit": [
+     [
+      20.6,
+      78.9,
+      "Rest of the world",
+      0.38
+     ]
+    ],
+    "wait": [
+     [
+      50.5,
+      2.0,
+      "UK + Europe",
+      0.4
+     ],
+     [
+      46.9,
+      8.2,
+      ""
+     ],
+     [
+      52.5,
+      -1.5,
+      ""
+     ]
+    ],
+    "waitAt": 1.6,
+    "rotFrom": -85,
+    "rotTo": -160,
+    "camFrom": 9.0,
+    "camTo": 7.6
+   },
+   "chips": [
+    [
+     "Not in Europe or the UK",
+     1.8
+    ],
+    [
+     "Some features may need a paid plan",
+     4.0
+    ]
+   ]
+  },
+  {
+   "start": 34.1,
+   "end": 43.3,
+   "label": "05 · ALSO NEW",
+   "src": "Anthropic, TechCrunch",
+   "type": "counter",
+   "opts": {
+    "text": "5.6",
+    "size": 1.25
+   },
+   "chips": [
+    [
+     "Claude Sonnet 5.6",
+     0.3
+    ],
+    [
+     "Free default on claude.ai",
+     2.6
+    ]
+   ]
+  },
+  {
+   "start": 43.3,
+   "end": 49.0,
+   "label": "06 · ALSO NEW",
+   "src": "Meta Newsroom",
+   "type": "signal",
+   "opts": {
+    "srcShape": "orb",
+    "targets": [
+     {
+      "shape": "calendar",
+      "label": "Friend's agent",
+      "at": 0.8
+     },
+     {
+      "shape": "bowl",
+      "label": "Birthday dinner",
+      "at": 2.0
+     }
+    ],
+    "stagger": 0.35
+   },
+   "chips": [
+    [
+     "Meta's Muse Network",
+     0.3
+    ],
+    [
+     "AI agents team up",
+     2.6
+    ]
+   ]
+  },
+  {
+   "start": 49.0,
+   "end": 55.63,
+   "label": "07 · FOLLOW",
+   "src": "Aaj Tech",
+   "type": "outro",
+   "opts": {}
+  }
+ ],
+ "captions": [
+  [
+   0.32,
+   "Google's AI can now"
+  ],
+  [
+   1.22,
+   "write code while your"
+  ],
+  [
+   2.21,
+   "laptop is switched off."
+  ],
+  [
+   4.09,
+   "Google just launched its"
+  ],
+  [
+   5.3,
+   "Antigravity app on Android"
+  ],
+  [
+   6.61,
+   "and iPhone."
+  ],
+  [
+   8.01,
+   "It's mission control for"
+  ],
+  [
+   9.23,
+   "AI coding agents,"
+  ],
+  [
+   10.09,
+   "right on your phone."
+  ],
+  [
+   11.94,
+   "You give an agent"
+  ],
+  [
+   12.73,
+   "a task."
+  ],
+  [
+   13.79,
+   "It works in Google's"
+  ],
+  [
+   14.67,
+   "cloud, and pings you"
+  ],
+  [
+   15.55,
+   "when it's stuck or done."
+  ],
+  [
+   17.42,
+   "You check the changes,"
+  ],
+  [
+   18.49,
+   "and tap to approve."
+  ],
+  [
+   20.19,
+   "So your app idea"
+  ],
+  [
+   21.03,
+   "or college project keeps"
+  ],
+  [
+   22.29,
+   "moving on the bus,"
+  ],
+  [
+   23.23,
+   "in class,"
+  ],
+  [
+   23.7,
+   "or late at night,"
+  ],
+  [
+   24.59,
+   "without your laptop."
+  ],
+  [
+   26.51,
+   "The catch?"
+  ],
+  [
+   27.81,
+   "It doesn't work in"
+  ],
+  [
+   28.81,
+   "Europe or the UK,"
+  ],
+  [
+   29.76,
+   "and some cloud agent"
+  ],
+  [
+   30.88,
+   "features may still need"
+  ],
+  [
+   32.16,
+   "a paid Google AI plan."
+  ],
+  [
+   34.21,
+   "Two more launches worth knowing."
+  ],
+  [
+   36.34,
+   "Claude Sonnet 5.6 is"
+  ],
+  [
+   37.65,
+   "now the free default"
+  ],
+  [
+   38.95,
+   "on claude.ai,"
+  ],
+  [
+   39.8,
+   "and it's better at"
+  ],
+  [
+   40.98,
+   "charts, documents and 3D."
+  ],
+  [
+   43.48,
+   "And Meta's new Muse"
+  ],
+  [
+   44.5,
+   "Network lets your AI"
+  ],
+  [
+   45.56,
+   "agent plan a birthday"
+  ],
+  [
+   46.69,
+   "dinner with your friends' agents."
+  ],
+  [
+   49.21,
+   "Send this to the"
+  ],
+  [
+   49.98,
+   "friend who carries a"
+  ],
+  [
+   50.94,
+   "laptop everywhere."
+  ],
+  [
+   52.67,
+   "Follow Aaj Tech for"
+  ],
+  [
+   53.48,
+   "the tech that matters."
+  ]
+ ]
+}

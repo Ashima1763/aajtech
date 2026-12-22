@@ -1,0 +1,57 @@
+{
+ "voice_source": "Kokoro on Ashima's Mac (default voice and speed, file reel-2026-12-22)",
+ "theme": "deep-space",
+ "note": "Voice sped up 8% (atempo 1.08) in the cloud. Theme deep-space (pick-theme suggested neon-grid; deep-space chosen to fit an 'Antigravity'/cloud story and to stay clear of the last 3 reels' themes). Visuals rendered with tools/reel3d (Three.js); new scene type cloudforge (closed laptop sleeps while a cloud with the AI orb drops code blocks that stack into an app). One screen scene only (phone 'mission control'). Music at mix.py default 0.32.",
+ "shots": [
+  "Hook: a closed laptop sleeps (Zs rising) while a glowing cloud with the AI orb inside drops code blocks that stack into an app tower",
+  "Launch: one phone shows a 'mission control' list of agent tasks (running, done, waiting) — the only screen scene",
+  "How: task cards ride a conveyor through the cloud and a press stamps each one done",
+  "How: a big toggle flips on and a checkmark pops — tap to approve",
+  "Why: the camera flies down a corridor past monoliths: on the bus, in class, late night",
+  "Catch: a globe turns; Europe and the UK stay grey, the rest of the world lights up",
+  "Also new: a big matte 3D '5.6' for Claude Sonnet 5.6",
+  "Also new: the AI orb sends plans to a friend's agent and a birthday dinner",
+  "Follow: the aaj. logo turns"
+ ],
+ "lines": [
+  "Google's AI can now write code while your laptop is switched off.",
+  "Google just launched its Antigravity app on Android and iPhone. It's mission control for AI coding agents, right on your phone.",
+  "You give an agent a task. It works in Google's cloud, and pings you when it's stuck or done. You check the changes, and tap to approve.",
+  "So your app idea or college project keeps moving on the bus, in class, or late at night, without your laptop.",
+  "The catch? It doesn't work in Europe or the UK, and some cloud agent features may still need a paid Google A I plan.",
+  "Two more launches worth knowing.",
+  "Claude Sonnet five point six is now the free default on claude dot A I, and it's better at charts, documents and three D.",
+  "And Meta's new Muse Network lets your A I agent plan a birthday dinner with your friends' agents.",
+  "Send this to the friend who carries a laptop everywhere. Follow Aaj Tech for the tech that matters."
+ ],
+ "sources": [
+  {
+   "name": "TNW — Antigravity's mobile app arrives on Android and iOS, except in Europe (21 Dec 2026)",
+   "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe"
+  },
+  {
+   "name": "Digit — Google Antigravity is now available on Android and iOS as native app (22 Dec 2026)",
+   "url": "https://www.digit.in/news/general/google-antigravity-is-now-available-on-android-and-ios-as-native-app-features-availability-and-more-details.html"
+  },
+  {
+   "name": "Android Headlines — Google finally brings Antigravity to Android and iOS with new mobile apps (21 Dec 2026)",
+   "url": "https://www.androidheadlines.com/2026/12/google-antigravity-mobile-app-android-ios.html"
+  },
+  {
+   "name": "Daily CyberSecurity — Google launches Antigravity mobile app, opens free access (22 Dec 2026)",
+   "url": "https://securityonline.info/google-antigravity-mobile-app/"
+  },
+  {
+   "name": "Anthropic — Claude Opus 5.6 and Sonnet 5.6 (21 Dec 2026)",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "name": "TechCrunch — Anthropic releases new Sonnet and Opus models with enhanced 3D skills (21 Dec 2026)",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+  },
+  {
+   "name": "Meta Newsroom — Muse Network: connect your Muses and get more done together (21 Dec 2026)",
+   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+  }
+ ]
+}

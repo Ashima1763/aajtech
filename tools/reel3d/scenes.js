@@ -1281,6 +1281,65 @@ const BUILDERS = {
     };
   },
 
+  // cloudforge (22 Dec 2026, Google Antigravity reel): a closed laptop sleeps (pulsing LED, rising Zs) while a glowing cloud with the
+  // AI orb inside drops code blocks that stack into an app tower beside it. opts {dropAt, gap, cols, rows, codeText, cloudY}
+  cloudforge(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(42);
+    // closed laptop (generic, no logo)
+    const lap = new THREE.Group(); lap.position.set(-0.72, 0, -0.05); lap.rotation.y = 0.5; lap.scale.setScalar(1.2); scene.add(lap);
+    const shell = glossy(0x9a9aac, { metal: 0.85, rough: 0.28 });
+    const base = new THREE.Mesh(new RoundedBoxGeometry(1.25, 0.07, 0.85, 3, 0.03), shell); base.position.y = 0.035; lap.add(base);
+    const lid = new THREE.Mesh(new RoundedBoxGeometry(1.25, 0.05, 0.85, 3, 0.025), shell); lid.position.y = 0.095; lap.add(lid);
+    const led = new THREE.Mesh(new THREE.SphereGeometry(0.018, 12, 8), glow(YEL, 2)); led.position.set(0, 0.04, 0.43); lap.add(led);
+    const zTex = canvasTex(96, 96, (x, w, h) => { x.fillStyle = '#ffffff'; x.font = FONT(900, 80); x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('z', w / 2, h / 2 + 4); });
+    const zs = [0, 1, 2].map(() => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: zTex, color: new THREE.Color(0.8, 0.85, 1), transparent: true, depthWrite: false, toneMapped: false })); scene.add(s); return s; });
+    // cloud with the AI orb inside
+    const cloud = new THREE.Group(); cloud.position.set(0.15, o.cloudY ?? 3.25, -0.4); scene.add(cloud);
+    const puffMat = new THREE.MeshPhysicalMaterial({ color: new THREE.Color(SAF).lerp(new THREE.Color(0xffffff), 0.55), transparent: true, opacity: 0.28, roughness: 0.4, metalness: 0, clearcoat: 1, depthWrite: false, emissive: new THREE.Color(SAF).multiplyScalar(0.18) });
+    [[0, 0, 0, 0.62], [-0.62, -0.12, 0.05, 0.45], [0.62, -0.1, 0, 0.48], [-0.3, 0.3, -0.1, 0.42], [0.32, 0.28, -0.05, 0.44], [0, -0.25, 0.25, 0.4]].forEach(([x, y, z, r]) => { const m = new THREE.Mesh(new THREE.SphereGeometry(r, 32, 24), puffMat); m.position.set(x, y, z); cloud.add(m); });
+    const orb = makeOrb(0.2); cloud.add(orb);
+    const code = new TextGeometry(o.codeText || '</>', { font: kit.font, size: 0.34, depth: 0.1, curveSegments: 6, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.012, bevelSegments: 2 }); code.center();
+    const codeM = new THREE.Mesh(code, numMats()); codeM.position.set(0, 0.95, 0); cloud.add(codeM);
+    // code blocks fall from the cloud and stack into a tower
+    const lineTex = (k) => canvasTex(128, 128, (x, w, h) => { x.fillStyle = '#12122a'; x.fillRect(0, 0, w, h); const r = rng(k + 5); for (let i = 0; i < 6; i++) { x.fillStyle = r() < 0.35 ? TH.a1 : (r() < 0.5 ? TH.a2 : '#8a8aa8'); x.fillRect(14 + (i % 3) * 8, 16 + i * 17, 30 + r() * 60, 8); } });
+    const texs = [0, 1, 2, 3].map(lineTex);
+    const cols = o.cols ?? 3, rows = o.rows ?? 4, S = 0.34, gap = o.gap ?? 0.16, dropAt = o.dropAt ?? 0.5;
+    const tower = new THREE.Group(); tower.position.set(0.55, 0, -0.15); tower.rotation.y = -0.35; scene.add(tower);
+    const blocks = [];
+    for (let rI = 0; rI < rows; rI++) for (let c = 0; c < cols; c++) {
+      const i = blocks.length, tx = texs[i % 4];
+      const mats = [0, 1, 2, 3, 4, 5].map((f) => (f === 4 || f === 0 ? new THREE.MeshStandardMaterial({ map: tx, roughness: 0.4, metalness: 0.1, emissive: new THREE.Color(SAF).multiplyScalar(0.08) }) : glossy(0x1d1d38, { metal: 0.5 })));
+      const b = new THREE.Mesh(new RoundedBoxGeometry(S, S, S, 3, 0.04), mats);
+      const end = new THREE.Vector3((c - (cols - 1) / 2) * (S + 0.02), S / 2 + rI * (S + 0.02), 0);
+      tower.add(b); blocks.push({ b, end, at: dropAt + i * gap, spin: (i % 2 ? 1 : -1) * 2.2 });
+    }
+    const top = new THREE.Mesh(new THREE.TorusGeometry(0.42, 0.018, 8, 80), glow(YEL, 2.2)); top.rotation.x = Math.PI / 2; tower.add(top);
+    const cloudLocal = new THREE.Vector3();
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt); orb.userData.tick(lt);
+        cloud.position.y = (o.cloudY ?? 3.25) + Math.sin(lt * 1.1) * 0.06; cloud.rotation.y = Math.sin(lt * 0.5) * 0.15;
+        codeM.rotation.y = Math.sin(lt * 1.4) * 0.5; codeM.position.y = 0.95 + Math.sin(lt * 2) * 0.04;
+        led.scale.setScalar(0.6 + 0.6 * (0.5 + 0.5 * Math.sin(lt * 2.4)));
+        zs.forEach((s, i) => { const k = (lt * 0.45 + i / 3) % 1; s.position.set(-0.6 + k * 0.35, 0.4 + k * 0.9, -0.05); s.scale.setScalar(0.12 + k * 0.14); s.material.opacity = Math.sin(k * Math.PI) * 0.9; });
+        tower.worldToLocal(cloudLocal.copy(cloud.position));
+        let landed = 0;
+        blocks.forEach((B) => {
+          const a = clamp((lt - B.at) / 0.55); B.b.visible = a > 0;
+          const e = a < 1 ? a * a : 1; // fall with gravity
+          B.b.position.lerpVectors(cloudLocal, B.end, e); if (a < 1) B.b.position.x += Math.sin(a * Math.PI) * 0.15 * Math.sign(B.spin);
+          B.b.rotation.set(0, (1 - e) * B.spin, (1 - e) * B.spin * 0.5);
+          const sq = a >= 1 ? 1 + 0.12 * Math.exp(-(lt - B.at - 0.55) * 10) * Math.sin((lt - B.at - 0.55) * 30) : 1; B.b.scale.set(1, sq, 1);
+          if (a >= 1) landed++;
+        });
+        const hgt = Math.ceil(landed / cols) * (S + 0.02); top.position.y = hgt + 0.08; top.visible = landed > 0; top.scale.setScalar(1 + Math.sin(lt * 3) * 0.05);
+        const p = ease(lt / dur), ang = lerp(-0.35, 0.25, p);
+        camera.position.set(Math.sin(ang) * lerp(6.8, 5.9, p), lerp(1.2, 2.1, p), Math.cos(ang) * lerp(6.8, 5.9, p)); camera.lookAt(0, lerp(1.35, 1.6, p), 0);
+      },
+    };
+  },
+
   outro(o, kit) {
     const scene = new THREE.Scene(), env = environment(scene, kit, { key: 0.9, envI: 0.12, rim: 30, ...o.env }), camera = cam(38);
     const grp = new THREE.Group(); grp.position.y = 1.7; scene.add(grp);
