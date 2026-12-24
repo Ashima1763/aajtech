@@ -1,0 +1,470 @@
+{
+ "date": "24 Dec 2026",
+ "theme": "sunset",
+ "end": 60.31,
+ "fps": 30,
+ "renderScale": 0.6667,
+ "headline": "Snap your grocery list and Google's AI *fills your cart*",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 4.33,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "Google India blog, The Mobile Indian, Emergent",
+   "type": "listcart",
+   "opts": {
+    "items": [
+     "Milk",
+     "Atta",
+     "Paneer",
+     "Chips",
+     "Cake"
+    ],
+    "title": "To buy",
+    "scanAt": 0.3,
+    "gap": 0.48,
+    "flyAt": 0.55
+   }
+  },
+  {
+   "start": 4.33,
+   "end": 15.03,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "Google India blog, The Mobile Indian, Emergent",
+   "type": "signal",
+   "opts": {
+    "srcShape": "orb",
+    "stagger": 0.32,
+    "labelScale": 0.003,
+    "targets": [
+     {
+      "shape": "shop",
+      "label": "bigbasket",
+      "at": 6.3
+     },
+     {
+      "shape": "bowl",
+      "label": "Swiggy Instamart",
+      "at": 7.1
+     },
+     {
+      "shape": "box",
+      "label": "Zepto",
+      "at": 8.0
+     },
+     {
+      "shape": "calendar",
+      "label": "Urban Company",
+      "at": 8.7
+     }
+    ]
+   },
+   "chips": [
+    [
+     "AI Mode in Search",
+     0.9
+    ],
+    [
+     "Gemini app",
+     2.6
+    ],
+    [
+     "8 apps, India",
+     5.7
+    ]
+   ]
+  },
+  {
+   "start": 15.03,
+   "end": 20.59,
+   "label": "02 · HOW IT WORKS",
+   "src": "Google India blog, The Mobile Indian, Emergent",
+   "type": "counter",
+   "opts": {
+    "text": "@",
+    "size": 1.6
+   },
+   "chips": [
+    [
+     "Type @",
+     0.2
+    ],
+    [
+     "Pick bigbasket",
+     1.4
+    ],
+    [
+     "“Add everything I need”",
+     2.8
+    ]
+   ]
+  },
+  {
+   "start": 20.59,
+   "end": 27.01,
+   "label": "02 · HOW IT WORKS",
+   "src": "Google India blog, The Mobile Indian, Emergent",
+   "type": "listcart",
+   "opts": {
+    "items": [
+     "Atta",
+     "Milk",
+     "Paneer",
+     "Sweets"
+    ],
+    "title": "Party list",
+    "photo": true,
+    "scanAt": 0.5,
+    "gap": 0.55,
+    "flyAt": 0.8,
+    "cartLabel": "Live ₹ prices"
+   },
+   "chips": [
+    [
+     "Photo of your list",
+     0.4
+    ],
+    [
+     "or a YouTube recipe link",
+     1.6
+    ]
+   ]
+  },
+  {
+   "start": 27.01,
+   "end": 33.07,
+   "label": "03 · WHY IT MATTERS",
+   "src": "Google India blog, The Mobile Indian, Emergent",
+   "type": "timeline",
+   "opts": {
+    "items": [
+     {
+      "top": "GROCERIES",
+      "emoji": "🛒",
+      "lines": [
+       "Cart built"
+      ]
+     },
+     {
+      "top": "PLAYLIST",
+      "emoji": "🎵",
+      "lines": [
+       "YouTube Music"
+      ]
+     },
+     {
+      "top": "INVITES",
+      "emoji": "💌",
+      "lines": [
+       "Canva, Adobe"
+      ]
+     },
+     {
+      "top": "ONE CHAT",
+      "emoji": "💬",
+      "lines": [
+       "No app",
+       "hopping"
+      ],
+      "hl": true
+     }
+    ]
+   }
+  },
+  {
+   "start": 33.07,
+   "end": 38.76,
+   "label": "04 · THE CATCH",
+   "src": "Google India blog, The Mobile Indian, Emergent",
+   "type": "bank",
+   "opts": {
+    "noAt": 2.0
+   },
+   "chips": [
+    [
+     "English only for now",
+     1.2
+    ],
+    [
+     "You pay in the partner's app",
+     2.6
+    ]
+   ]
+  },
+  {
+   "start": 38.76,
+   "end": 46.48,
+   "label": "05 · ALSO NEW",
+   "src": "OpenAI Help Center, Pasquale Pillitteri",
+   "type": "langs",
+   "opts": {
+    "chips": [
+     "🌧️ Rain",
+     "⚡ Thunder",
+     "🎵 Music",
+     "💥 Effects"
+    ],
+    "chipAt": [
+     2.4,
+     3.0,
+     3.6,
+     4.2
+    ],
+    "center": "ChatGPT",
+    "centerAt": 1.6
+   },
+   "chips": [
+    [
+     "Paid plans · web & desktop",
+     5.6
+    ]
+   ]
+  },
+  {
+   "start": 46.48,
+   "end": 53.89,
+   "label": "06 · ALSO NEW",
+   "src": "NewsBytes, ITVoice",
+   "type": "counter",
+   "opts": {
+    "from": 0,
+    "to": 2180,
+    "suffix": "+",
+    "countDur": 3.0,
+    "size": 0.52
+   },
+   "chips": [
+    [
+     "Gov.in AppStore",
+     0.8
+    ],
+    [
+     "Govt apps in one place",
+     2.4
+    ],
+    [
+     "DigiLocker · BHIM",
+     4.0
+    ]
+   ]
+  },
+  {
+   "start": 53.89,
+   "end": 60.31,
+   "label": "07 · FOLLOW",
+   "src": "Aaj Tech",
+   "type": "outro",
+   "opts": {}
+  }
+ ],
+ "captions": [
+  [
+   0.29,
+   "Snap your"
+  ],
+  [
+   0.72,
+   "handwritten grocery list,"
+  ],
+  [
+   1.93,
+   "and Google's AI"
+  ],
+  [
+   2.66,
+   "fills your cart."
+  ],
+  [
+   4.33,
+   "Google just launched Connected"
+  ],
+  [
+   6.02,
+   "Apps in India,"
+  ],
+  [
+   6.81,
+   "inside AI Mode"
+  ],
+  [
+   7.6,
+   "in Search and"
+  ],
+  [
+   8.33,
+   "the Gemini app."
+  ],
+  [
+   9.97,
+   "It works"
+  ],
+  [
+   10.4,
+   "with eight apps,"
+  ],
+  [
+   11.25,
+   "like bigbasket,"
+  ],
+  [
+   12.04,
+   "Swiggy Instamart,"
+  ],
+  [
+   12.95,
+   "Zepto and Urban Company."
+  ],
+  [
+   15.03,
+   "Type @,"
+  ],
+  [
+   15.42,
+   "pick bigbasket,"
+  ],
+  [
+   16.25,
+   "and say: friends are"
+  ],
+  [
+   17.36,
+   "coming for Christmas,"
+  ],
+  [
+   18.52,
+   "add everything I need."
+  ],
+  [
+   20.59,
+   "Or upload a photo"
+  ],
+  [
+   21.47,
+   "of your list,"
+  ],
+  [
+   22.15,
+   "or a"
+  ],
+  [
+   22.36,
+   "YouTube recipe link."
+  ],
+  [
+   24.21,
+   "It builds the cart"
+  ],
+  [
+   25.11,
+   "with live rupee prices."
+  ],
+  [
+   27.01,
+   "So no more"
+  ],
+  [
+   27.5,
+   "jumping between apps."
+  ],
+  [
+   29.27,
+   "Plan the groceries,"
+  ],
+  [
+   30.18,
+   "the playlist and the"
+  ],
+  [
+   31.15,
+   "invites in one chat."
+  ],
+  [
+   33.07,
+   "The catch?"
+  ],
+  [
+   34.36,
+   "It's English"
+  ],
+  [
+   34.93,
+   "only for now,"
+  ],
+  [
+   35.55,
+   "and you still check"
+  ],
+  [
+   36.45,
+   "out and pay"
+  ],
+  [
+   36.97,
+   "in the partner's app."
+  ],
+  [
+   38.76,
+   "Two more"
+  ],
+  [
+   39.1,
+   "launches worth knowing."
+  ],
+  [
+   40.92,
+   "ChatGPT can now make"
+  ],
+  [
+   42.05,
+   "sound effects and background"
+  ],
+  [
+   43.64,
+   "music for your videos,"
+  ],
+  [
+   44.89,
+   "on paid plans."
+  ],
+  [
+   46.48,
+   "And India's new"
+  ],
+  [
+   47.51,
+   "Gov.in AppStore puts"
+  ],
+  [
+   48.89,
+   "2,000+ government apps,"
+  ],
+  [
+   50.48,
+   "like DigiLocker and BHIM,"
+  ],
+  [
+   52.2,
+   "in one place."
+  ],
+  [
+   53.89,
+   "Send this to the"
+  ],
+  [
+   54.61,
+   "friend who always"
+  ],
+  [
+   55.37,
+   "forgets the shopping list."
+  ],
+  [
+   57.36,
+   "Follow Aaj Tech for"
+  ],
+  [
+   58.17,
+   "the tech that matters."
+  ]
+ ]
+}

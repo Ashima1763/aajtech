@@ -1,0 +1,64 @@
+{
+ "voice_source": "Kokoro on Ashima's Mac (default voice and speed, file reel-2026-12-24-2)",
+ "theme": "sunset",
+ "note": "Voice sped up 8% (atempo 1.08) in the cloud. Theme sunset (pick-theme suggested neon-grid, which has never been used; sunset chosen instead because the 7:30 PM explainer run was working at the same time and was likely to take neon-grid; neither was used by the last 3 reels). Visuals rendered with tools/reel3d (Three.js); new scene type listcart (a handwritten list is scanned line by line and each grocery flies into a glowing cart). One screen-type scene only (langs mic for ChatGPT sound). Music at mix.py default 0.32. Run fired ~20 h late (scheduled 23 Dec 18:25 IST, fired 24 Dec 14:16 IST); first hero pick (Tesla Cybercab) was dropped because the 23 Dec midnight post had already covered it.",
+ "shots": [
+  "Hook: a handwritten grocery list is scanned line by line; milk, atta, paneer, chips and cake fly off the paper into a glowing cart",
+  "Launch: the AI orb sends signals to four service shapes labelled bigbasket, Swiggy Instamart, Zepto, Urban Company",
+  "How: a giant matte 3D @ sign turns (type @, pick bigbasket)",
+  "How: a photo of a party list is scanned and the cart fills; 'Live ₹ prices' pops up",
+  "Why: the camera flies past monoliths: groceries, playlist, invites, one chat",
+  "Catch: a bank with a padlock and a red 'no' sign — you pay in the partner's app, English only",
+  "Also new: a studio mic with sound rings; Rain, Thunder, Music, Effects chips pop in around 'ChatGPT'",
+  "Also new: big matte 3D '2,180+' counts up for the Gov.in AppStore",
+  "Follow: the aaj. logo turns"
+ ],
+ "lines": [
+  "Snap your handwritten grocery list, and Google's AI fills your cart.",
+  "Google just launched Connected Apps in India, inside AI Mode in Search and the Gemini app. It works with eight apps, like bigbasket, Swiggy Instamart, Zepto and Urban Company.",
+  "Type the at sign, pick bigbasket, and say: friends are coming for Christmas, add everything I need. Or upload a photo of your list, or a YouTube recipe link. It builds the cart with live rupee prices.",
+  "So no more jumping between apps. Plan the groceries, the playlist and the invites in one chat.",
+  "The catch? It's English only for now, and you still check out and pay in the partner's app.",
+  "Two more launches worth knowing.",
+  "ChatGPT can now make sound effects and background music for your videos, on paid plans.",
+  "And India's new Gov dot in AppStore puts over two thousand government apps, like DigiLocker and BHIM, in one place.",
+  "Send this to the friend who always forgets the shopping list. Follow Aaj Tech for the tech that matters."
+ ],
+ "sources": [
+  {
+   "name": "Google India blog — Bringing Connected Apps to AI Mode in Search and the Gemini app in India (22 Dec 2026)",
+   "url": "https://blog.google/intl/en-in/products/bringing-connected-apps-to-ai-mode-in-search-and-the-gemini-app-in-india/"
+  },
+  {
+   "name": "The Mobile Indian — Google launches Connected Apps in AI Mode in Search and Gemini app in India (22 Dec 2026)",
+   "url": "https://themobileindian.com/news/google-launches-connected-apps-in-ai-mode-in-search-and-gemini-app-in-india"
+  },
+  {
+   "name": "Emergent — Google adds Connected Apps to AI Mode and Gemini in India (23 Dec 2026)",
+   "url": "https://emergent.sh/news/google-connected-apps-ai-mode-gemini-india"
+  },
+  {
+   "name": "OpenAI Help Center — Generating sound in ChatGPT and Codex (Dec 2026)",
+   "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+  },
+  {
+   "name": "Pasquale Pillitteri — ChatGPT and Codex now generate sounds, effects and music (24 Dec 2026)",
+   "url": "https://pasqualepillitteri.it/en/news/45988/chatgpt-codex-sound-effects-music"
+  },
+  {
+   "name": "NewsBytes — India launches Gov.in AppStore for 2,180 official government apps (22 Dec 2026)",
+   "url": "https://www.newsbytesapp.com/news/science/india-launches-govin-appstore-for-2180-official-government-apps/tldr"
+  },
+  {
+   "name": "ITVoice — India launches Gov.in AppStore, bringing more than 2,180 government apps under one roof (23 Dec 2026)",
+   "url": "https://www.itvoice.in/india-launches-gov-in-appstore-bringing-more-than-2180-government-apps-under-one-roof"
+  }
+ ],
+ "share_scores": {
+  "Google Connected Apps India (hero)": "wow 4, India 18-35 relevance 5, usefulness 5 = 14",
+  "ChatGPT sound effects": "4+3+3 = 10",
+  "Gov.in AppStore": "2+5+4 = 11",
+  "Devin on iPhone (not used)": "3+3+3 = 9",
+  "Tesla Cybercab first private delivery (dropped: already covered 23 Dec)": "5+3+2 = 10"
+ }
+}

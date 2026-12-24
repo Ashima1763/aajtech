@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-24",
+ "time": "16:00",
+ "slot": "7pm",
+ "type": "reel",
+ "format": "launch",
+ "embed_reel": true,
+ "category": "AI News",
+ "emoji": "🛒",
+ "headline": "Snap your grocery list and Google's AI *fills your cart*",
+ "sub": "Google's Connected Apps land in India inside AI Mode and the Gemini app. Plus: ChatGPT makes sound effects, and the Gov.in AppStore.",
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Google is rolling out Connected Apps in India across AI Mode in Google Search and the Gemini app on Android and iOS, starting in English, the company announced on 22 December. It lets Google's AI work with eight services: bigbasket, Swiggy Instamart and Zepto for quick delivery, Urban Company for home services, Canva and Adobe for design, YouTube Music, and Calm (in AI Mode now, coming soon to Gemini)."
+   ]
+  },
+  {
+   "heading": "How it works",
+   "points": [
+    "*Type @* in AI Mode and pick a service, or name it in your prompt. Google's own example: \"@bigbasket Friends are coming for Christmas! Add everything I'll need.\"",
+    "*Upload a photo* of a handwritten list or drop in a YouTube recipe link, and the delivery cart is built with live local rupee prices",
+    "*Keep chatting* to edit it, like \"Remove atta and milk - I already have those at home, and add garam masala\", then tap Checkout"
+   ]
+  },
+  {
+   "heading": "Why it matters",
+   "paragraphs": [
+    "Planning a party usually means five apps. Here the groceries, a YouTube Music playlist, Canva invites and a cleaner from Urban Company can all start in one chat. Linking is opt-in, and you can disconnect apps any time in your Google Account settings."
+   ],
+   "quote": "Instead of constantly switching between different apps, you can now delegate your everyday to-dos all in one place.",
+   "by": "Google India Team, Google India blog"
+  },
+  {
+   "heading": "The catch",
+   "paragraphs": [
+    "It's English only for now. The AI builds the cart but doesn't pay for it: Checkout opens the partner's app or website, where you review items, prices and delivery and pay the partner directly. The first time, you also have to link your account with each service."
+   ]
+  },
+  {
+   "heading": "Also new",
+   "points": [
+    "*ChatGPT sound*: ChatGPT and Codex can now generate sound effects, ambience, instrumental music and speech for videos, games and animations, on all paid plans on web and desktop. No songs with lyrics and no voice cloning (OpenAI Help Center)",
+    "*Gov.in AppStore*: the IT ministry's revamped store puts 2,180+ verified government apps, like DigiLocker and BHIM, in one place. It isn't on Google Play; you install it from apps.gov.in (NewsBytes, ITVoice)"
+   ]
+  }
+ ],
+ "question": "Would you let *AI* fill your grocery cart?",
+ "sources": [
+  {
+   "name": "Google India blog — Bringing Connected Apps to AI Mode in Search and the Gemini app in India (22 Dec 2026)",
+   "url": "https://blog.google/intl/en-in/products/bringing-connected-apps-to-ai-mode-in-search-and-the-gemini-app-in-india/"
+  },
+  {
+   "name": "The Mobile Indian — Google launches Connected Apps in AI Mode in Search and Gemini app in India (22 Dec 2026)",
+   "url": "https://themobileindian.com/news/google-launches-connected-apps-in-ai-mode-in-search-and-gemini-app-in-india"
+  },
+  {
+   "name": "Emergent — Google adds Connected Apps to AI Mode and Gemini in India (23 Dec 2026)",
+   "url": "https://emergent.sh/news/google-connected-apps-ai-mode-gemini-india"
+  },
+  {
+   "name": "OpenAI Help Center — Generating sound in ChatGPT and Codex (Dec 2026)",
+   "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+  },
+  {
+   "name": "Pasquale Pillitteri — ChatGPT and Codex now generate sounds, effects and music (24 Dec 2026)",
+   "url": "https://pasqualepillitteri.it/en/news/45988/chatgpt-codex-sound-effects-music"
+  },
+  {
+   "name": "NewsBytes — India launches Gov.in AppStore for 2,180 official government apps (22 Dec 2026)",
+   "url": "https://www.newsbytesapp.com/news/science/india-launches-govin-appstore-for-2180-official-government-apps/tldr"
+  },
+  {
+   "name": "ITVoice — India launches Gov.in AppStore, bringing more than 2,180 government apps under one roof (23 Dec 2026)",
+   "url": "https://www.itvoice.in/india-launches-gov-in-appstore-bringing-more-than-2180-government-apps-under-one-roof"
+  }
+ ],
+ "captions": {
+  "instagram": "Snap your handwritten grocery list, and Google's AI fills your cart 🛒\n\nGoogle just launched Connected Apps in India, inside AI Mode in Search and the Gemini app, starting with 8 apps like bigbasket, Swiggy Instamart, Zepto and Urban Company.\nHow it works: type @, pick bigbasket and say \"Friends are coming for Christmas! Add everything I'll need.\" Or upload a photo of your list or drop a YouTube recipe link, and it builds the cart with live rupee prices.\nWhy it matters to you: no more hopping between apps. Plan the groceries, the playlist (YouTube Music) and the invites (Canva, Adobe) in one chat.\nThe catch: it's English only for now, and you still check out and pay in the partner's app.\n\nAlso new:\n🔊 ChatGPT can now make sound effects and background music for your videos (paid plans, web and desktop)\n🇮🇳 India's Gov.in AppStore puts 2,180+ government apps, like DigiLocker and BHIM, in one place\n\nWould you let AI do your grocery list? 👇 Send this to the friend who always forgets the shopping list.\n\nSources: Google India blog, The Mobile Indian, Emergent, OpenAI Help Center, NewsBytes, ITVoice\nVoiceover is AI-generated.\nFollow @aaj__tech for the tech that matters\n\n#tech #ai #technews #aajtech #google #gemini #grocery #india",
+  "facebook": "Snap your handwritten grocery list, and Google's AI fills your cart 🛒\n\nGoogle just launched Connected Apps in India, inside AI Mode in Search and the Gemini app, starting with 8 apps like bigbasket, Swiggy Instamart, Zepto and Urban Company.\nHow it works: type @, pick bigbasket and say \"Friends are coming for Christmas! Add everything I'll need.\" Or upload a photo of your list or drop a YouTube recipe link, and it builds the cart with live rupee prices.\nWhy it matters to you: no more hopping between apps. Plan the groceries, the playlist (YouTube Music) and the invites (Canva, Adobe) in one chat.\nThe catch: it's English only for now, and you still check out and pay in the partner's app.\n\nAlso new:\n🔊 ChatGPT can now make sound effects and background music for your videos (paid plans, web and desktop)\n🇮🇳 India's Gov.in AppStore puts 2,180+ government apps, like DigiLocker and BHIM, in one place\n\nWould you let AI do your grocery list? 👇 Send this to the friend who always forgets the shopping list.\n\nSources: Google India blog, The Mobile Indian, Emergent, OpenAI Help Center, NewsBytes, ITVoice\nVoiceover is AI-generated.\nFollow Aaj Tech for the tech that matters\n\n#tech #ai #technews #aajtech #google #gemini #grocery #india\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-24-launch-google-ai-fills-your-grocery-cart.html",
+  "threads": "Snap your handwritten grocery list, and Google's AI fills your cart 🛒\n\nGoogle's Connected Apps are live in India: tag bigbasket, Instamart or Zepto in AI Mode or Gemini and it builds your cart. Plus: ChatGPT makes sound effects, and India's Gov.in AppStore.\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-24-launch-google-ai-fills-your-grocery-cart.html",
+  "linkedin": "Snap your handwritten grocery list, and Google's AI fills your cart.\n\nGoogle has launched Connected Apps in India across AI Mode in Search and the Gemini app, starting with 8 partners including bigbasket, Swiggy Instamart, Zepto, Urban Company, Canva and Adobe. The AI builds the cart with live rupee pricing; checkout still happens in the partner's app. Plus: ChatGPT now generates sound effects and music, and MeitY's Gov.in AppStore brings 2,180+ government apps together.\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-24-launch-google-ai-fills-your-grocery-cart.html\n\n#AI #AgenticCommerce #India"
+ }
+}

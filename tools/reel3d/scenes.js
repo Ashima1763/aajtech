@@ -688,7 +688,7 @@ const BUILDERS = {
       const v = ll(m[0], m[1]); const dot = new THREE.Mesh(new THREE.SphereGeometry(0.05, 16, 12), glow(SAF, 1.6)); dot.position.copy(v); G.add(dot);
       const ring = new THREE.Mesh(new THREE.RingGeometry(0.09, 0.12, 40), new THREE.MeshBasicMaterial({ color: new THREE.Color(YEL).multiplyScalar(1.1), transparent: true, side: THREE.DoubleSide, toneMapped: false }));
       ring.position.copy(v.clone().multiplyScalar(1.01)); ring.lookAt(v.clone().multiplyScalar(2)); G.add(ring);
-      const lb = label(m[2], { size: 40, dot: TH.a1, scale: 0.0027 }); lb.position.copy(ll(m[0], m[1], R + (m[3] ?? 0.38))); G.add(lb);
+      const lb = label(m[2] || ' ', { size: 40, dot: TH.a1, scale: 0.0027 }); lb.position.copy(ll(m[0], m[1], R + (m[3] ?? 0.38))); if (!m[2]) lb.scale.set(0, 0, 0); G.add(lb); // empty label = dot only (for cities close together)
       marks.push({ dot, ring, lb, at: 0.4 + i * 0.45, kind: 'lit' });
     });
     for (let i = 0; i + 1 < (o.lit || []).length; i++) {
@@ -1336,6 +1336,81 @@ const BUILDERS = {
         const hgt = Math.ceil(landed / cols) * (S + 0.02); top.position.y = hgt + 0.08; top.visible = landed > 0; top.scale.setScalar(1 + Math.sin(lt * 3) * 0.05);
         const p = ease(lt / dur), ang = lerp(-0.35, 0.25, p);
         camera.position.set(Math.sin(ang) * lerp(6.8, 5.9, p), lerp(1.2, 2.1, p), Math.cos(ang) * lerp(6.8, 5.9, p)); camera.lookAt(0, lerp(1.35, 1.6, p), 0);
+      },
+    };
+  },
+
+  // listcart (24 Dec 2026, Google Connected Apps reel): a handwritten grocery list (or a photo of one) floats on the left; a scan beam
+  // reads it line by line, each line ticks and its grocery item flies in an arc into a glowing shopping cart on the right.
+  // opts {items:[...list lines], scanAt, flyAt, gap, photo:true (white photo frame, tilted), cartLabel:'…', title:'…'}
+  listcart(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const lines = o.items || ['Milk', 'Atta', 'Paneer', 'Chips', 'Cake'];
+    const paperW = 1.08, paperH = 1.48, paper = new THREE.Group(); paper.position.set(-0.6, 1.75, 0.15); paper.rotation.set(0, 0.32, o.photo ? 0.07 : -0.04); scene.add(paper);
+    let ticked = -1;
+    const tex = canvasTex(512, 700, () => {});
+    const draw = (n) => { const c = tex.image, x = c.getContext('2d'), w = c.width, h = c.height; x.clearRect(0, 0, w, h);
+      if (o.photo) { x.fillStyle = '#f4f1ea'; x.fillRect(0, 0, w, h); }
+      const m = o.photo ? 26 : 0; x.fillStyle = '#fffdf3'; x.fillRect(m, m, w - 2 * m, h - 2 * m);
+      x.strokeStyle = 'rgba(80,120,200,0.35)'; x.lineWidth = 2; for (let yy = m + 175; yy < h - m; yy += 96) { x.beginPath(); x.moveTo(m + 10, yy + 18); x.lineTo(w - m - 10, yy + 18); x.stroke(); }
+      x.strokeStyle = 'rgba(220,60,60,0.45)'; x.beginPath(); x.moveTo(m + 70, m); x.lineTo(m + 70, h - m); x.stroke();
+      x.fillStyle = '#1d2a5a'; x.font = `italic 800 56px Inter, sans-serif`; x.textAlign = 'left'; x.fillText(o.title || 'To buy', m + 90, m + 90);
+      lines.forEach((l, i) => { const yy = m + 175 + i * 96; x.fillStyle = '#1d2a5a'; x.font = 'italic 700 54px Inter, sans-serif'; x.fillText(l, m + 100, yy);
+        if (i <= n) { x.strokeStyle = TH.a1; x.lineWidth = 9; x.lineCap = 'round'; x.beginPath(); x.moveTo(w - m - 110, yy - 18); x.lineTo(w - m - 85, yy + 6); x.lineTo(w - m - 40, yy - 44); x.stroke(); } });
+      tex.needsUpdate = true; };
+    draw(-1);
+    const sheet = new THREE.Mesh(new THREE.PlaneGeometry(paperW, paperH * (700 / 700)), new THREE.MeshBasicMaterial({ map: tex, color: new THREE.Color(0.78, 0.76, 0.72), side: THREE.DoubleSide })); paper.add(sheet);
+    const beam = new THREE.Mesh(new THREE.PlaneGeometry(paperW * 1.1, 0.06), glow(YEL, 1.2)); beam.position.z = 0.02; paper.add(beam);
+    const halo = new THREE.Mesh(new THREE.PlaneGeometry(paperW * 1.1, 0.3), new THREE.MeshBasicMaterial({ color: new THREE.Color(YEL).multiplyScalar(0.6), transparent: true, opacity: 0.12, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); halo.position.z = 0.015; paper.add(halo);
+    // cart: open frustum basket with glowing edges, handle, wheels
+    const cart = new THREE.Group(); cart.position.set(0.62, 0.0, 0.1); cart.rotation.y = -0.45; cart.scale.setScalar(0.82); scene.add(cart);
+    const bGeo = new THREE.CylinderGeometry(0.78, 0.55, 0.62, 4, 1, true); bGeo.rotateY(Math.PI / 4);
+    const basket = new THREE.Mesh(bGeo, new THREE.MeshPhysicalMaterial({ color: 0xffffff, transparent: true, opacity: 0.12, roughness: 0.1, side: THREE.DoubleSide, depthWrite: false })); basket.scale.set(1, 1, 0.75); basket.position.y = 0.78; cart.add(basket);
+    const edges = new THREE.LineSegments(new THREE.EdgesGeometry(bGeo), new THREE.LineBasicMaterial({ color: new THREE.Color(SAF).multiplyScalar(2.2), toneMapped: false })); edges.scale.copy(basket.scale); edges.position.copy(basket.position); cart.add(edges);
+    for (let k = 1; k < 4; k++) { const ring = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.CylinderGeometry(0.55 + 0.23 * k / 4, 0.55 + 0.23 * k / 4, 0.001, 4)), new THREE.LineBasicMaterial({ color: new THREE.Color(SAF).multiplyScalar(1.2), toneMapped: false, transparent: true, opacity: 0.6 })); ring.rotation.y = Math.PI / 4; ring.scale.set(1, 1, 0.75); ring.position.y = 0.47 + 0.62 * k / 4; cart.add(ring); }
+    const metal = glossy(0xc9ccd8, { metal: 1, rough: 0.25 });
+    const handle = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 1.1, 12), metal); handle.rotation.x = Math.PI / 2; handle.position.set(-0.95, 1.22, 0); cart.add(handle);
+    for (const z of [-0.45, 0.45]) { const bar = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 0.6, 10), metal); bar.position.set(-0.8, 1.0, z); bar.rotation.z = 0.6; cart.add(bar); }
+    for (const [x, z] of [[-0.45, -0.32], [-0.45, 0.32], [0.45, -0.32], [0.45, 0.32]]) { const w = new THREE.Mesh(new THREE.TorusGeometry(0.08, 0.035, 8, 20), new THREE.MeshStandardMaterial({ color: 0x111116 })); w.position.set(x, 0.1, z); cart.add(w); const leg = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 0.36, 8), metal); leg.position.set(x, 0.3, z); cart.add(leg); }
+    const lbl = o.cartLabel ? label(o.cartLabel, { size: 46, dot: TH.a1, scale: 0.003 }) : null; if (lbl) { scene.add(lbl); }
+    // grocery props
+    const mk = [
+      () => { const g = new THREE.Group(); const b = new THREE.Mesh(new RoundedBoxGeometry(0.22, 0.32, 0.22, 2, 0.02), glossy(0xf4f4f8, { metal: 0.05, rough: 0.4 })); g.add(b); const top = new THREE.Mesh(new THREE.CylinderGeometry(0.0, 0.16, 0.12, 4), glossy(0x4c7dff, { metal: 0.1 })); top.rotation.y = Math.PI / 4; top.position.y = 0.22; g.add(top); return g; }, // milk carton
+      () => { const g = new THREE.Group(); g.add(new THREE.Mesh(new RoundedBoxGeometry(0.34, 0.42, 0.12, 3, 0.04), glossy(0xe8c27a, { metal: 0.05, rough: 0.55 }))); const band = new THREE.Mesh(new THREE.BoxGeometry(0.345, 0.1, 0.125), glossy(SAF, { metal: 0.1 })); g.add(band); return g; }, // atta bag
+      () => new THREE.Mesh(new RoundedBoxGeometry(0.3, 0.16, 0.24, 3, 0.04), glossy(0xfff6e0, { metal: 0.0, rough: 0.5 })), // paneer block
+      () => { const g = new THREE.Group(); const p = new THREE.Mesh(new THREE.SphereGeometry(0.2, 24, 16), glossy(YEL, { metal: 0.3, rough: 0.2 })); p.scale.set(1, 1.25, 0.45); g.add(p); return g; }, // chips packet
+      () => { const g = new THREE.Group(); const c = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.2, 0.18, 32), glossy(0x8a4b2a, { metal: 0.05, rough: 0.5 })); g.add(c); const icing = new THREE.Mesh(new THREE.CylinderGeometry(0.205, 0.205, 0.04, 32), glossy(0xfff0f5, { metal: 0, rough: 0.3 })); icing.position.y = 0.1; g.add(icing); const cherry = new THREE.Mesh(new THREE.SphereGeometry(0.04, 12, 8), glossy(0xff3344)); cherry.position.y = 0.15; g.add(cherry); return g; }, // cake
+      () => { const g = new THREE.Group(); const b = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.09, 0.34, 20), glossy(0x3fbf6f, { metal: 0.2, rough: 0.15, extra: { transparent: true, opacity: 0.9 } })); g.add(b); const n = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.05, 0.1, 12), glossy(0x3fbf6f)); n.position.y = 0.22; g.add(n); return g; }, // bottle
+    ];
+    const scanAt = o.scanAt ?? 0.4, gap = o.gap ?? 0.42, flyAt = o.flyAt ?? scanAt + 0.3, FLY = 0.75;
+    const slots = [[-0.18, 0.62, -0.1], [0.15, 0.6, 0.08], [0.0, 0.7, 0.12], [-0.2, 0.78, 0.12], [0.2, 0.84, -0.1], [0.0, 0.92, -0.05]];
+    const flyers = lines.map((_, i) => { const g = mk[i % mk.length](); scene.add(g); return g; });
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt);
+        paper.position.y = 1.78 + Math.sin(lt * 1.1) * 0.04; paper.rotation.y = 0.32 + Math.sin(lt * 0.6) * 0.05;
+        const top0 = paperH / 2 - (175 + (o.photo ? 26 : 0)) / 700 * paperH, step = 96 / 700 * paperH;
+        const sp = (lt - scanAt) / gap, row = Math.floor(sp);
+        const by = sp < 0 ? paperH / 2 : Math.max(-paperH / 2, top0 - sp * step + step * 0.3);
+        beam.position.y = by; halo.position.y = by; beam.visible = halo.visible = sp > -0.3 && row < lines.length + 0.5;
+        const n = Math.min(lines.length - 1, row); if (n !== ticked) { ticked = n; draw(n); }
+        paper.updateMatrixWorld(); cart.updateMatrixWorld();
+        flyers.forEach((g, i) => {
+          const t0 = flyAt + i * gap, a = clamp((lt - t0) / FLY), e = ease(a);
+          const from = new THREE.Vector3(0.1, top0 - i * step, 0.08).applyMatrix4(paper.matrixWorld);
+          const s = slots[i % slots.length], to = new THREE.Vector3(s[0], s[1], s[2]).applyMatrix4(cart.matrixWorld);
+          const mid = from.clone().lerp(to, 0.5); mid.y += 0.9;
+          const p1 = from.clone().lerp(mid, e), p2 = mid.clone().lerp(to, e); g.position.copy(p1.lerp(p2, e));
+          g.visible = lt >= t0; g.scale.setScalar(lerp(0.4, 1, easeOut(a)) * 0.9);
+          g.rotation.set(Math.sin(i) * 0.3 * (1 - e), lt * (1 - e) * 3 + i, (1 - e) * 0.8);
+        });
+        const filled = flyers.filter((_, i) => lt > flyAt + i * gap + FLY).length;
+        cart.position.y = Math.sin(lt * 2) * 0.01 - (filled ? 0.02 * Math.max(0, 1 - ((lt - flyAt) % gap) * 6) : 0);
+        edges.material.color.set(SAF).multiplyScalar(1.6 + filled * 0.25);
+        if (lbl) { lbl.position.set(0.72, 2.4, 0.5); lbl.material.opacity = clamp((lt - flyAt - lines.length * gap) / 0.4); lbl.visible = lbl.material.opacity > 0; }
+        const p = ease(lt / dur), ang = lerp(-0.22, 0.18, p);
+        camera.position.set(Math.sin(ang) * lerp(6.6, 5.8, p), lerp(2.0, 2.3, p), Math.cos(ang) * lerp(6.6, 5.8, p)); camera.lookAt(0, 1.2, 0);
       },
     };
   },
