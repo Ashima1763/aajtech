@@ -75,9 +75,18 @@
         "tag": "By the numbers",
         "title": "How fast it *moves*",
         "stats": [
-          ["28 GB", "pulled by one read-only token in ~10 hours"],
-          ["7,156", "invoice files taken in 24 hours"],
-          ["22 min", "for an AI agent to get a password change accepted"]
+          [
+            "28 GB",
+            "pulled by one read-only token in ~10 hours"
+          ],
+          [
+            "7,156",
+            "invoice files taken in 24 hours"
+          ],
+          [
+            "22 min",
+            "for an AI agent to get a password change accepted"
+          ]
         ]
       },
       {
@@ -112,5 +121,6 @@
     "facebook": "Calls to Cloudflare's hack hotline just jumped 3,000% 🛡️\n\nCloudflare says its incident response team has seen a 3,000% rise in calls since 1 Dec, as attackers switch to autonomous AI \"agentic offensive frameworks\". It says nation-states have used them against government targets.\n\nThe AI goes for the weakest doors first: test, staging and dev sites. In one case a single read-only token pulled 28 GB of data in ~10 hours; in another, 7,156 invoice files were taken in 24 hours.\n\nThe catch: all the numbers are from Cloudflare's own blog, it sells the fixes, and it hasn't said what the 3,000% is measured from.\n\nIs AI making the internet less safe?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-24-cloudflare-hack-calls-jump-3000-percent-ai.html",
     "threads": "Calls to Cloudflare's hack hotline are up 3,000% since 1 Dec 🛡️\n\nAttackers now run autonomous AI tools that hit test and dev sites first. One stolen read-only token pulled 28 GB in ~10 hours. Catch: Cloudflare's own figures, no baseline given.\n\nIs AI making the internet less safe?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-24-cloudflare-hack-calls-jump-3000-percent-ai.html\n\n#Cybersecurity #AI",
     "linkedin": "Cloudflare says calls to its REACT incident response team are up 3,000% since 1 December, as attackers adopt \"agentic offensive frameworks\" that run campaigns largely on their own.\n\nThe pattern for builders: AI agents target non-production surfaces first (PR preview URLs, staging, QA, forgotten APIs), read error messages to refine payloads in seconds, and favour logic flaws, CSRF and MFA bypasses over SQL injection. In one case a single read-only token exfiltrated 28 GB in about 10 hours.\n\nCloudflare's checklist: inventory every exposed domain and API, put non-production behind identity, move rules from log-only to block, and rate-limit by token or session. Caveat: these are vendor figures with no stated baseline.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-24-cloudflare-hack-calls-jump-3000-percent-ai.html\n\n#Cybersecurity #AIAgents #DevSecOps"
-  }
+  },
+  "instagram_url": "https://www.instagram.com/p/DhU1XiADjeu/"
 }
