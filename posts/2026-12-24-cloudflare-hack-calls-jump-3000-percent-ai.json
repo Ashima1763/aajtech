@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-24",
+  "time": "14:45",
+  "slot": "1pm",
+  "type": "post",
+  "category": "AI News",
+  "emoji": "🛡️",
+  "headline": "Cloudflare's hack hotline calls just jumped *3,000%* as AI attacks surge",
+  "sub": "Attackers are using autonomous AI 'frameworks' that hit the weakest websites first.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Cloudflare says calls to its REACT incident response team have risen 3,000% since 1 December. In a blog post published on 22 December, the company said that by early December several threat actors were using \"agentic offensive frameworks\" (AOFs), AI tools that run attacks largely on their own, and that nation-states were using them to compromise government targets.",
+        "The attacks go for the thinnest defences first: staging, development, test and QA sites, which often lack the monitoring, patching and access controls of a company's main site (TechCrunch)."
+      ]
+    },
+    {
+      "heading": "By the numbers",
+      "points": [
+        "*28 GB* of data pulled out by a single read-only token in about 10 hours",
+        "*7,156* sequential invoice documents taken in 24 hours through a chain of small flaws",
+        "*800* of about 3,000 guessed preview web addresses answered in one attack, exposing 4,200+ test reports",
+        "*22 minutes* for one agent, rotating through 35 Tor IPs, to refine a password-update request until it was accepted"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "AI agents turn ordinary error messages into instructions, retrying and adjusting in seconds. Cloudflare says business-logic bugs, CSRF, token-validation issues and MFA bypasses have overtaken classic SQL injection as the most effective web attacks, and bulk-stolen passwords tilt things further toward attackers. Its advice: list every domain and API you expose, put test sites behind login, switch security rules from log-only to blocking, and rate-limit by user, not just IP address."
+      ],
+      "quote": "Every minute you successfully delay a threat actor favors the defender.",
+      "by": "Cloudflare (Cloudflare Blog)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "The figures come from Cloudflare's own blog, and Cloudflare sells the defences it recommends. It has not said what the 3,000% rise is measured from, and it did not immediately answer TechCrunch's request for more detailed data."
+      ]
+    }
+  ],
+  "question": "Is AI making the internet *less safe*?",
+  "sources": [
+    {
+      "name": "TechCrunch — Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off (23 Dec 2026)",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    },
+    {
+      "name": "Cloudflare Blog — Lessons from the front lines: Defending against AI-powered cyber attacks (22 Dec 2026)",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    }
+  ],
+  "carousel": {
+    "category": "AI News",
+    "date": "24 Dec 2026",
+    "emoji": "🛡️",
+    "headline": "Cloudflare's hack hotline calls just jumped *3,000%* as AI attacks surge",
+    "sub": "Autonomous AI attack tools are hitting the weakest websites first",
+    "source": "Cloudflare, TechCrunch",
+    "sources": "Cloudflare Blog, TechCrunch",
+    "slides": [
+      {
+        "type": "points",
+        "tag": "What happened",
+        "title": "AI hackers go *autonomous*",
+        "points": [
+          "Cloudflare's incident team: calls up 3,000% since 1 Dec",
+          "Attackers run 'agentic offensive frameworks' (AOFs)",
+          "Cloudflare says nation-states used them on govt targets",
+          "Test, staging and dev sites get hit first"
+        ]
+      },
+      {
+        "type": "stats",
+        "tag": "By the numbers",
+        "title": "How fast it *moves*",
+        "stats": [
+          ["28 GB", "pulled by one read-only token in ~10 hours"],
+          ["7,156", "invoice files taken in 24 hours"],
+          ["22 min", "for an AI agent to get a password change accepted"]
+        ]
+      },
+      {
+        "type": "quote",
+        "tag": "Cloudflare's advice",
+        "quote": "Every minute you successfully delay a threat actor favors the defender.",
+        "by": "Cloudflare Blog"
+      },
+      {
+        "type": "points",
+        "tag": "Why it matters",
+        "title": "AI turns *errors* into maps",
+        "points": [
+          "AI agents read error messages and retry in seconds",
+          "Logic bugs and MFA bypasses now beat SQL injection",
+          "Bulk-stolen passwords tip the odds to attackers",
+          "Fix: lock test sites behind login, block not just log"
+        ]
+      },
+      {
+        "type": "text",
+        "tag": "The catch",
+        "title": "Cloudflare's own *numbers*",
+        "body": "Every figure comes from Cloudflare's own blog, and it sells the defences it recommends. It hasn't said what the 3,000% rise is measured from, and didn't immediately answer TechCrunch's request for details.",
+        "red": true
+      }
+    ],
+    "question": "Is AI making the internet *less safe*?"
+  },
+  "captions": {
+    "instagram": "Calls to Cloudflare's hack hotline just jumped 3,000% 🛡️\n\nCloudflare says its incident response team has seen a 3,000% rise in calls since 1 Dec, as attackers switch to autonomous AI \"agentic offensive frameworks\". It says nation-states have used them against government targets.\n\nThe AI goes for the weakest doors first: test, staging and dev sites. In one case a single read-only token pulled 28 GB of data in ~10 hours; in another, 7,156 invoice files were taken in 24 hours.\n\nThe catch: all the numbers are from Cloudflare's own blog, it sells the fixes, and it hasn't said what the 3,000% is measured from.\n\nIs AI making the internet less safe? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Cloudflare Blog, TechCrunch\n\n#AajTech #Cybersecurity #AI #AIAgents #AgenticAI #Cloudflare #Hacking #CyberAttack #InfoSec #ArtificialIntelligence #DataBreach #TechNews #TechNewsIndia #Technology",
+    "facebook": "Calls to Cloudflare's hack hotline just jumped 3,000% 🛡️\n\nCloudflare says its incident response team has seen a 3,000% rise in calls since 1 Dec, as attackers switch to autonomous AI \"agentic offensive frameworks\". It says nation-states have used them against government targets.\n\nThe AI goes for the weakest doors first: test, staging and dev sites. In one case a single read-only token pulled 28 GB of data in ~10 hours; in another, 7,156 invoice files were taken in 24 hours.\n\nThe catch: all the numbers are from Cloudflare's own blog, it sells the fixes, and it hasn't said what the 3,000% is measured from.\n\nIs AI making the internet less safe?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-24-cloudflare-hack-calls-jump-3000-percent-ai.html",
+    "threads": "Calls to Cloudflare's hack hotline are up 3,000% since 1 Dec 🛡️\n\nAttackers now run autonomous AI tools that hit test and dev sites first. One stolen read-only token pulled 28 GB in ~10 hours. Catch: Cloudflare's own figures, no baseline given.\n\nIs AI making the internet less safe?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-24-cloudflare-hack-calls-jump-3000-percent-ai.html\n\n#Cybersecurity #AI",
+    "linkedin": "Cloudflare says calls to its REACT incident response team are up 3,000% since 1 December, as attackers adopt \"agentic offensive frameworks\" that run campaigns largely on their own.\n\nThe pattern for builders: AI agents target non-production surfaces first (PR preview URLs, staging, QA, forgotten APIs), read error messages to refine payloads in seconds, and favour logic flaws, CSRF and MFA bypasses over SQL injection. In one case a single read-only token exfiltrated 28 GB in about 10 hours.\n\nCloudflare's checklist: inventory every exposed domain and API, put non-production behind identity, move rules from log-only to block, and rate-limit by token or session. Caveat: these are vendor figures with no stated baseline.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-24-cloudflare-hack-calls-jump-3000-percent-ai.html\n\n#Cybersecurity #AIAgents #DevSecOps"
+  }
+}
