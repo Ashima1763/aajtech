@@ -68,9 +68,18 @@
         "tag": "What happened",
         "title": "A car with *no steering wheel*",
         "stats": [
-          ["$29,990", "price for select private buyers"],
-          ["$299", "a month, the subscription it needs to drive"],
-          ["2", "seats, and no pedals either"]
+          [
+            "$29,990",
+            "price for select private buyers"
+          ],
+          [
+            "$299",
+            "a month, the subscription it needs to drive"
+          ],
+          [
+            "2",
+            "seats, and no pedals either"
+          ]
         ]
       },
       {
@@ -105,5 +114,6 @@
     "facebook": "Tesla just sold a car with no steering wheel 🚕\n\nTesla has delivered its first Cybercab to a private buyer: Matt Holm, founder of the Tesla Owners Club of Austin, Texas. The two-seat robotaxi has no steering wheel or pedals, costs $29,990 and needs a $299-a-month subscription to drive. Elon Musk says it \"delivered itself, naturally\".\n\nThe catch: owners can only use it where Tesla's robotaxi service is approved, and US safety regulator NHTSA is still investigating whether it meets federal safety standards. Electrek reports the last few metres into the driveway were done with an on-screen joystick.\n\nWould you buy a car with no steering wheel?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-23-tesla-sells-first-cybercab-to-private-buyer.html",
     "threads": "Tesla just sold its first Cybercab to a private buyer 🚕\n\nNo steering wheel, no pedals. $29,990 + $299/month, and it only works where Tesla's robotaxi service is approved. NHTSA is still investigating it.\n\nWould you buy one?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-23-tesla-sells-first-cybercab-to-private-buyer.html\n\n#Tesla #Robotaxi",
     "linkedin": "Tesla has delivered its first Cybercab, a two-seat vehicle with no steering wheel or pedals, to a private buyer in Austin. The price is $29,990 plus a $299 monthly subscription, and sales are invite-only for now.\n\nThe model is the interesting part: customers fund the hardware while Tesla earns recurring software revenue, and ownership is limited to areas approved for its robotaxi service.\n\nOpen questions remain: NHTSA is still investigating whether the vehicle meets federal safety standards.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-23-tesla-sells-first-cybercab-to-private-buyer.html\n\n#AutonomousVehicles #Tesla #Mobility"
-  }
+  },
+  "instagram_url": "https://www.instagram.com/aaj__tech/p/DhU0TMSjg5y/"
 }
