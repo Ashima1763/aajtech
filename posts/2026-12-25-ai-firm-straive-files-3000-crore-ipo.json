@@ -76,9 +76,18 @@
         "tag": "By the numbers",
         "title": "How big is *Straive*?",
         "stats": [
-          ["₹3,483 Cr", "FY26 revenue, up 20.34%"],
-          ["4,000+", "professionals"],
-          ["37", "countries with clients"]
+          [
+            "₹3,483 Cr",
+            "FY26 revenue, up 20.34%"
+          ],
+          [
+            "4,000+",
+            "professionals"
+          ],
+          [
+            "37",
+            "countries with clients"
+          ]
         ]
       },
       {
@@ -102,5 +111,6 @@
     "facebook": "An AI company you've never heard of just filed for a ₹3,000 crore IPO 🧠\n\nMumbai-headquartered Straive has filed draft papers with SEBI. It helps big companies make their data AI-ready and build AI models and agents. FY26 revenue: ₹3,482.79 crore, up 20.34%, with 4,000+ people and clients in 37 countries.\n\nThe twist: the whole IPO is an offer for sale by its owner EQT. No fresh shares, so Straive itself gets none of the money. SEBI still has to approve the draft.\n\nWould you invest in an IPO where none of the money goes to the company?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-25-ai-firm-straive-files-3000-crore-ipo.html",
     "threads": "AI services firm Straive just filed for a ₹3,000 crore IPO 🧠\n\nFY26 revenue ₹3,483 crore (+20%). But it's all an offer for sale by owner EQT, so Straive gets none of the money.\n\nWould you invest in that?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-25-ai-firm-straive-files-3000-crore-ipo.html\n\n#IPO #AI",
     "linkedin": "Mumbai-headquartered Straive, which helps enterprises make their data AI-ready and build AI models and agents, has filed draft papers with SEBI for a ₹3,000 crore IPO.\n\nFY26 revenue from operations rose 20.34% to ₹3,482.79 crore. The issue is entirely an offer for sale by EQT, which acquired the company in 2021.\n\nFor builders, it's a reminder that the unglamorous layer of AI, data preparation and workflow integration, is turning into a sizeable listed business in India.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-25-ai-firm-straive-files-3000-crore-ipo.html\n\n#AI #IPO #IndianStartups"
-  }
+  },
+  "instagram_url": "https://www.instagram.com/aaj__tech/p/Dhat8bVADJv/"
 }
