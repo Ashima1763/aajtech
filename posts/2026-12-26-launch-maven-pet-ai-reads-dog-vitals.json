@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-26",
+ "time": "21:40",
+ "slot": "7pm",
+ "type": "reel",
+ "format": "launch",
+ "embed_reel": true,
+ "category": "Gadgets",
+ "emoji": "🐶",
+ "headline": "This tiny clip reads your dog's *heartbeat*, and AI explains it",
+ "sub": "Maven Pet's collar sensor tracks your pet's vitals and lets you ask a chatbot about them. Plus: Things works with ChatGPT and Claude, and Nothing's Phone (4c) heads to India.",
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Maven Pet makes a small rectangular sensor that sits under a dog's or cat's collar. TechCrunch tried it out in a hands-on review published on 24 December. The sensor records heart rate, breathing, drinking, licking, head shaking, scratching and activity, and an AI chatbot in the app called Companion answers questions using that data. The company was founded in 2021, according to TechCrunch."
+   ]
+  },
+  {
+   "heading": "How it works",
+   "points": [
+    "*A week to learn normal*: the tracker builds a baseline of your pet's usual day over about seven days, then flags anything that looks different",
+    "*Wi-Fi, not Bluetooth*: the sensor stores data and uploads it over Wi-Fi to Maven's servers, and the app pulls it from there. The battery lasts about a week",
+    "*Ask the chatbot*: questions are answered from your pet's own data, and you can log vet visits, medicines and symptoms or get a three-month health report"
+   ]
+  },
+  {
+   "heading": "Why it matters",
+   "paragraphs": [
+    "Pets can't say when something feels off. A tracker that watches heart rate, breathing and drinking every day could help owners notice a change sooner and bring better notes to the vet."
+   ],
+   "quote": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+   "by": "Ram Iyer, TechCrunch"
+  },
+  {
+   "heading": "The catch",
+   "paragraphs": [
+    "It costs $168 a year, or $25 a month with a six-month minimum, sensor included; neither TechCrunch nor NewsBytes mentions an India launch. Data only uploads where there is Wi-Fi, there is no GPS, and the chatbot is still in beta: in TechCrunch's test it sometimes got dates wrong, forgot earlier questions and gave a vet-visit date five months ahead. The reviewer also found the alerts quite generic."
+   ]
+  },
+  {
+   "heading": "Also new",
+   "points": [
+    "*Things + AI*: Cultured Code's to-do app Things now works with ChatGPT, Claude and other assistants through MCP, in public beta from version 3.26. A Mac server gives the AI full access to your tasks; a cloud server lets phone AI apps add and edit to-dos but not read them (TechCrunch)",
+    "*Nothing Phone (4c)*: Nothing India has confirmed the Phone (4c) launches in India on 28 December. Specs and price aren't official yet; India president Akis Evangelidis reportedly hinted it may cost under ₹25,000 (91mobiles, India TV)"
+   ]
+  }
+ ],
+ "question": "Would you put an *AI tracker* on your pet?",
+ "sources": [
+  {
+   "name": "TechCrunch — Maven Pet tracks your dog's vitals so you can chew them over with AI (24 Dec 2026)",
+   "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
+  },
+  {
+   "name": "NewsBytes — Maven Pet launches AI collar tracker for dogs and cats (24 Dec 2026)",
+   "url": "https://www.newsbytesapp.com/news/science/maven-pet-launches-ai-collar-tracker-for-dogs-and-cats/tldr"
+  },
+  {
+   "name": "TechCrunch — Popular to-do app Things now works with ChatGPT and Claude (24 Dec 2026)",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+  },
+  {
+   "name": "91mobiles — Nothing Phone (4c) India launch set for December 28 (24 Dec 2026)",
+   "url": "https://www.91mobiles.com/hub/nothing-phone-4c-india-launch-december-28/"
+  },
+  {
+   "name": "India TV — Nothing Phone (4c) launching in India on December 28 (25 Dec 2026)",
+   "url": "https://www.indiatvnews.com/technology/news/nothing-phone-4c-launching-in-india-on-december-28-price-expected-under-rs-25000-2026-12-25-1062844"
+  }
+ ],
+ "captions": {
+  "instagram": "This tiny clip reads your dog's heartbeat, and an AI explains it to you 🐶❤️\n\nMaven Pet is a small sensor that sits under your dog's or cat's collar.\nHow it works: it tracks heart rate, breathing, drinking, licking and activity, learns your pet's normal over about a week, and flags anything unusual. A \"Companion\" AI chatbot in the app answers questions from your pet's own data.\nWhy it matters to you: pets can't tell you when something's wrong, so changes could get noticed sooner. You can log vet visits and medicines too.\nThe catch: it costs $168 a year (or $25 a month for at least six months), needs Wi-Fi to upload, has no GPS, and TechCrunch found the beta chatbot sometimes got dates wrong.\n\nAlso new:\n✅ The to-do app Things now works with ChatGPT and Claude, so your AI can add tasks for you (public beta)\n📱 Nothing's Phone (4c) launches in India on 28 December; its India president reportedly hinted it may cost under ₹25,000\n\nWould you put an AI tracker on your pet? 👇 Send this to the friend who treats their dog like their child.\n\nSources: TechCrunch, NewsBytes, 91mobiles, India TV\nVoiceover is AI-generated.\nFollow @aaj__tech for the tech that matters\n\n#tech #ai #technews #aajtech #dogs #pets #gadgets #nothingphone",
+  "facebook": "This tiny clip reads your dog's heartbeat, and an AI explains it to you 🐶❤️\n\nMaven Pet is a small sensor that sits under your dog's or cat's collar.\nHow it works: it tracks heart rate, breathing, drinking, licking and activity, learns your pet's normal over about a week, and flags anything unusual. A \"Companion\" AI chatbot in the app answers questions from your pet's own data.\nWhy it matters to you: pets can't tell you when something's wrong, so changes could get noticed sooner. You can log vet visits and medicines too.\nThe catch: it costs $168 a year (or $25 a month for at least six months), needs Wi-Fi to upload, has no GPS, and TechCrunch found the beta chatbot sometimes got dates wrong.\n\nAlso new:\n✅ The to-do app Things now works with ChatGPT and Claude, so your AI can add tasks for you (public beta)\n📱 Nothing's Phone (4c) launches in India on 28 December; its India president reportedly hinted it may cost under ₹25,000\n\nWould you put an AI tracker on your pet? 👇 Send this to the friend who treats their dog like their child.\n\nSources: TechCrunch, NewsBytes, 91mobiles, India TV\nVoiceover is AI-generated.\nFollow @aaj__tech for the tech that matters\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-26-launch-maven-pet-ai-reads-dog-vitals.html",
+  "threads": "This tiny clip reads your dog's heartbeat, and an AI explains it to you 🐶\n\nMaven Pet's collar sensor tracks heart rate, breathing and drinking, then lets you ask a chatbot about it. Plus: Things works with ChatGPT and Claude, and Nothing's Phone (4c) is coming to India.\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-26-launch-maven-pet-ai-reads-dog-vitals.html",
+  "linkedin": "This tiny clip reads your dog's heartbeat, and an AI explains it to you.\n\nMaven Pet's under-collar sensor builds a week-long baseline of a pet's heart rate, breathing, drinking and activity, flags deviations, and lets owners query the data through an AI chatbot ($168 a year; chatbot still in beta). Plus: Things opens its to-do app to ChatGPT and Claude via MCP, and Nothing's Phone (4c) launches in India on 28 December.\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-26-launch-maven-pet-ai-reads-dog-vitals.html\n\n#AI #PetTech #Wearables"
+ }
+}

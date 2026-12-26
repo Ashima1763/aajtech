@@ -1,0 +1,94 @@
+{
+ "voice_source": "Kokoro on Ashima's Mac (default voice and speed, file reel-2026-12-26)",
+ "theme": "aurora",
+ "note": "Voice sped up 8% (atempo 1.08) in the cloud. Theme aurora (pick-theme suggested neon-grid; aurora chosen instead because the 7:30 PM explainer run was working at the same time and could take neon-grid; aurora has never been used and is not one of the last 3 reels' themes). Visuals rendered with tools/reel3d (Three.js); two new scene types: petcollar (a stylised 3D dog with a sensor pod under its collar, pulse rings, a scrolling ECG panel and a beating heart; alertAt turns it red) and chatorb (a question bubble is swallowed by the AI orb, which thinks and sends an answer bubble). No screen-type scenes. Music at mix.py default 0.32. Run fired ~2.6 h late (scheduled 18:25 IST, fired 21:02 IST). vidIQ had 3 credits, so no vidIQ backups were available.",
+ "shots": [
+  "Hook: a cartoon-style 3D dog turns on a plinth; a pod under its collar lights up and pulses, a heartbeat trace scrolls above it and a heart beats in time",
+  "How: the camera flies past monoliths: heart rate, breathing, drinking, movement, then 'after 1 week: knows normal, flags odd'",
+  "How: a question bubble 'Is she drinking more water than usual?' drifts into the glowing AI orb above a water bowl; the orb thinks and an answer bubble rises",
+  "Why: the dog again from the other side; the pod turns red, rings ping faster and the heartbeat speeds up ('something's off')",
+  "Catch: big matte 3D '$168' counts up, 'a year'; chips: needs Wi-Fi, no GPS, chatbot in beta",
+  "Also new: to-do sheets ride a conveyor and a press stamps each one done ('AI adds your to-dos')",
+  "Also new: point globe turns to India; marker 'Phone (4c) · 28 Dec'",
+  "Follow: the aaj. logo turns"
+ ],
+ "lines": [
+  "This tiny clip reads your dog's heartbeat, and an AI explains it to you.",
+  "It's Maven Pet: a small sensor that slips under your pet's collar.",
+  "It tracks heart rate, breathing, drinking and how much your pet moves. After a week, it learns what normal looks like, and flags anything odd.",
+  "Then you ask the app's AI chatbot: is she drinking more water than usual? It answers from your pet's data.",
+  "Pets can't tell you when something's wrong. This could help you notice sooner.",
+  "The catch? It costs a hundred and sixty-eight dollars a year, needs Wi-Fi to upload, has no GPS, and the beta chatbot sometimes gets dates wrong.",
+  "Two more launches worth knowing.",
+  "The to-do app Things now works with ChatGPT and Claude, so your AI can add tasks for you.",
+  "And Nothing's Phone four c launches in India on December twenty-eighth. Its India boss hinted it could cost under twenty-five thousand rupees.",
+  "Send this to the friend who treats their dog like their child. Follow Aaj Tech for the tech that matters."
+ ],
+ "sources": [
+  {
+   "name": "TechCrunch — Maven Pet tracks your dog's vitals so you can chew them over with AI (24 Dec 2026)",
+   "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
+  },
+  {
+   "name": "NewsBytes — Maven Pet launches AI collar tracker for dogs and cats (24 Dec 2026)",
+   "url": "https://www.newsbytesapp.com/news/science/maven-pet-launches-ai-collar-tracker-for-dogs-and-cats/tldr"
+  },
+  {
+   "name": "TechCrunch — Popular to-do app Things now works with ChatGPT and Claude (24 Dec 2026)",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+  },
+  {
+   "name": "91mobiles — Nothing Phone (4c) India launch set for December 28 (24 Dec 2026)",
+   "url": "https://www.91mobiles.com/hub/nothing-phone-4c-india-launch-december-28/"
+  },
+  {
+   "name": "India TV — Nothing Phone (4c) launching in India on December 28 (25 Dec 2026)",
+   "url": "https://www.indiatvnews.com/technology/news/nothing-phone-4c-launching-in-india-on-december-28-price-expected-under-rs-25000-2026-12-25-1062844"
+  }
+ ],
+ "share_scores": {
+  "Maven Pet AI collar tracker (hero)": {
+   "wow": 4,
+   "relevance": 3,
+   "useful": 3,
+   "total": 10
+  },
+  "Things works with ChatGPT and Claude": {
+   "wow": 2,
+   "relevance": 2,
+   "useful": 3,
+   "total": 7
+  },
+  "Nothing Phone (4c) India launch 28 Dec": {
+   "wow": 2,
+   "relevance": 5,
+   "useful": 3,
+   "total": 10
+  },
+  "Sakana AI chat app (not in India, launched 2 Dec)": {
+   "wow": 2,
+   "relevance": 1,
+   "useful": 2,
+   "total": 5
+  },
+  "Mistral Max $74.99 plan (digest-only source)": {
+   "wow": 1,
+   "relevance": 1,
+   "useful": 2,
+   "total": 4
+  }
+ },
+ "covered_topics_checked": {
+  "instagram_grid": "All 51 posts on instagram.com/aaj__tech read (captions via image alt text), incl. every reel hero and 'Also new' item since 7 Dec",
+  "kokoro_scripts": "All 30 inbox/done reel-*.txt and explainer-*.txt read (latest: explainer-2026-12-26 on how GPS works)",
+  "repo": "posts/ and media/ up to 2026-12-24 (no 25/26 Dec posts); aajlog not read (it lives in the built-in browser's localStorage, which this run didn't open)",
+  "overlaps_avoided": [
+   "Claude widgets (17 Dec)",
+   "Claude saved logins/OTP (20 Dec)",
+   "Tesla Cybercab (23-24 Dec)",
+   "Google Connected Apps (24 Dec)",
+   "vivo V80 FE (19 Dec)",
+   "Antigravity (22 Dec)"
+  ]
+ }
+}

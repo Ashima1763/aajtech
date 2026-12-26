@@ -1415,6 +1415,120 @@ const BUILDERS = {
     };
   },
 
+  // petcollar (26 Dec 2026, Maven Pet reel): a stylised 3D dog (primitives only, an illustration) turns on a plinth. A small sensor pod sits under
+  // its collar and pulses; a heartbeat (ECG) trace scrolls in a glass panel above it, a heart beats in time, and breath rings rise from the pod.
+  // opts {podAt (pod lights up), ecgAt (trace appears), alertAt (pod turns red and pings: "something's off"), panelTitle, bpm, camFrom/camTo (orbit angles in degrees)}
+  petcollar(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const dog = new THREE.Group(); dog.position.y = 0.02; scene.add(dog);
+    const fur = new THREE.MeshStandardMaterial({ color: 0xd9a066, roughness: 0.62, metalness: 0.02, envMapIntensity: 0.6 });
+    const fur2 = new THREE.MeshStandardMaterial({ color: 0xf3e2c8, roughness: 0.65, envMapIntensity: 0.6 });
+    const dark = new THREE.MeshStandardMaterial({ color: 0x1a1414, roughness: 0.3, metalness: 0.1 });
+    const body = new THREE.Mesh(new THREE.CapsuleGeometry(0.34, 0.75, 12, 28), fur); body.rotation.z = Math.PI / 2; body.position.set(0, 0.86, 0); dog.add(body);
+    const belly = new THREE.Mesh(new THREE.CapsuleGeometry(0.27, 0.55, 10, 24), fur2); belly.rotation.z = Math.PI / 2; belly.position.set(0.02, 0.74, 0); dog.add(belly);
+    const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.27, 0.42, 24), fur); neck.position.set(0.52, 1.12, 0); neck.rotation.z = -0.55; dog.add(neck);
+    const headG = new THREE.Group(); headG.position.set(0.7, 1.38, 0); dog.add(headG);
+    const head = new THREE.Mesh(new THREE.SphereGeometry(0.29, 32, 24), fur); head.scale.set(1.05, 0.95, 0.92); headG.add(head);
+    const snout = new THREE.Mesh(new THREE.CapsuleGeometry(0.13, 0.2, 8, 20), fur2); snout.rotation.z = Math.PI / 2; snout.position.set(0.27, -0.07, 0); headG.add(snout);
+    const nose = new THREE.Mesh(new THREE.SphereGeometry(0.06, 16, 12), dark); nose.position.set(0.43, -0.03, 0); headG.add(nose);
+    for (const s of [-1, 1]) {
+      const eye = new THREE.Mesh(new THREE.SphereGeometry(0.045, 16, 12), dark); eye.position.set(0.2, 0.07, s * 0.15); headG.add(eye);
+      const glint = new THREE.Mesh(new THREE.SphereGeometry(0.013, 8, 6), new THREE.MeshBasicMaterial({ color: 0xffffff })); glint.position.set(0.235, 0.09, s * 0.155); headG.add(glint);
+      const ear = new THREE.Mesh(new THREE.CapsuleGeometry(0.09, 0.22, 6, 14), new THREE.MeshStandardMaterial({ color: 0xa8703f, roughness: 0.6 })); ear.scale.set(1, 1, 0.4); ear.position.set(-0.05, 0.05, s * 0.27); ear.rotation.set(s * 0.35, 0, 0.25); headG.add(ear);
+    }
+    const legs = [];
+    for (const [x, z] of [[0.42, 0.17], [0.42, -0.17], [-0.42, 0.17], [-0.42, -0.17]]) { const l = new THREE.Mesh(new THREE.CapsuleGeometry(0.085, 0.5, 6, 14), fur); l.position.set(x, 0.38, z); dog.add(l); const paw = new THREE.Mesh(new THREE.SphereGeometry(0.1, 16, 12), fur2); paw.scale.set(1.25, 0.6, 1); paw.position.set(x + 0.04, 0.07, z); dog.add(paw); legs.push(l); }
+    const tailCurve = new THREE.CatmullRomCurve3([new THREE.Vector3(-0.72, 0.98, 0), new THREE.Vector3(-0.92, 1.18, 0), new THREE.Vector3(-0.95, 1.42, 0)]);
+    const tailG = new THREE.Group(); tailG.position.set(-0.72, 0.98, 0); dog.add(tailG);
+    const tail = new THREE.Mesh(new THREE.TubeGeometry(tailCurve, 20, 0.06, 10), fur); tail.position.set(0.72, -0.98, 0); tailG.add(tail);
+    // collar + sensor pod
+    const collar = new THREE.Mesh(new THREE.TorusGeometry(0.235, 0.045, 12, 48), glossy(TH.c3 ?? BLUE, { metal: 0.3, rough: 0.35 })); collar.position.set(0.6, 1.22, 0); collar.rotation.set(0, Math.PI / 2, 0.98); dog.add(collar);
+    const pod = new THREE.Mesh(new RoundedBoxGeometry(0.17, 0.12, 0.07, 3, 0.025), glossy(0x1d1d28, { metal: 0.7, rough: 0.2 })); pod.position.set(0.74, 1.04, 0); pod.rotation.set(0, Math.PI / 2, 0.6); dog.add(pod);
+    const led = new THREE.Mesh(new THREE.SphereGeometry(0.028, 12, 8), glow(SAF, 3)); led.position.set(0.785, 1.07, 0); dog.add(led);
+    const podHalo = new THREE.Sprite(new THREE.SpriteMaterial({ map: softDot(), color: new THREE.Color(SAF), transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); podHalo.scale.setScalar(0.6); podHalo.position.copy(led.position); dog.add(podHalo);
+    const pings = [0, 1, 2].map(() => { const m = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.01, 8, 64), new THREE.MeshBasicMaterial({ color: new THREE.Color(SAF).multiplyScalar(2.5), transparent: true, opacity: 0, toneMapped: false })); m.position.copy(led.position); m.rotation.y = Math.PI / 2; dog.add(m); return m; });
+    // plinth
+    const plinth = new THREE.Mesh(new THREE.CylinderGeometry(1.25, 1.32, 0.08, 64), glossy(0x1a1a26, { metal: 0.8, rough: 0.25 })); plinth.position.y = -0.03; scene.add(plinth);
+    const plRing = new THREE.Mesh(new THREE.TorusGeometry(1.27, 0.012, 8, 128), glow(SAF, 2)); plRing.rotation.x = Math.PI / 2; plRing.position.y = 0.02; scene.add(plRing);
+    // ECG glass panel
+    const panel = new THREE.Group(); panel.position.set(0, 2.08, 0); scene.add(panel);
+    const PW = 1.6, PH = 0.55;
+    panel.add(new THREE.Mesh(new RoundedBoxGeometry(PW, PH, 0.03, 3, 0.06), new THREE.MeshPhysicalMaterial({ color: 0x101020, transparent: true, opacity: 0.55, roughness: 0.1, clearcoat: 1, depthWrite: false })));
+    const frame = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(PW, PH, 0.03)), new THREE.LineBasicMaterial({ color: new THREE.Color(SAF).multiplyScalar(1.4), toneMapped: false, transparent: true, opacity: 0.7 })); panel.add(frame);
+    const NP = 220, ecgPos = new Float32Array(NP * 3), eg = new THREE.BufferGeometry(); eg.setAttribute('position', new THREE.BufferAttribute(ecgPos, 3));
+    const ecg = new THREE.Line(eg, new THREE.LineBasicMaterial({ color: new THREE.Color(YEL).multiplyScalar(2.2), toneMapped: false, transparent: true })); ecg.position.z = 0.03; panel.add(ecg);
+    const head2 = new THREE.Mesh(new THREE.SphereGeometry(0.03, 10, 8), glow(YEL, 4)); head2.position.z = 0.035; panel.add(head2);
+    const heartS = new THREE.Shape(); heartS.moveTo(0, -0.18); heartS.bezierCurveTo(-0.05, -0.12, -0.2, -0.04, -0.2, 0.06); heartS.bezierCurveTo(-0.2, 0.15, -0.12, 0.2, -0.06, 0.2); heartS.bezierCurveTo(-0.02, 0.2, 0, 0.17, 0, 0.14); heartS.bezierCurveTo(0, 0.17, 0.02, 0.2, 0.06, 0.2); heartS.bezierCurveTo(0.12, 0.2, 0.2, 0.15, 0.2, 0.06); heartS.bezierCurveTo(0.2, -0.04, 0.05, -0.12, 0, -0.18);
+    const heart = new THREE.Mesh(new THREE.ExtrudeGeometry(heartS, { depth: 0.08, bevelEnabled: true, bevelThickness: 0.025, bevelSize: 0.02, bevelSegments: 3 }), new THREE.MeshStandardMaterial({ color: 0xff3b5c, emissive: 0x80122a, roughness: 0.35, metalness: 0.1 }));
+    heart.position.set(PW / 2 + 0.25, 0, 0); panel.add(heart);
+    const ttl = o.panelTitle ? label(o.panelTitle, { size: 40, dot: TH.a1, scale: 0.0026 }) : null; if (ttl) { ttl.position.set(0, PH / 2 + 0.18, 0); panel.add(ttl); }
+    const bpm = (o.bpm || 92) / 60, beatPh = (x) => { const u = x % 1; return Math.exp(-Math.pow((u - 0.1) / 0.03, 2)) * 1.0 - Math.exp(-Math.pow((u - 0.15) / 0.025, 2)) * 0.35 + Math.exp(-Math.pow((u - 0.38) / 0.06, 2)) * 0.22; };
+    const podAt = o.podAt ?? 0.6, ecgAt = o.ecgAt ?? 1.0, alertAt = o.alertAt;
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt);
+        dog.rotation.y = -0.25 + Math.sin(lt * 0.35) * 0.18;
+        body.scale.set(1, 1 + Math.sin(lt * 2.2) * 0.025, 1 + Math.sin(lt * 2.2) * 0.03); // breathing
+        headG.rotation.z = Math.sin(lt * 0.9) * 0.06; headG.rotation.y = Math.sin(lt * 0.6) * 0.15;
+        tailG.rotation.x = Math.sin(lt * 9) * 0.5;
+        const on = clamp((lt - podAt) / 0.4), alert = alertAt != null && lt > alertAt ? clamp((lt - alertAt) / 0.3) : 0;
+        const col = new THREE.Color(SAF).lerp(new THREE.Color(0xff3344), alert);
+        led.material.color.copy(col).multiplyScalar(0.5 + on * 3 * (0.75 + 0.25 * Math.sin(lt * 8)));
+        podHalo.material.color.copy(col); podHalo.material.opacity = on * (0.45 + 0.2 * Math.sin(lt * 6)) + alert * 0.3;
+        pings.forEach((m, i) => { const k = ((lt * (alert ? 1.3 : 0.7) + i / 3) % 1); m.scale.setScalar(1 + k * (alert ? 3.2 : 2.2)); m.material.color.copy(col).multiplyScalar(2.5); m.material.opacity = on * (1 - k) * (alert ? 0.95 : 0.6); });
+        const e = clamp((lt - ecgAt) / 0.5); panel.visible = e > 0; panel.scale.setScalar(0.6 + 0.4 * easeOut(e)); panel.position.y = 2.08 + Math.sin(lt * 1.2) * 0.04;
+        ecg.material.opacity = e;
+        const sweep = ((lt - ecgAt) * 0.45) % 1; // the write head sweeps left→right
+        const rate = alert ? bpm * 1.7 : bpm;
+        for (let i = 0; i < NP; i++) { const u = i / (NP - 1), x = -PW / 2 + 0.08 + u * (PW - 0.16); const tt = lt - (sweep - u) / 0.45 * (u <= sweep ? 1 : 1); const y = beatPh(tt * rate) * (PH * 0.62) - PH * 0.18; ecgPos.set([x, y, 0], i * 3); }
+        eg.attributes.position.needsUpdate = true;
+        const hi = Math.min(NP - 1, Math.floor(sweep * (NP - 1))); head2.position.set(ecgPos[hi * 3], ecgPos[hi * 3 + 1], 0.035);
+        const beat = beatPh(lt * rate); heart.scale.setScalar(1 + beat * 0.35); heart.rotation.y = Math.sin(lt * 0.8) * 0.4;
+        heart.material.emissive.set(0x80122a).multiplyScalar(1 + beat * 1.5);
+        if (ttl) ttl.material.opacity = e;
+        const p = ease(lt / dur), a = lerp((o.camFrom ?? 35) * Math.PI / 180, (o.camTo ?? -10) * Math.PI / 180, p), r = lerp(o.rFrom ?? 7.4, o.rTo ?? 6.6, p);
+        camera.position.set(Math.sin(a) * r + 0.1, lerp(2.3, 1.9, p), Math.cos(a) * r); camera.lookAt(0.1, 1.35, 0);
+        panel.quaternion.copy(camera.quaternion);
+      },
+    };
+  },
+
+  // chatorb (26 Dec 2026, Maven Pet reel): a question bubble drifts in and is swallowed by the AI orb; the orb thinks, then an answer bubble
+  // rises out of it, built from data bars. A prop (default: a water bowl) sits under the orb. opts {q, a, qAt, aAt, prop:'bowl'|'none'}
+  chatorb(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const orb = makeOrb(0.36); orb.position.set(0, 1.55, 0); scene.add(orb);
+    const bubble = (text, w, mine) => { const lines = text.split('\n'); const H = 120 + lines.length * 78;
+      const tex = canvasTex(1024, H, (x, W, Hh) => { rr(x, 8, 8, W - 16, Hh - 16, 56); x.fillStyle = mine ? 'rgba(245,245,250,0.97)' : 'rgba(16,16,32,0.94)'; x.fill(); x.lineWidth = 6; x.strokeStyle = mine ? 'rgba(255,255,255,1)' : TH.a1; x.stroke();
+        x.fillStyle = mine ? '#141420' : '#ffffff'; x.font = FONT(800, 62); x.textAlign = 'left'; x.textBaseline = 'middle'; lines.forEach((l, i) => x.fillText(l, 60, 60 + 40 + i * 78)); });
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(w, w * H / 1024), new THREE.MeshBasicMaterial({ map: tex, transparent: true, toneMapped: false, side: THREE.DoubleSide, depthWrite: false })); scene.add(m); return m; };
+    const qb = bubble(o.q || 'Is she drinking more\nwater than usual?', 2.0, true), ab = bubble(o.a || 'Yes: about 30% more\nthan her normal week.', 2.0, false);
+    let prop = null; if (o.prop !== 'none') { prop = SHAPES.bowl(); prop.children[1].material = new THREE.MeshStandardMaterial({ color: 0x4cb8ff, roughness: 0.15, metalness: 0.1, emissive: 0x0b3050 }); prop.position.set(0, 0.0, 0.3); prop.scale.setScalar(0.9); scene.add(prop); }
+    const N = 60, sp = new Float32Array(N * 3), sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(sp, 3));
+    scene.add(new THREE.Points(sg, new THREE.PointsMaterial({ color: YEL, size: 0.06, map: softDot(), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })));
+    const rs = rng(5), seeds = Array.from({ length: N }, () => [rs() * 6.28, 0.5 + rs() * 0.9, rs()]);
+    const qAt = o.qAt ?? 0.3, aAt = o.aAt ?? 2.6;
+    return {
+      scene, camera, illustration: false,
+      update(lt, dur) {
+        env.tick(lt); orb.userData.tick(lt * (lt > qAt + 1.1 && lt < aAt ? 2.2 : 1));
+        const p = ease(lt / dur), ang = lerp(0.3, -0.25, p);
+        camera.position.set(Math.sin(ang) * lerp(6.4, 5.6, p), lerp(2.2, 1.9, p), Math.cos(ang) * lerp(6.4, 5.6, p)); camera.lookAt(0, 1.6, 0);
+        // question: slides in from the left, hangs, then shrinks into the orb
+        const qi = easeOut((lt - qAt) / 0.6), qo = ease((lt - qAt - 1.6) / 0.7);
+        qb.visible = lt > qAt && qo < 1; qb.position.set(lerp(lerp(-2.4, -0.25, qi), 0, qo), lerp(2.75, 1.55, qo), lerp(0.4, 0, qo)); qb.scale.setScalar(lerp(1, 0.05, qo) * (0.85 + 0.15 * qi)); qb.material.opacity = qi;
+        // thinking particles swirl around the orb
+        const think = clamp((lt - qAt - 1.9) / 0.3) * (1 - clamp((lt - aAt) / 0.5));
+        for (let i = 0; i < N; i++) { const s = seeds[i], a = s[0] + lt * (1.5 + s[2]), r = s[1] * (0.7 + 0.3 * Math.sin(lt * 3 + i)); sp.set([Math.cos(a) * r, 1.55 + Math.sin(a * 1.3) * 0.35 - (think > 0 ? 0 : 50), Math.sin(a) * r * 0.6], i * 3); } sg.attributes.position.needsUpdate = true;
+        // answer: grows out of the orb and rises above it
+        const ai = easeOut((lt - aAt) / 0.7); ab.visible = lt > aAt; ab.position.set(lerp(0, 0.2, ai), lerp(1.55, 2.85, ai), lerp(0, 0.35, ai)); ab.scale.setScalar(lerp(0.05, 1, ai)); ab.material.opacity = ai;
+        qb.quaternion.copy(camera.quaternion); ab.quaternion.copy(camera.quaternion);
+        if (prop) { prop.rotation.y = lt * 0.3; prop.position.y = Math.sin(lt * 1.4) * 0.03; }
+      },
+    };
+  },
+
   outro(o, kit) {
     const scene = new THREE.Scene(), env = environment(scene, kit, { key: 0.9, envI: 0.12, rim: 30, ...o.env }), camera = cam(38);
     const grp = new THREE.Group(); grp.position.y = 1.7; scene.add(grp);

@@ -1,0 +1,432 @@
+{
+ "date": "26 Dec 2026",
+ "theme": "aurora",
+ "end": 66.03,
+ "fps": 30,
+ "renderScale": 0.6667,
+ "headline": "This tiny clip reads your dog's *heartbeat*, and AI explains it",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 9.3,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "TechCrunch, NewsBytes",
+   "type": "petcollar",
+   "opts": {
+    "podAt": 0.5,
+    "ecgAt": 1.0,
+    "panelTitle": "Heart rate",
+    "camFrom": 40,
+    "camTo": 5
+   },
+   "chips": [
+    [
+     "Maven Pet",
+     4.7
+    ],
+    [
+     "Sensor under the collar",
+     6.6
+    ]
+   ]
+  },
+  {
+   "start": 9.3,
+   "end": 17.8,
+   "label": "02 · HOW IT WORKS",
+   "src": "TechCrunch, NewsBytes",
+   "type": "timeline",
+   "opts": {
+    "items": [
+     {
+      "top": "HEART RATE",
+      "emoji": "❤️",
+      "lines": [
+       "Tracked"
+      ]
+     },
+     {
+      "top": "BREATHING",
+      "emoji": "🌬️",
+      "lines": [
+       "Tracked"
+      ]
+     },
+     {
+      "top": "DRINKING",
+      "emoji": "💧",
+      "lines": [
+       "Tracked"
+      ]
+     },
+     {
+      "top": "MOVEMENT",
+      "emoji": "🐾",
+      "lines": [
+       "Tracked"
+      ]
+     },
+     {
+      "top": "AFTER 1 WEEK",
+      "emoji": "📈",
+      "lines": [
+       "Knows normal",
+       "Flags odd"
+      ],
+      "hl": true
+     }
+    ]
+   },
+   "chips": [
+    [
+     "Week-long baseline",
+     4.9
+    ]
+   ]
+  },
+  {
+   "start": 17.8,
+   "end": 24.9,
+   "label": "02 · HOW IT WORKS",
+   "src": "TechCrunch, NewsBytes",
+   "type": "chatorb",
+   "opts": {
+    "q": "Is she drinking more\nwater than usual?",
+    "a": "Checking her\ndrinking data…",
+    "qAt": 0.7,
+    "aAt": 5.1
+   },
+   "chips": [
+    [
+     "AI chatbot in the app",
+     0.6
+    ]
+   ]
+  },
+  {
+   "start": 24.9,
+   "end": 32.0,
+   "label": "03 · WHY IT MATTERS",
+   "src": "TechCrunch, NewsBytes",
+   "type": "petcollar",
+   "opts": {
+    "podAt": 0,
+    "ecgAt": 0.2,
+    "alertAt": 3.2,
+    "panelTitle": "Something's off",
+    "camFrom": -35,
+    "camTo": 15
+   },
+   "chips": [
+    [
+     "Pets can't tell you",
+     0.6
+    ],
+    [
+     "Spot it sooner",
+     3.3
+    ]
+   ]
+  },
+  {
+   "start": 32.0,
+   "end": 41.6,
+   "label": "04 · THE CATCH",
+   "src": "TechCrunch, NewsBytes",
+   "type": "counter",
+   "opts": {
+    "prefix": "$",
+    "from": 0,
+    "to": 168,
+    "countDur": 2.2,
+    "size": 0.62,
+    "sub": "a year",
+    "subScale": 0.0032
+   },
+   "chips": [
+    [
+     "Needs Wi-Fi",
+     4.1
+    ],
+    [
+     "No GPS",
+     5.6
+    ],
+    [
+     "Chatbot still in beta",
+     6.9
+    ]
+   ]
+  },
+  {
+   "start": 41.6,
+   "end": 49.1,
+   "label": "05 · ALSO NEW",
+   "src": "TechCrunch",
+   "type": "conveyor",
+   "opts": {
+    "tag": "AI adds your to-dos",
+    "speed": 1.1
+   },
+   "chips": [
+    [
+     "Things × ChatGPT, Claude",
+     2.5
+    ],
+    [
+     "Public beta",
+     4.2
+    ]
+   ]
+  },
+  {
+   "start": 49.1,
+   "end": 59.2,
+   "label": "06 · ALSO NEW",
+   "src": "91mobiles, India TV",
+   "type": "globe",
+   "opts": {
+    "lit": [
+     [
+      22,
+      79,
+      "Phone (4c) · 28 Dec",
+      0.45
+     ]
+    ],
+    "rotFrom": -200,
+    "rotTo": -160,
+    "camFrom": 11.5,
+    "camTo": 8.0
+   },
+   "chips": [
+    [
+     "Nothing Phone (4c)",
+     0.6
+    ],
+    [
+     "India launch: 28 Dec",
+     2.4
+    ],
+    [
+     "Under ₹25,000? (hinted)",
+     6.5
+    ]
+   ]
+  },
+  {
+   "start": 59.2,
+   "end": 66.03,
+   "label": "07 · FOLLOW",
+   "src": "Aaj Tech",
+   "type": "outro",
+   "opts": {}
+  }
+ ],
+ "captions": [
+  [
+   0.32,
+   "This tiny clip"
+  ],
+  [
+   0.9,
+   "reads your dog's heartbeat,"
+  ],
+  [
+   2.39,
+   "and an AI"
+  ],
+  [
+   2.86,
+   "explains it to you."
+  ],
+  [
+   4.64,
+   "It's Maven Pet:"
+  ],
+  [
+   6.45,
+   "a small sensor"
+  ],
+  [
+   7.18,
+   "that slips under"
+  ],
+  [
+   8.01,
+   "your pet's collar."
+  ],
+  [
+   9.77,
+   "It tracks heart rate,"
+  ],
+  [
+   10.9,
+   "breathing, drinking"
+  ],
+  [
+   11.88,
+   "and how much"
+  ],
+  [
+   12.5,
+   "your pet moves."
+  ],
+  [
+   14.03,
+   "After a week,"
+  ],
+  [
+   14.68,
+   "it learns what"
+  ],
+  [
+   15.37,
+   "normal looks like,"
+  ],
+  [
+   16.27,
+   "and flags anything odd."
+  ],
+  [
+   18.24,
+   "Then you ask"
+  ],
+  [
+   18.96,
+   "the app's AI chatbot:"
+  ],
+  [
+   20.54,
+   "is she drinking more"
+  ],
+  [
+   21.43,
+   "water than usual?"
+  ],
+  [
+   23.03,
+   "It answers from"
+  ],
+  [
+   23.76,
+   "your pet's data."
+  ],
+  [
+   25.34,
+   "Pets can't tell you"
+  ],
+  [
+   26.15,
+   "when something's wrong."
+  ],
+  [
+   27.97,
+   "This could help you"
+  ],
+  [
+   30.0,
+   "notice sooner."
+  ],
+  [
+   32.4,
+   "The catch?"
+  ],
+  [
+   33.68,
+   "It costs $168"
+  ],
+  [
+   35.11,
+   "a year,"
+  ],
+  [
+   36.15,
+   "needs Wi-Fi to upload,"
+  ],
+  [
+   37.63,
+   "has no GPS,"
+  ],
+  [
+   38.9,
+   "and the beta chatbot"
+  ],
+  [
+   39.86,
+   "sometimes gets dates wrong."
+  ],
+  [
+   41.96,
+   "Two more launches"
+  ],
+  [
+   42.69,
+   "worth knowing."
+  ],
+  [
+   44.11,
+   "The to-do app Things"
+  ],
+  [
+   45.07,
+   "now works with"
+  ],
+  [
+   45.75,
+   "ChatGPT and Claude,"
+  ],
+  [
+   46.97,
+   "so your AI can"
+  ],
+  [
+   47.7,
+   "add tasks for you."
+  ],
+  [
+   49.5,
+   "And Nothing's Phone (4c)"
+  ],
+  [
+   51.38,
+   "launches in India"
+  ],
+  [
+   53.09,
+   "on December 28."
+  ],
+  [
+   55.48,
+   "Its India boss hinted"
+  ],
+  [
+   56.95,
+   "it could cost"
+  ],
+  [
+   57.86,
+   "under ₹25,000."
+  ],
+  [
+   59.59,
+   "Send this to the friend"
+  ],
+  [
+   60.6,
+   "who treats their dog"
+  ],
+  [
+   61.47,
+   "like their child."
+  ],
+  [
+   63.06,
+   "Follow Aaj Tech"
+  ],
+  [
+   63.7,
+   "for the tech that matters."
+  ]
+ ]
+}
