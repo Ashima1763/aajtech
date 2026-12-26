@@ -82,9 +82,18 @@
         "tag": "By the numbers",
         "title": "What it could *cost*",
         "stats": [
-          ["€100K", "fine per day if Meta ignores it from 18 Jan"],
-          ["€10M", "cap on those fines"],
-          ["18%", "of Meta's smart glasses sold in Western Europe (Omdia)"]
+          [
+            "€100K",
+            "fine per day if Meta ignores it from 18 Jan"
+          ],
+          [
+            "€10M",
+            "cap on those fines"
+          ],
+          [
+            "18%",
+            "of Meta's smart glasses sold in Western Europe (Omdia)"
+          ]
         ]
       },
       {
@@ -118,6 +127,7 @@
     "instagram": "A court just banned Meta's smart glasses from sale 🕶️\n\nIn an interim ruling on 24 Dec, the Amsterdam District Court ordered Meta to stop selling its Ray-Ban and Oakley smart glasses in the Netherlands. It also barred Meta from training AI on recordings of people living there.\n\nWhy? The court said it's \"sufficiently plausible\" the glasses are used to film people without their knowledge: they look like normal glasses and the recording light isn't effective enough. Ignore the order from 18 Jan and Meta pays €100,000 a day, up to €10 million.\n\nThe catch: Meta says the ruling is based on \"an incorrect assessment\" of its privacy protections and will appeal.\n\nWould you wear camera glasses in public? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Reuters, AP, AFP\n\n#AajTech #Meta #SmartGlasses #RayBanMeta #Privacy #AI #Wearables #BigTech #Netherlands #DataPrivacy #GDPR #TechNews #TechNewsIndia #Technology",
     "facebook": "A court just banned Meta's smart glasses from sale 🕶️\n\nIn an interim ruling on 24 Dec, the Amsterdam District Court ordered Meta to stop selling its Ray-Ban and Oakley smart glasses in the Netherlands. It also barred Meta from training AI on recordings of people living there.\n\nWhy? The court said it's \"sufficiently plausible\" the glasses are used to film people without their knowledge: they look like normal glasses and the recording light isn't effective enough. Ignore the order from 18 Jan and Meta pays €100,000 a day, up to €10 million.\n\nThe catch: Meta says the ruling is based on \"an incorrect assessment\" of its privacy protections and will appeal.\n\nWould you wear camera glasses in public?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-26-dutch-court-bans-meta-smart-glasses.html",
     "threads": "A Dutch court just banned sales of Meta's smart glasses 🕶️\n\nJudges say they make secret filming too easy: normal-looking frames, a weak recording light. From 18 Jan it's €100,000 a day in fines, up to €10M. Meta will appeal.\n\nWould you wear camera glasses in public?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-26-dutch-court-bans-meta-smart-glasses.html\n\n#Meta #Privacy",
-    "linkedin": "An Amsterdam court has ordered Meta to stop selling its Ray-Ban and Oakley smart glasses in the Netherlands, and barred it from training AI on recordings of Dutch residents. Fines of €100,000 a day (capped at €10M) apply from 18 January.\n\nThe lesson for hardware and AI builders: the court put responsibility on the maker, not the wearer. A small recording LED and terms of use were not judged effective safeguards for bystanders who never agreed to be filmed.\n\nIt is an interim ruling and Meta will appeal, but privacy-by-design for people around the device, not just the user, is becoming a legal requirement in Europe.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-26-dutch-court-bans-meta-smart-glasses.html\n\n#Privacy #Wearables #AI"
-  }
+    "linkedin": "An Amsterdam court has ordered Meta to stop selling its Ray-Ban and Oakley smart glasses in the Netherlands, and barred it from training AI on recordings of Dutch residents. Fines of €100,000 a day (capped at €10M) apply from 18 January.\n\nThe lesson for hardware and AI builders: the court put responsibility on the maker, not the wearer. A small recording light was not judged an effective safeguard for bystanders who never agreed to be filmed.\n\nIt is an interim ruling and Meta will appeal, but privacy-by-design for people around the device, not just the user, looks set to matter legally in Europe.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-26-dutch-court-bans-meta-smart-glasses.html\n\n#Privacy #Wearables #AI"
+  },
+  "instagram_url": "https://www.instagram.com/p/DhatQbdACEd/"
 }
