@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-28", "time": "12:30",
+ "slot": "730pm", "type": "post",
+ "category": "AI News", "emoji": "🍓",
+ "headline": "Why can't AI count the R's in *\"strawberry\"*?",
+ "sub": "Chatbots read your words in chunks, not letter by letter. That also makes some languages cost more.",
+ "sections": [
+  {"heading": "What happened", "paragraphs": ["In August 2024, TechCrunch reported that GPT-4o and Claude both said \"strawberry\" has two R's. It has three. The mistake looked odd for tools that can write code and work through equations."]},
+  {"heading": "How it works", "points": ["*Chunks, not letters*: a tokenizer first splits your text into pieces called tokens", "*About four characters*: OpenAI's rough rule for the length of one token in English", "*Numbers inside*: each token becomes a number, so a model can know that straw and berry make strawberry without seeing each letter"]},
+  {"heading": "Why it matters", "paragraphs": ["Tokens are also how commercial AI APIs bill. A 2026 study by Havon AI found that, for the same content, Hindi needs about *1.57 times* as many tokens as English on GPT-4o's tokenizer. Marathi needs about 1.82 times. Developers building in Indian languages can pay more for the same service."]},
+  {"heading": "The catch", "paragraphs": ["These figures describe particular tokenizers and models. Newer models may count the letters correctly, and the gap between languages differs from one tokenizer to another."]}
+ ],
+ "question": "Did you know AI reads in *chunks*?",
+ "sources": [
+  {"name": "TechCrunch — Why AI can't spell 'strawberry' (27 Aug 2024)", "url": "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/"},
+  {"name": "OpenAI Help Center — Understanding and counting tokens", "url": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens"},
+  {"name": "Havon AI — The Indic Token Tax in 2026 (arXiv)", "url": "https://arxiv.org/html/2611.13058v2"}
+ ],
+ "instagram_url": "https://www.instagram.com/aaj__tech/reel/Dhe6CXbhOUv/"
+}
