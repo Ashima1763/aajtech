@@ -1,0 +1,356 @@
+{
+ "date": "28 Dec 2026",
+ "theme": "saffron-night",
+ "end": 54.95,
+ "fps": 30,
+ "renderScale": 0.6667,
+ "headline": "This phone can take a blast of *hot water*, and still last *two days*",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 8.0,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "vivo via FoneArena, MobiGyaan, 91mobiles",
+   "type": "hotjet",
+   "opts": {
+    "mode": "jet",
+    "jetAt": 0.5,
+    "screenSub": "8,000 mAh"
+   },
+   "chips": [
+    [
+     "vivo Y32 5G · India",
+     4.6
+    ],
+    [
+     "Launched 28 Dec",
+     6.4
+    ]
+   ]
+  },
+  {
+   "start": 8.0,
+   "end": 14.4,
+   "label": "02 · HOW IT WORKS",
+   "src": "vivo via FoneArena, MobiGyaan, 91mobiles",
+   "type": "battery",
+   "opts": {
+    "from": 0,
+    "to": 8000,
+    "suffix": " mAh",
+    "countDur": 2.2,
+    "size": 0.3
+   },
+   "chips": [
+    [
+     "8,000mAh · 44W charging",
+     1.0
+    ],
+    [
+     "vivo's claim: up to 2 days",
+     3.8
+    ]
+   ]
+  },
+  {
+   "start": 14.4,
+   "end": 22.0,
+   "label": "02 · HOW IT WORKS",
+   "src": "vivo via FoneArena, MobiGyaan, 91mobiles",
+   "type": "hotjet",
+   "opts": {
+    "mode": "drop",
+    "dropAt": 0.2,
+    "standAt": 2.0,
+    "jetAt": 3.0,
+    "screenSub": "Still working",
+    "camFrom": 28,
+    "camTo": -12
+   },
+   "chips": [
+    [
+     "IP68 + IP69",
+     0.6
+    ],
+    [
+     "MIL-STD-810H tested",
+     5.2
+    ]
+   ]
+  },
+  {
+   "start": 22.0,
+   "end": 27.1,
+   "label": "03 · WHY IT MATTERS",
+   "src": "vivo via FoneArena, MobiGyaan, 91mobiles",
+   "type": "counter",
+   "opts": {
+    "text": "2 DAYS",
+    "size": 0.42
+   },
+   "chips": [
+    [
+     "Fewer dead-phone evenings",
+     0.8
+    ],
+    [
+     "Rain, spills, steam",
+     2.6
+    ]
+   ]
+  },
+  {
+   "start": 27.1,
+   "end": 34.4,
+   "label": "04 · THE CATCH",
+   "src": "MobiGyaan, FoneArena",
+   "type": "chip",
+   "opts": {
+    "dieText": "4 Gen 2"
+   },
+   "chips": [
+    [
+     "₹28,999 · 4GB + 128GB",
+     2.0
+    ],
+    [
+     "₹33,499 · 6GB + 128GB",
+     3.2
+    ],
+    [
+     "HD+ screen · Snapdragon 4 Gen 2",
+     4.6
+    ]
+   ]
+  },
+  {
+   "start": 34.4,
+   "end": 43.5,
+   "label": "05 · ALSO NEW",
+   "src": "Not a Tesla App, TeslaNorth, MLQ.ai",
+   "type": "carvoice",
+   "opts": {
+    "say": "\"Start self-driving\"",
+    "sayAt": 4.4,
+    "goAt": 6.0
+   },
+   "chips": [
+    [
+     "Tesla FSD v15.2 · early testers",
+     2.6
+    ],
+    [
+     "Driver must still supervise",
+     7.0
+    ]
+   ]
+  },
+  {
+   "start": 43.5,
+   "end": 48.1,
+   "label": "06 · ALSO NEW",
+   "src": "Engadget, The Next Web",
+   "type": "conveyor",
+   "opts": {
+    "speed": 1.2,
+    "tag": "X Articles · free for everyone"
+   },
+   "chips": [
+    [
+     "iPhone editor now, Android soon",
+     2.2
+    ]
+   ]
+  },
+  {
+   "start": 48.1,
+   "end": 54.95,
+   "label": "07 · FOLLOW",
+   "src": "Aaj Tech",
+   "type": "outro",
+   "opts": {}
+  }
+ ],
+ "captions": [
+  [
+   0.32,
+   "This phone can take"
+  ],
+  [
+   1.2,
+   "a blast of hot water,"
+  ],
+  [
+   2.4,
+   "and still last you"
+  ],
+  [
+   3.05,
+   "two days."
+  ],
+  [
+   4.45,
+   "It's the vivo Y32 5G,"
+  ],
+  [
+   6.41,
+   "launched in India today."
+  ],
+  [
+   8.26,
+   "Inside is a huge"
+  ],
+  [
+   9.2,
+   "8,000mAh battery."
+  ],
+  [
+   11.65,
+   "vivo says that's up to"
+  ],
+  [
+   12.7,
+   "two days of normal use."
+  ],
+  [
+   14.67,
+   "It's rated IP69,"
+  ],
+  [
+   16.52,
+   "so it can handle"
+  ],
+  [
+   17.69,
+   "hot, high-pressure"
+  ],
+  [
+   18.4,
+   "water jets,"
+  ],
+  [
+   19.08,
+   "and it passed"
+  ],
+  [
+   19.8,
+   "military-grade"
+  ],
+  [
+   20.5,
+   "durability tests."
+  ],
+  [
+   22.06,
+   "So if your phone"
+  ],
+  [
+   23.0,
+   "dies before dinner,"
+  ],
+  [
+   24.0,
+   "or lives in"
+  ],
+  [
+   24.6,
+   "a wet pocket,"
+  ],
+  [
+   25.38,
+   "this one is"
+  ],
+  [
+   25.8,
+   "built for you."
+  ],
+  [
+   27.24,
+   "The catch?"
+  ],
+  [
+   28.52,
+   "It starts at"
+  ],
+  [
+   29.3,
+   "₹28,999,"
+  ],
+  [
+   31.0,
+   "for an HD screen"
+  ],
+  [
+   32.0,
+   "and a basic chip."
+  ],
+  [
+   34.69,
+   "Two more launches"
+  ],
+  [
+   35.4,
+   "worth knowing."
+  ],
+  [
+   36.83,
+   "Some Tesla testers"
+  ],
+  [
+   37.9,
+   "can now just tell Grok,"
+  ],
+  [
+   39.0,
+   "\"start self-driving,\""
+  ],
+  [
+   40.38,
+   "and the car takes over,"
+  ],
+  [
+   41.62,
+   "while the driver"
+  ],
+  [
+   42.25,
+   "keeps watching."
+  ],
+  [
+   43.77,
+   "And on X,"
+  ],
+  [
+   44.5,
+   "anyone can now write"
+  ],
+  [
+   45.6,
+   "full-length articles,"
+  ],
+  [
+   46.5,
+   "not just paid users."
+  ],
+  [
+   48.32,
+   "Send this to the friend"
+  ],
+  [
+   49.5,
+   "whose phone is always"
+  ],
+  [
+   50.4,
+   "at 5%."
+  ],
+  [
+   51.99,
+   "Follow Aaj Tech"
+  ],
+  [
+   52.8,
+   "for the tech that matters."
+  ]
+ ]
+}

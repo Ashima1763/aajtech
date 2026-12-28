@@ -1,0 +1,44 @@
+{
+ "voice_source": "Kokoro on Ashima's Mac (default voice and speed, file reel-2026-12-28-2; reel-2026-12-28 was already used by the 27 Dec run)",
+ "theme": "saffron-night",
+ "note": "Voice sped up 8% (atempo 1.08) in the cloud. Theme saffron-night (pick-theme's choice; not used by any of the last 3 reels). New scene types: hotjet (a generic phone on a plinth blasted by two hot water jets, splash and steam, screen stays lit; 'drop' mode drops it flat, it bounces, a shock ring spreads, then it stands up for the jets) and carvoice (a generic car on a road; the AI orb hears 'Start self-driving' in a speech bubble, then headlights flare and the road streams past). One screen-free story; no phone-UI scenes. Music at mix.py default 0.32. Holiday week with few launches: vivo Y32 5G scored highest (wow 3, India relevance 5, usefulness 4 = 12) ahead of Tesla FSD v15.2 Grok voice start (5+3+2 = 10), X Articles for free users (2+3+3 = 8) and an AI hack on Chinese payment firms (4+2+2 = 8). Skipped as repeats/old: Nothing Phone (4c) (quick launch on 26 Dec), Claude saved logins (20 Dec reel), Gemini cryptanalysis safeguards (today's 1 PM), Gemini Skills (27 Dec), Meta Muse Video 2 (16 Dec), iOS 27.3 Health Age (out since mid-Dec), Gemini in Google Maps on CarPlay (October).",
+ "shots": [
+  "Hook/launch: a phone stands on a glowing plinth while two steel nozzles blast it with hot water jets; spray splashes off, steam rises, the screen stays lit at 100%",
+  "Battery: a glass battery fills with glowing charge as 3D numbers count to 8,000 mAh",
+  "Toughness: the phone drops flat onto the floor, bounces twice with a shock ring, stands up, and the jets hit it again",
+  "Why it matters: big 3D '2 DAYS' turning in the dark",
+  "Catch: an entry-level chip ('4 Gen 2') with pulses running along its traces while price chips pop in",
+  "Tesla: a car waits on a road under the AI orb; a 'Start self-driving' bubble appears, the headlights flare and it drives off with speed streaks",
+  "X: article pages ride a conveyor and a press stamps each one published",
+  "Outro: 3D aaj. logo"
+ ],
+ "lines": [
+  "This phone can take a blast of hot water, and still last you two days.",
+  "It's the vivo Y thirty-two 5G, launched in India today.",
+  "Inside is a huge eight thousand milliamp-hour battery. vivo says that's up to two days of normal use.",
+  "It's rated IP sixty-nine, so it can handle hot, high-pressure water jets, and it passed military-grade durability tests.",
+  "So if your phone dies before dinner, or lives in a wet pocket, this one is built for you.",
+  "The catch? It starts at twenty-eight thousand, nine hundred ninety-nine rupees, for an HD screen and a basic chip.",
+  "Two more launches worth knowing.",
+  "Some Tesla testers can now just tell Grok, start self-driving, and the car takes over, while the driver keeps watching.",
+  "And on X, anyone can now write full-length articles, not just paid users.",
+  "Send this to the friend whose phone is always at five percent. Follow Aaj Tech for the tech that matters.\n"
+ ],
+ "sources": [
+  "https://www.fonearena.com/blog/499421/vivo-y32-5g-price-india-specifications.html",
+  "https://www.mobigyaan.com/vivo-y32-5g-india",
+  "https://www.91mobiles.com/hub/vivo-y32-5g-launched-india-price-specifications/",
+  "https://www.androidcentral.com/phones/what-is-an-ip69-rating-and-why-should-you-care",
+  "https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls",
+  "https://teslanorth.com/2026/12/25/tesla-fsd-v15-2-rollout-grok-voice-tap-to-go/",
+  "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
+  "https://thenextweb.com/news/x-articles-free-users-publish-iphone-editor"
+ ],
+ "share_scores": {
+  "vivo Y32 5G": 12,
+  "Tesla FSD v15.2 Grok": 10,
+  "X Articles free": 8,
+  "AI hack on Chinese payment firms": 8
+ },
+ "covered_topics_checked": "Instagram @aaj__tech grid scrolled to the oldest post (captions/alt read), all inbox/done reel-*.txt and explainer-*.txt Kokoro scripts (13 reel + 19 explainer), repo posts/ and media/ (all launch reels' quick launches). aajlog not read (built-in browser not used)."
+}

@@ -1697,6 +1697,136 @@ const BUILDERS = {
     };
   },
 
+  // hotjet (28 Dec 2026, vivo Y32 5G reel): a generic phone (illustration, no logo) stands on a plinth while two nozzles blast it
+  // with hot water jets; spray splashes off, steam rises, and the screen stays lit. mode:'drop' first drops the phone flat onto
+  // the floor (it bounces twice, a shock ring spreads), then it stands up before the jets start.
+  // opts {mode:'jet'|'drop', jetAt, dropAt, standAt, screenTop, screenBig, screenSub, camFrom, camTo}
+  hotjet(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const ph = new THREE.Group(); scene.add(ph);
+    const PW = 0.92, PH = 1.9;
+    ph.add(new THREE.Mesh(new RoundedBoxGeometry(PW, PH, 0.1, 4, 0.13), glossy(0x1b1b26, { metal: 0.85, rough: 0.18 })));
+    const scr = canvasTex(512, 1060, (x, w, h) => {
+      const g = x.createLinearGradient(0, 0, w, h); g.addColorStop(0, TH.a2 || '#ffd60a'); g.addColorStop(1, TH.a1 || '#ff8a1f'); x.fillStyle = '#0b0b16'; x.fillRect(0, 0, w, h);
+      x.globalAlpha = 0.35; x.fillStyle = g; x.fillRect(0, 0, w, h); x.globalAlpha = 1;
+      x.fillStyle = '#fff'; x.textAlign = 'center'; x.font = FONT(800, 46); x.fillText(o.screenTop || '9:41', w / 2, 140);
+      // battery icon
+      rr(x, w / 2 - 110, 330, 220, 380, 34); x.lineWidth = 18; x.strokeStyle = '#fff'; x.stroke(); x.fillStyle = '#fff'; x.fillRect(w / 2 - 45, 300, 90, 30);
+      rr(x, w / 2 - 82, 360, 164, 322, 18); x.fillStyle = TH.a1 || '#ff8a1f'; x.fill();
+      x.fillStyle = '#fff'; x.font = FONT(900, 92); x.fillText(o.screenBig || '100%', w / 2, 850);
+      x.font = FONT(700, 40); x.fillStyle = 'rgba(255,255,255,0.8)'; x.fillText(o.screenSub || '', w / 2, 920);
+    });
+    const face = new THREE.Mesh(new THREE.PlaneGeometry(PW - 0.08, PH - 0.08), new THREE.MeshBasicMaterial({ map: scr, toneMapped: false })); face.position.z = 0.051; ph.add(face);
+    const cams = new THREE.Mesh(new RoundedBoxGeometry(0.34, 0.34, 0.04, 3, 0.08), glossy(0x2a2a38, { metal: 0.9 })); cams.position.set(-0.2, 0.68, -0.07); ph.add(cams);
+    // plinth + floor ring
+    const plinth = new THREE.Mesh(new THREE.CylinderGeometry(1.1, 1.18, 0.1, 64), glossy(0x1a1a26, { metal: 0.8, rough: 0.25 })); plinth.position.y = 0.05; scene.add(plinth);
+    const plRing = new THREE.Mesh(new THREE.TorusGeometry(1.14, 0.012, 8, 128), glow(SAF, 2)); plRing.rotation.x = Math.PI / 2; plRing.position.y = 0.1; scene.add(plRing);
+    const shock = new THREE.Mesh(new THREE.TorusGeometry(0.6, 0.02, 8, 96), new THREE.MeshBasicMaterial({ color: new THREE.Color(YEL).multiplyScalar(2.4), transparent: true, opacity: 0, toneMapped: false })); shock.rotation.x = Math.PI / 2; shock.position.y = 0.12; scene.add(shock);
+    // nozzles
+    const nozzles = [-1, 1].map((s) => { const n = new THREE.Group(); n.position.set(s * 1.75, 2.15, 0.55); n.lookAt(0, 1.3, 0.05);
+      const b = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.14, 0.55, 24), glossy(0xc9c9d8, { metal: 1, rough: 0.15 })); b.rotation.x = Math.PI / 2; n.add(b);
+      const tip = new THREE.Mesh(new THREE.TorusGeometry(0.08, 0.02, 8, 24), glow(SAF, 2)); tip.position.z = 0.28; n.add(tip);
+      const hose = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([new THREE.Vector3(0, 0, -0.27), new THREE.Vector3(0, 0.2, -0.8), new THREE.Vector3(0, -1.2, -1.3), new THREE.Vector3(0, -2.2, -1.2)]), 24, 0.045, 8), glossy(0x30303e, { metal: 0.4, rough: 0.5 })); n.add(hose);
+      scene.add(n); return n; });
+    // water jets + splash + steam as one particle cloud each
+    const water = new THREE.Color(0xbfe6ff), N = 900, wp = new Float32Array(N * 3), r = rng(11);
+    const wd = Array.from({ length: N }, () => [r(), r(), r(), r(), r()]);
+    const wg = new THREE.BufferGeometry(); wg.setAttribute('position', new THREE.BufferAttribute(wp, 3));
+    const wpts = new THREE.Points(wg, new THREE.PointsMaterial({ color: water.clone().multiplyScalar(1.8), size: 0.075, map: softDot(), transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); scene.add(wpts);
+    const hitP = new THREE.Vector3(0, 1.3, 0.08);
+    const cores = nozzles.map((n, i) => { const from = n.position.clone().multiplyScalar(0.9), dir = hitP.clone().sub(from), L = dir.length();
+      const m = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.022, L, 16, 1, true), new THREE.MeshBasicMaterial({ color: water.clone().multiplyScalar(1.4), transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false }));
+      m.position.copy(from).add(dir.clone().multiplyScalar(0.5)); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, -1, 0), dir.clone().normalize()); scene.add(m); return m; });
+    const SN = 70, sp = new Float32Array(SN * 3), sd = Array.from({ length: SN }, () => [r(), r(), r(), r()]);
+    const sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(sp, 3));
+    const steam = new THREE.Points(sg, new THREE.PointsMaterial({ color: 0xffffff, size: 0.55, map: softDot(), transparent: true, opacity: 0, depthWrite: false, toneMapped: false })); scene.add(steam);
+    const drop = o.mode === 'drop', dropAt = o.dropAt ?? 0.3, standAt = o.standAt ?? 2.2, jetAt = o.jetAt ?? (drop ? 3.0 : 0.8);
+    const bounce = (u) => { // height above floor after release, two bounces
+      const g = 9.8, h0 = 2.6, t1 = Math.sqrt(2 * h0 / g); if (u < t1) return h0 - 0.5 * g * u * u;
+      const v1 = g * t1 * 0.38, t2 = 2 * v1 / g; if (u < t1 + t2) { const q = u - t1; return v1 * q - 0.5 * g * q * q; }
+      const v2 = v1 * 0.35, t3 = 2 * v2 / g; if (u < t1 + t2 + t3) { const q = u - t1 - t2; return v2 * q - 0.5 * g * q * q; } return 0; };
+    const impactT = dropAt + Math.sqrt(2 * 2.6 / 9.8);
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt);
+        if (drop) {
+          const st = ease(clamp((lt - standAt) / 0.9));
+          const yFlat = 0.16 + (lt < dropAt ? 2.6 : bounce(lt - dropAt));
+          ph.position.set(0, lerp(yFlat, 1.12, st), 0);
+          ph.rotation.set(lerp(-Math.PI / 2 + 0.05, 0, st), lerp(0.5, -0.25, st) + (lt < impactT ? (impactT - lt) * 1.2 : 0), lerp(0.15, 0, st));
+          const k = clamp((lt - impactT) / 0.8); shock.material.opacity = lt > impactT ? (1 - k) * 0.9 : 0; shock.scale.setScalar(1 + k * 3);
+        } else {
+          ph.position.set(0, 1.12 + Math.sin(lt * 1.2) * 0.03, 0); ph.rotation.set(0, lerp(-0.45, 0.35, ease(lt / dur)), 0); shock.material.opacity = 0;
+        }
+        const on = clamp((lt - jetAt) / 0.35);
+        nozzles.forEach((n, i) => { n.children[1].material.color.set(SAF).multiplyScalar(1 + on * 2.5 * (0.8 + 0.2 * Math.sin(lt * 20 + i))); });
+        const hit = new THREE.Vector3(0, 1.3, 0.08);
+        for (let i = 0; i < N; i++) { const d = wd[i], side = i % 2 ? 1 : -1, nz = nozzles[i % 2].position;
+          if (i < N * 0.62) { const u = (d[0] + lt * (2.2 + d[1])) % 1; // jet: nozzle -> phone, slight spread
+            wp.set([lerp(nz.x * 0.86, hit.x + side * 0.12, u) + (d[2] - 0.5) * 0.12 * u, lerp(nz.y - 0.05, hit.y, u) + (d[3] - 0.5) * 0.18 * u, lerp(nz.z * 0.9, hit.z, u) + (d[4] - 0.5) * 0.1 * u], i * 3);
+          } else { const u = (d[0] + lt * (1.3 + d[1])) % 1; // splash: from phone outward and down
+            const a = d[2] * Math.PI * 2; wp.set([hit.x + Math.cos(a) * (0.3 + u * 1.3) * (0.4 + d[3]), hit.y + (d[4] - 0.3) * 1.2 * u - 2.2 * u * u, hit.z + 0.15 + Math.abs(Math.sin(a)) * u * 0.9], i * 3); } }
+        wg.attributes.position.needsUpdate = true; wpts.material.opacity = on * 0.95; cores.forEach((m, i) => { m.material.opacity = on * (0.45 + 0.15 * Math.sin(lt * 37 + i * 2)); });
+        for (let i = 0; i < SN; i++) { const d = sd[i], u = (d[0] + lt * (0.18 + d[1] * 0.12)) % 1; sp.set([(d[2] - 0.5) * 1.6 + Math.sin(lt + i) * 0.15 * u, 1.0 + u * 2.4, (d[3] - 0.5) * 0.9 + 0.2], i * 3); }
+        sg.attributes.position.needsUpdate = true; steam.material.opacity = clamp((lt - jetAt - 0.4) / 1.2) * 0.1;
+        const p = ease(lt / dur), a = lerp((o.camFrom ?? -22) * Math.PI / 180, (o.camTo ?? 16) * Math.PI / 180, p), rr2 = lerp(o.r0 ?? 7.6, o.r1 ?? 6.4, p);
+        camera.position.set(Math.sin(a) * rr2, lerp(drop ? 2.9 : 2.4, 2.1, p), Math.cos(a) * rr2); camera.lookAt(0, drop ? lerp(0.9, 1.25, p) : 1.3, 0);
+      },
+    };
+  },
+
+  // carvoice (28 Dec 2026, Tesla FSD 15.2 + Grok): a generic car (illustration, no logo) waits on a road; the AI orb above it
+  // hears a spoken command (a speech bubble + sound rings), then the headlights flare and the car drives off down the road
+  // (the road streams past, wheels spin, speed streaks). opts {say, sayAt, goAt, camFrom, camTo}
+  carvoice(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const roadTex = canvasTex(128, 512, (x, w, h) => { x.fillStyle = '#121219'; x.fillRect(0, 0, w, h); x.fillStyle = '#f4f4f8'; for (let y = 0; y < h; y += 128) x.fillRect(w / 2 - 5, y, 10, 64); x.fillStyle = TH.a1 || '#ff8a1f'; x.fillRect(6, 0, 6, h); x.fillRect(w - 12, 0, 6, h); });
+    roadTex.wrapS = roadTex.wrapT = THREE.RepeatWrapping; roadTex.repeat.set(1, 8);
+    const road = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 40), new THREE.MeshStandardMaterial({ map: roadTex, roughness: 0.55, metalness: 0.1 })); road.rotation.x = -Math.PI / 2; road.position.set(0, 0.015, -12); scene.add(road);
+    const car = new THREE.Group(); scene.add(car);
+    const paint = glossy(TH.c3 ?? BLUE, { metal: 0.55, rough: 0.2 });
+    const bodyS = new THREE.Shape(); [[-1.15, 0.18], [1.15, 0.18], [1.2, 0.42], [1.05, 0.58], [-1.1, 0.6], [-1.2, 0.4]].forEach(([a, b], i) => (i ? bodyS.lineTo(a, b) : bodyS.moveTo(a, b)));
+    const body = new THREE.Mesh(new THREE.ExtrudeGeometry(bodyS, { depth: 1.0, bevelEnabled: true, bevelThickness: 0.08, bevelSize: 0.08, bevelSegments: 4 }), paint); body.position.z = -0.5; car.add(body);
+    const cabS = new THREE.Shape(); [[-0.75, 0.6], [0.55, 0.6], [0.2, 0.98], [-0.55, 0.98]].forEach(([a, b], i) => (i ? cabS.lineTo(a, b) : cabS.moveTo(a, b)));
+    const cab = new THREE.Mesh(new THREE.ExtrudeGeometry(cabS, { depth: 0.82, bevelEnabled: true, bevelThickness: 0.05, bevelSize: 0.05, bevelSegments: 3 }), new THREE.MeshPhysicalMaterial({ color: 0x0c0c18, metalness: 0.2, roughness: 0.05, clearcoat: 1, transparent: true, opacity: 0.92 })); cab.position.z = -0.41; car.add(cab);
+    const wheels = [[0.72, 0.6], [0.72, -0.6], [-0.72, 0.6], [-0.72, -0.6]].map(([x, z]) => { const w = new THREE.Group(); w.position.set(x, 0.22, z);
+      const tyre = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 0.18, 32), new THREE.MeshStandardMaterial({ color: 0x0a0a0e, roughness: 0.8 })); tyre.rotation.x = Math.PI / 2; w.add(tyre);
+      const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.13, 0.19, 6), glossy(0xc9c9d8, { metal: 1 })); hub.rotation.x = Math.PI / 2; w.add(hub); car.add(w); return w; });
+    const lamps = [0.32, -0.32].map((z) => { const m = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.06, 0.26), glow(0xffffff, 1)); m.position.set(1.27, 0.44, z); car.add(m); return m; });
+    const tails = [0.32, -0.32].map((z) => { const m = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.05, 0.3), glow(0xff2a3a, 2)); m.position.set(-1.27, 0.46, z); car.add(m); return m; });
+    const beam = new THREE.Mesh(new THREE.ConeGeometry(0.9, 3.2, 32, 1, true), new THREE.MeshBasicMaterial({ color: new THREE.Color(0xfff4d6), transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, toneMapped: false })); beam.rotation.z = Math.PI / 2; beam.position.set(2.85, 0.4, 0); car.add(beam);
+    car.rotation.y = Math.PI / 2; // nose points down the road (-z)
+    const orb = makeOrb(0.26); orb.position.set(0, 2.0, 0); scene.add(orb);
+    const rings = [0, 1, 2].map(() => { const m = new THREE.Mesh(new THREE.TorusGeometry(0.4, 0.012, 8, 96), new THREE.MeshBasicMaterial({ color: new THREE.Color(SAF).multiplyScalar(2.4), transparent: true, opacity: 0, toneMapped: false })); m.position.copy(orb.position); scene.add(m); return m; });
+    const say = o.say || '"Start self-driving"';
+    const bTex = canvasTex(1024, 220, (x, W, Hh) => { rr(x, 8, 8, W - 16, Hh - 16, 60); x.fillStyle = 'rgba(245,245,250,0.97)'; x.fill(); x.lineWidth = 6; x.strokeStyle = TH.a1 || '#ff8a1f'; x.stroke(); x.fillStyle = '#141420'; x.font = FONT(900, 84); x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(say, W / 2, Hh / 2 + 4); });
+    const bubble = new THREE.Mesh(new THREE.PlaneGeometry(1.9, 1.9 * 220 / 1024), new THREE.MeshBasicMaterial({ map: bTex, transparent: true, toneMapped: false, depthWrite: false })); bubble.position.set(0, 2.78, 0.2); bubble.renderOrder = 10; bubble.material.depthTest = false; scene.add(bubble);
+    const NS = 90, sp = new Float32Array(NS * 6), r = rng(21), sd = Array.from({ length: NS }, () => [(r() - 0.5) * 6, r() * 2.2, r(), 0.4 + r() * 1.2]);
+    const sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(sp, 3));
+    const streaks = new THREE.LineSegments(sg, new THREE.LineBasicMaterial({ color: new THREE.Color(YEL).multiplyScalar(1.6), transparent: true, opacity: 0, toneMapped: false })); scene.add(streaks);
+    const sayAt = o.sayAt ?? 1.0, goAt = o.goAt ?? 3.4;
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt); orb.userData.tick(lt * (lt > sayAt && lt < goAt ? 2 : 1)); orb.position.y = 2.0 + Math.sin(lt * 1.4) * 0.05;
+        const b = clamp((lt - sayAt) / 0.4); bubble.visible = b > 0; bubble.material.opacity = b * (1 - clamp((lt - goAt - 1.2) / 0.5)); bubble.scale.setScalar(0.6 + 0.4 * easeOut(b)); 
+        rings.forEach((m, i) => { const k = ((lt * 1.1 + i / 3) % 1), act = lt > sayAt && lt < goAt + 0.6 ? 1 : 0; m.scale.setScalar(1 + k * 1.3); m.material.opacity = act * (1 - k) * 0.6; m.quaternion.copy(camera.quaternion); });
+        const go = clamp((lt - goAt) / 1.2), spd = easeOut(go) * 3.2; // road speed
+        const dist = lt > goAt ? (lt - goAt) * spd : 0;
+        roadTex.offset.y = dist * 0.2;
+        wheels.forEach((w) => { w.rotation.z = -dist / 0.22; });
+        car.position.set(0, 0.02 + (go > 0 && go < 1 ? Math.sin(lt * 30) * 0.004 : 0), -easeOut(go) * 0.6);
+        const lampK = go > 0 ? 1 + easeOut(go) * 4 : 1; lamps.forEach((m) => m.material.color.setScalar(lampK)); beam.material.opacity = easeOut(go) * 0.16;
+        for (let i = 0; i < NS; i++) { const d = sd[i], z = ((d[2] * 20 + lt * 10 * spd * 0.3) % 20) - 14; sp.set([d[0] < 0 ? d[0] - 1.8 : d[0] + 1.8, d[1] + 0.1, z, d[0] < 0 ? d[0] - 1.8 : d[0] + 1.8, d[1] + 0.1, z + d[3] * spd * 0.3], i * 6); }
+        sg.attributes.position.needsUpdate = true; streaks.material.opacity = easeOut(go) * 0.7;
+        const p = ease(lt / dur), a = lerp((o.camFrom ?? 35) * Math.PI / 180, (o.camTo ?? 160) * Math.PI / 180, p), rr2 = lerp(8.0, 7.2, p);
+        camera.position.set(Math.sin(a) * rr2, lerp(2.9, 2.3, p), Math.cos(a) * rr2 - 0.3); camera.lookAt(0, 1.6, -0.3);
+        bubble.quaternion.copy(camera.quaternion); bubble.position.copy(orb.position).add(camera.position.clone().sub(orb.position).normalize().multiplyScalar(1.6)).add(new THREE.Vector3(0, 0.42, 0)); rings.forEach((m) => m.quaternion.copy(camera.quaternion));
+      },
+    };
+  },
+
   outro(o, kit) {
     const scene = new THREE.Scene(), env = environment(scene, kit, { key: 0.9, envI: 0.12, rim: 30, ...o.env }), camera = cam(38);
     const grp = new THREE.Group(); grp.position.y = 1.7; scene.add(grp);
