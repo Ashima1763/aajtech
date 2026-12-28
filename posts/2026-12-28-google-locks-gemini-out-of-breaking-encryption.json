@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-28",
+ "time": "13:00",
+ "slot": "1pm",
+ "type": "post",
+ "category": "AI News",
+ "emoji": "🔐",
+ "headline": "Google just locked Gemini out of *breaking encryption*",
+ "sub": "New guardrails stop Gemini from helping crack the cryptography that protects the internet.",
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Google says it is adding safeguards so its latest Gemini models can't be used to \"break widely used cryptographic schemes\", starting with the Carbon and Neon models (TechCrunch, 27 December).",
+    "It is also updating its generative AI policy to make it even more explicit that using its models to reduce the security of widely used cryptography is prohibited."
+   ]
+  },
+  {
+   "heading": "What's blocked, and what isn't",
+   "points": [
+    "*Blocked*: requests to break widely used cryptographic schemes",
+    "*Blocked*: requests to weaken the hardness assumptions that cryptography relies on",
+    "*Still allowed*: moving code to post-quantum cryptography and securing software with cryptographic libraries",
+    "*Limited scope*: Google says only a limited number of very specific requests should be affected"
+   ]
+  },
+  {
+   "heading": "Why it matters",
+   "paragraphs": [
+    "Earlier in December, Anthropic and OpenAI said they had found weaknesses in some of the cryptography that protects the internet, while saying these aren't an immediate threat to the public. TechCrunch says the confusion set off a major selloff in bitcoin and other cryptocurrencies. The NSA and other agencies then urged tech companies to work with government to upgrade digital infrastructure, and nine tech companies, including Amazon, Apple, Microsoft and Meta, said they are working to speed up the move to post-quantum cryptography. Google says its new guardrails follow talks with defenders and the US government."
+   ],
+   "quote": "We know how important it is for developers and researchers to have uninterrupted access to Gemini.",
+   "by": "Google (via TechCrunch)"
+  },
+  {
+   "heading": "The catch",
+   "paragraphs": [
+    "Google admits the safeguards may cause unnecessary refusals and says it is refining them to reduce false positives. TechCrunch notes that limiting what AI can do for safety reasons is fraught: Anthropic was widely criticised after announcing new restrictions on how Claude can be used for AI research."
+   ]
+  }
+ ],
+ "question": "Should AI companies *limit* what their models can do?",
+ "sources": [
+  {
+   "name": "TechCrunch — Google says it's adding guardrails to prevent Gemini from weakening cryptography (27 Dec 2026)",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+  }
+ ],
+ "carousel": {
+  "category": "AI News",
+  "date": "28 Dec 2026",
+  "emoji": "🔐",
+  "headline": "Google just locked Gemini out of *breaking encryption*",
+  "sub": "New guardrails protect the crypto that keeps the internet safe",
+  "source": "TechCrunch",
+  "sources": "TechCrunch",
+  "slides": [
+   {
+    "type": "points",
+    "tag": "What happened",
+    "title": "What Gemini *won't do* now",
+    "points": [
+     "Help break widely used cryptographic schemes",
+     "Weaken the maths that encryption relies on",
+     "Starting with the Carbon and Neon models",
+     "Google's AI policy now spells out the ban"
+    ]
+   },
+   {
+    "type": "points",
+    "tag": "Still allowed",
+    "title": "Defenders *keep access*",
+    "points": [
+     "Moving code to post-quantum cryptography",
+     "Securing apps with crypto libraries",
+     "Google: only a few very specific requests hit",
+     "Built after talks with defenders and the US govt"
+    ]
+   },
+   {
+    "type": "text",
+    "tag": "Why now",
+    "title": "A December *crypto scare*",
+    "body": "Anthropic and OpenAI said they found weaknesses in some internet cryptography, though not an immediate threat. Bitcoin sold off. The NSA then urged faster upgrades, and nine tech companies pledged to speed up post-quantum security."
+   },
+   {
+    "type": "text",
+    "tag": "The catch",
+    "title": "Expect *some refusals*",
+    "body": "Google admits the filters may cause unnecessary refusals and says it is refining them. Limiting AI for safety is fraught: Anthropic was widely criticised for new limits on using Claude for AI research.",
+    "red": true
+   }
+  ],
+  "question": "Should AI companies *limit* what their models can do?"
+ },
+ "captions": {
+  "instagram": "Google just locked Gemini out of breaking encryption 🔐\n\nGoogle says its latest Gemini models, starting with Carbon and Neon, will refuse requests to break widely used cryptographic schemes or weaken the maths encryption relies on. Its AI policy now says this use is prohibited.\n\nWhy now? Earlier this month Anthropic and OpenAI said they had found weaknesses in some internet cryptography (not an immediate threat), bitcoin sold off, and the NSA urged faster upgrades. Moving code to post-quantum crypto is still allowed. Google admits there may be some unnecessary refusals.\n\nShould AI companies limit what their models can do? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: TechCrunch\n\n#AajTech #Google #Gemini #GoogleGemini #AI #ArtificialIntelligence #AISafety #Cybersecurity #Encryption #Cryptography #PostQuantum #TechNews #TechNewsIndia #AINews",
+  "facebook": "Google just locked Gemini out of breaking encryption 🔐\n\nGoogle says its latest Gemini models, starting with Carbon and Neon, will refuse requests to break widely used cryptographic schemes or weaken the maths encryption relies on. Its AI policy now says this use is prohibited.\n\nWhy now? Earlier this month Anthropic and OpenAI said they had found weaknesses in some internet cryptography (not an immediate threat), bitcoin sold off, and the NSA urged faster upgrades. Moving code to post-quantum crypto is still allowed. Google admits there may be some unnecessary refusals.\n\nShould AI companies limit what their models can do?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-28-google-locks-gemini-out-of-breaking-encryption.html",
+  "threads": "Google just locked Gemini out of breaking encryption 🔐\n\nIts latest models will refuse requests to crack widely used cryptography. Moving code to post-quantum crypto is still allowed, and Google admits some unnecessary refusals.\n\nShould AI companies limit what their models can do?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-28-google-locks-gemini-out-of-breaking-encryption.html\n\n#AI #Cybersecurity",
+  "linkedin": "Google is adding safeguards so its latest Gemini models, starting with Carbon and Neon, refuse requests to break widely used cryptographic schemes or weaken the assumptions cryptography relies on. Its generative AI policy now makes the ban explicit.\n\nThe move follows a December in which Anthropic and OpenAI reported weaknesses in some internet cryptography and the NSA urged faster infrastructure upgrades.\n\nFor builders, migrating to post-quantum cryptography and using crypto libraries stays allowed, but expect some false-positive refusals while Google tunes the filters.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-28-google-locks-gemini-out-of-breaking-encryption.html\n\n#AI #Cybersecurity #PostQuantum"
+ }
+}
