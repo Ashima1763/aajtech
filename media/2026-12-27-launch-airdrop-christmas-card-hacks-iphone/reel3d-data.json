@@ -1,0 +1,371 @@
+{
+ "date": "27 Dec 2026",
+ "theme": "city-lights",
+ "end": 56.35,
+ "fps": 30,
+ "renderScale": 0.6667,
+ "headline": "A Christmas card just *took over* an iPhone, with *zero taps*",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 9.3,
+   "label": "01 / 07 · THE STORY",
+   "src": "Calif via allaboutcookies.org, AndroidPure, nacionale",
+   "type": "airdropcard",
+   "opts": {
+    "flyAt": 0.6,
+    "landAt": 2.4,
+    "openAt": 3.0,
+    "camFrom": -28,
+    "camTo": 20
+   },
+   "chips": [
+    [
+     "Researchers' test · 24 Dec",
+     4.4
+    ],
+    [
+     "iPhone 18 Pro · iOS 27.3",
+     6.6
+    ]
+   ]
+  },
+  {
+   "start": 9.3,
+   "end": 18.3,
+   "label": "02 · HOW IT WORKS",
+   "src": "Calif via allaboutcookies.org, AndroidPure, nacionale",
+   "type": "disguise",
+   "opts": {
+    "maskAt": 0.5,
+    "scanAt": 4.2,
+    "passAt": 5.0
+   },
+   "chips": [
+    [
+     "Laptop posed as your own iPhone",
+     1.2
+    ],
+    [
+     "No tap needed",
+     5.6
+    ]
+   ]
+  },
+  {
+   "start": 18.3,
+   "end": 26.2,
+   "label": "03 · WHY IT MATTERS",
+   "src": "Apple security releases, nacionale",
+   "type": "counter",
+   "opts": {
+    "text": "27.3.1",
+    "size": 0.62
+   },
+   "chips": [
+    [
+     "iOS update · out 21 Dec",
+     0.8
+    ],
+    [
+     "Update now",
+     4.3
+    ],
+    [
+     "AirDrop: Receiving Off",
+     5.6
+    ]
+   ]
+  },
+  {
+   "start": 26.2,
+   "end": 34.3,
+   "label": "04 · THE CATCH",
+   "src": "Calif via allaboutcookies.org, AndroidPure, nacionale",
+   "type": "vault",
+   "opts": {
+    "openAt": 4.6
+   },
+   "chips": [
+    [
+     "Lab demo, not a real attack",
+     1.8
+    ],
+    [
+     "Related tricks still work",
+     4.6
+    ]
+   ]
+  },
+  {
+   "start": 34.3,
+   "end": 43.2,
+   "label": "05 · ALSO NEW",
+   "src": "Google Gemini Help, MLQ.ai, Emergent",
+   "type": "chatorb",
+   "opts": {
+    "q": "/trip-planner\nPlan 3 days in Goa",
+    "a": "Using your saved\nskill: trip-planner",
+    "qAt": 2.4,
+    "aAt": 6.0,
+    "prop": "none"
+   },
+   "chips": [
+    [
+     "Gemini Skills · adults 18+",
+     2.8
+    ],
+    [
+     "Type / + the skill's name",
+     5.4
+    ]
+   ]
+  },
+  {
+   "start": 43.2,
+   "end": 49.5,
+   "label": "06 · ALSO NEW",
+   "src": "Gizbot, Techaeris",
+   "type": "rearphone",
+   "opts": {
+    "wakeAt": 1.8
+   },
+   "chips": [
+    [
+     "Xiaomi 18 Pro · India",
+     0.6
+    ],
+    [
+     "Launch: 7 January",
+     3.6
+    ]
+   ]
+  },
+  {
+   "start": 49.5,
+   "end": 56.35,
+   "label": "07 · FOLLOW",
+   "src": "Aaj Tech",
+   "type": "outro",
+   "opts": {}
+  }
+ ],
+ "captions": [
+  [
+   0.29,
+   "A Christmas card"
+  ],
+  [
+   1.06,
+   "just took over"
+  ],
+  [
+   1.73,
+   "an iPhone,"
+  ],
+  [
+   2.2,
+   "and nobody"
+  ],
+  [
+   2.68,
+   "tapped a thing."
+  ],
+  [
+   4.19,
+   "Security researchers"
+  ],
+  [
+   5.4,
+   "at Calif"
+  ],
+  [
+   5.88,
+   "sent it over AirDrop"
+  ],
+  [
+   7.09,
+   "to an iPhone 18 Pro,"
+  ],
+  [
+   8.3,
+   "as a test."
+  ],
+  [
+   9.69,
+   "A bug let"
+  ],
+  [
+   10.12,
+   "their laptop pretend"
+  ],
+  [
+   11.09,
+   "to be the owner's"
+  ],
+  [
+   11.91,
+   "own iPhone."
+  ],
+  [
+   13.28,
+   "AirDrop trusts"
+  ],
+  [
+   14.09,
+   "your own devices,"
+  ],
+  [
+   15.07,
+   "so the card"
+  ],
+  [
+   15.7,
+   "opened by itself,"
+  ],
+  [
+   16.68,
+   "even on"
+  ],
+  [
+   17.08,
+   "Contacts Only."
+  ],
+  [
+   18.71,
+   "Apple has fixed it"
+  ],
+  [
+   20.4,
+   "in iOS 27.3.1."
+  ],
+  [
+   22.53,
+   "So update now,"
+  ],
+  [
+   23.18,
+   "and switch AirDrop"
+  ],
+  [
+   24.02,
+   "receiving off"
+  ],
+  [
+   24.62,
+   "when you're"
+  ],
+  [
+   25.14,
+   "not using it."
+  ],
+  [
+   26.68,
+   "The catch?"
+  ],
+  [
+   27.99,
+   "This was a lab demo,"
+  ],
+  [
+   29.01,
+   "not a real attack."
+  ],
+  [
+   30.7,
+   "But Calif says"
+  ],
+  [
+   31.37,
+   "some related tricks"
+  ],
+  [
+   32.27,
+   "still work,"
+  ],
+  [
+   32.79,
+   "even after the update."
+  ],
+  [
+   34.72,
+   "Two more launches"
+  ],
+  [
+   35.44,
+   "worth knowing."
+  ],
+  [
+   36.9,
+   "Google's Gemini"
+  ],
+  [
+   37.64,
+   "swapped Gems"
+  ],
+  [
+   38.24,
+   "for Skills."
+  ],
+  [
+   39.56,
+   "Save your instructions"
+  ],
+  [
+   40.61,
+   "once, then type"
+  ],
+  [
+   41.33,
+   "slash and the name"
+  ],
+  [
+   42.2,
+   "in any chat."
+  ],
+  [
+   43.64,
+   "And the"
+  ],
+  [
+   44.1,
+   "Xiaomi 18 Pro,"
+  ],
+  [
+   45.02,
+   "with a second screen"
+  ],
+  [
+   46.34,
+   "on its back,"
+  ],
+  [
+   47.13,
+   "launches in India"
+  ],
+  [
+   48.24,
+   "on January 7."
+  ],
+  [
+   49.9,
+   "Send this to the friend"
+  ],
+  [
+   51.05,
+   "who never updates"
+  ],
+  [
+   51.89,
+   "their iPhone."
+  ],
+  [
+   53.38,
+   "Follow Aaj Tech"
+  ],
+  [
+   54.02,
+   "for the tech that matters."
+  ]
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "voice_source": "Kokoro on Ashima's Mac (default voice and speed, file reel-2026-12-28)",
+ "theme": "city-lights",
+ "note": "Voice sped up 8% (atempo 1.08) in the cloud. Theme city-lights (pick-theme suggested neon-grid; city-lights chosen because the 7:30 PM explainer run was running at the same time and may take neon-grid; city-lights is not one of the last 3 reels' themes and its night skyline suits a Christmas story). New scene types: airdropcard (a laptop fires a Christmas card along an arc to a phone; it unfolds, the padlock springs open and the phone turns red), disguise (a holographic phone outline masks the laptop, a 'Contacts Only' scanner gate turns green and lets the card through) and rearphone (a generic phone turns on a plinth to show a rear mini screen next to two big lenses). One screen-free story; no screen-type scenes. Music at mix.py default 0.32. This is the 27 Dec 7 PM slot: the run fired ~17 h late (scheduled 18:25 IST 27 Dec, fired 11:52 IST 28 Dec), so files are dated 27 Dec to leave tonight's 28 Dec slot free. Hero is a security 'shock' story rather than a launch: it scored higher than the launches found (holiday week, few launches).",
+ "shots": [
+  "Hook: a laptop with a red screen fires a glowing red Christmas card along an arc; it lands on a phone, unfolds to a warning sign, the padlock above the phone springs open and red alarm rings pulse",
+  "How: a holographic phone outline wraps the laptop like a mask ('Your iPhone?'); a 'Contacts Only' scanner gate turns from red to green ('Trusted') and the card glides through to the phone",
+  "Why: big matte 3D '27.3.1' turns slowly; chips: iOS update out 21 Dec, Update now, AirDrop: Receiving Off",
+  "Catch: a vault dial spins and the door swings open with a key floating out ('related tricks still work')",
+  "Also new: a '/trip-planner' bubble is swallowed by the AI orb and an answer bubble rises ('Using your saved skill')",
+  "Also new: a phone on a plinth turns round to show a second screen on its back (clock, then a selfie countdown)",
+  "Follow: the aaj. logo turns"
+ ],
+ "lines": [
+  "A Christmas card just took over an iPhone, and nobody tapped a thing.",
+  "Security researchers at Calif sent it over AirDrop to an iPhone eighteen Pro, as a test.",
+  "A bug let their laptop pretend to be the owner's own iPhone. AirDrop trusts your own devices, so the card opened by itself, even on Contacts Only.",
+  "Apple has fixed it in iOS twenty-seven point three point one. So update now, and switch AirDrop receiving off when you're not using it.",
+  "The catch? This was a lab demo, not a real attack. But Calif says some related tricks still work, even after the update.",
+  "Two more launches worth knowing.",
+  "Google's Gemini swapped Gems for Skills. Save your instructions once, then type slash and the name in any chat.",
+  "And the Xiaomi eighteen Pro, with a second screen on its back, launches in India on January seventh.",
+  "Send this to the friend who never updates their iPhone. Follow Aaj Tech for the tech that matters.\n"
+ ],
+ "sources": [
+  {
+   "name": "AllAboutCookies — Your iPhone's AirDrop privacy setting didn't stop a zero-click hack, researcher finds (25 Dec 2026)",
+   "url": "https://allaboutcookies.org/iphone-airdrop-contacts-only-hack"
+  },
+  {
+   "name": "AndroidPure — iPhone AirDrop zero-click attack shown: get iOS 27.3.1 (25 Dec 2026)",
+   "url": "https://www.androidpure.com/iphone-airdrop-zero-click-attack-calif/"
+  },
+  {
+   "name": "Nacionale — Can someone AirDrop a file to your iPhone without a tap? (25 Dec 2026)",
+   "url": "https://www.nacionale.com/en/articles/can-someone-airdrop-file-iphone-without-tap-ios-27-3-1-certificate-flaw-calif"
+  },
+  {
+   "name": "Pasquale Pillitteri — AirDrop zero-click attack hits iPhone even with Contacts Only (25 Dec 2026)",
+   "url": "https://pasqualepillitteri.it/en/news/47064/airdrop-zero-click-attack-iphone-contacts-only"
+  },
+  {
+   "name": "Apple — Apple security releases (iOS 27.3.1, 21 Dec 2026)",
+   "url": "https://support.apple.com/en-us/100100"
+  },
+  {
+   "name": "Google Gemini Help — About the transition from Gems to skills",
+   "url": "https://support.google.com/gemini/answer/18560919"
+  },
+  {
+   "name": "Google Gemini Help — Create & manage skills for Gemini Apps",
+   "url": "https://support.google.com/gemini/answer/17094296"
+  },
+  {
+   "name": "MLQ.ai — Google swaps Gemini Gems for skills, free for adult personal accounts (26 Dec 2026)",
+   "url": "https://mlq.ai/news/google-swaps-gemini-gems-for-skills-free-for-adult-personal-accounts/"
+  },
+  {
+   "name": "Emergent — Google replaces Gemini Gems with Skills for all users (27 Dec 2026)",
+   "url": "https://emergent.sh/news/google-replaces-gemini-gems-skills"
+  },
+  {
+   "name": "Gizbot — Phones launching in January 2027: iQOO 16, Xiaomi 18 Pro and more (27 Dec 2026)",
+   "url": "https://www.gizbot.com/mobile/news/phones-launching-january-2027-india-iqoo-16-xiaomi-18-pro-redmi-list-130675.html"
+  },
+  {
+   "name": "Techaeris — 2027 Android flagships: Xiaomi adds, Samsung subtracts (27 Dec 2026)",
+   "url": "https://techaeris.com/2026/12/27/2027-android-flagships/"
+  }
+ ],
+ "share_scores": {
+  "AirDrop Christmas-card zero-click iPhone demo (hero)": {
+   "wow": 5,
+   "relevance": 4,
+   "useful": 5,
+   "total": 14
+  },
+  "Gemini Gems become Skills": {
+   "wow": 2,
+   "relevance": 4,
+   "useful": 4,
+   "total": 10
+  },
+  "Xiaomi 18 Pro India launch 7 Jan": {
+   "wow": 3,
+   "relevance": 4,
+   "useful": 3,
+   "total": 10
+  },
+  "Nothing Phone (4c) India launch 28 Dec (skipped: already a quick launch on 26 Dec)": {
+   "wow": 2,
+   "relevance": 5,
+   "useful": 3,
+   "total": 10
+  },
+  "Apple Health Age in iOS 27.3 (skipped: health claims, update from 14 Dec)": {
+   "wow": 3,
+   "relevance": 2,
+   "useful": 2,
+   "total": 7
+  }
+ },
+ "covered_topics_checked": {
+  "instagram_grid": "Chrome Browser 1 (81fd1734) showed instagram.com/aaj__tech signed OUT ('Continue as aaj__tech'); only the 12 newest posts load logged out, all read (captions via each post page's description) back to 22 Dec",
+  "kokoro_scripts": "All 31 inbox/done reel-*.txt and explainer-*.txt read, plus explainer-2026-12-28 (tokenizer/strawberry) from the 7:30 PM run working in parallel",
+  "repo": "posts/ and media/ up to 2026-12-26 (no 27/28 Dec posts); aajlog not read (built-in browser localStorage, not opened)",
+  "overlaps_avoided": [
+   "Nothing Phone (4c) (26 Dec quick launch)",
+   "CERT-In Apple warning not previously covered; Claude widgets (17 Dec)",
+   "Lovable phone apps (18 Dec)",
+   "Meta Muse Network (22 Dec)"
+  ]
+ }
+}

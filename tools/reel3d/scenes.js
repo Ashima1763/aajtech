@@ -445,6 +445,61 @@ function makeEnvelope() {
   g.userData.flap = hinge; return g;
 }
 
+// ---------- AirDrop props (27 Dec 2026) ----------
+// small generic laptop (no logo); screen glows and pulses. userData.tick(t)
+function makeMiniLaptop() {
+  const g = new THREE.Group(), alu = glossy(0x8e8e9c, { metal: 0.95, rough: 0.3 });
+  const base = new THREE.Mesh(new RoundedBoxGeometry(1.6, 0.07, 1.1, 3, 0.03), alu); base.position.y = 0.035; g.add(base);
+  const lid = new THREE.Group(); lid.position.set(0, 0.07, -0.53); lid.rotation.x = -0.28; g.add(lid);
+  const lb = new THREE.Mesh(new RoundedBoxGeometry(1.6, 1.05, 0.05, 3, 0.03), alu); lb.position.y = 0.52; lid.add(lb);
+  const scrM = new THREE.MeshBasicMaterial({ color: new THREE.Color(0xff3344).multiplyScalar(0.6), toneMapped: false });
+  const scr = new THREE.Mesh(new THREE.PlaneGeometry(1.48, 0.93), scrM); scr.position.set(0, 0.52, 0.027); lid.add(scr);
+  for (let i = 0; i < 5; i++) { const l = new THREE.Mesh(new THREE.PlaneGeometry(0.3 + (i * 37 % 50) / 100, 0.04), new THREE.MeshBasicMaterial({ color: 0xffd0d0, toneMapped: false, transparent: true, opacity: 0.6 })); l.position.set(-0.45 + (0.3 + (i * 37 % 50) / 100) / 2, 0.82 - i * 0.12, 0.028); lid.add(l); }
+  g.userData.tick = (t) => { scrM.color.set(0xff3344).multiplyScalar(0.45 + 0.15 * Math.sin(t * 5)); };
+  return g;
+}
+// generic phone standing up with a padlock above it; userData.set(broken 0..1, t) turns the screen red and springs the shackle
+function makeLockPhone() {
+  const g = new THREE.Group();
+  g.add(new THREE.Mesh(new RoundedBoxGeometry(0.95, 1.95, 0.11, 5, 0.13), glossy(0x1d1d28, { metal: 0.85, rough: 0.25 })));
+  const sm = new THREE.MeshBasicMaterial({ color: new THREE.Color(0x1a2a60), toneMapped: false }); const s = new THREE.Mesh(new THREE.PlaneGeometry(0.85, 1.83), sm); s.position.z = 0.058; g.add(s);
+  const lock = new THREE.Group(); lock.position.set(0, 1.35, 0.1); g.add(lock);
+  const gold = glossy(YEL, { metal: 1, rough: 0.2 });
+  lock.add(new THREE.Mesh(new RoundedBoxGeometry(0.42, 0.34, 0.16, 3, 0.05), gold));
+  const sh = new THREE.Group(); sh.position.set(0.12, 0.17, 0); lock.add(sh);
+  const arc = new THREE.Mesh(new THREE.TorusGeometry(0.12, 0.032, 10, 32, Math.PI), glossy(0xd8d8e8, { metal: 1, rough: 0.15 })); arc.position.set(-0.12, 0.04, 0); sh.add(arc);
+  for (const dx of [-0.24, 0]) { const leg = new THREE.Mesh(new THREE.CylinderGeometry(0.032, 0.032, 0.08, 10), glossy(0xd8d8e8, { metal: 1 })); leg.position.set(dx, 0.0, 0); sh.add(leg); }
+  g.userData.set = (b, t) => { sm.color.set(0x1a2a60).lerp(new THREE.Color(0xff2233), b).multiplyScalar(b > 0 ? 0.8 + 0.35 * Math.sin(t * 8) * b : 1); sh.position.y = 0.17 + easeOut(b) * 0.16; sh.rotation.y = easeOut(b) * 1.2; lock.rotation.z = Math.sin(t * 18) * 0.06 * b * (1 - clamp((b - 0.9) * 10)); };
+  return g;
+}
+// folding Christmas card: red cover with a gold star; open(a, t) swings the cover and lights a red warning glow inside
+function makeXmasCard() {
+  const g = new THREE.Group();
+  const coverTex = canvasTex(256, 352, (x, w, h) => { const gr = x.createLinearGradient(0, 0, w, h); gr.addColorStop(0, '#d8263a'); gr.addColorStop(1, '#8a0f22'); x.fillStyle = gr; rr(x, 0, 0, w, h, 18); x.fill();
+    x.strokeStyle = '#ffd36b'; x.lineWidth = 8; rr(x, 12, 12, w - 24, h - 24, 12); x.stroke();
+    x.fillStyle = '#ffd36b'; x.beginPath(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 26 : 62, a = -Math.PI / 2 + i * Math.PI / 5; x.lineTo(w / 2 + Math.cos(a) * r, 120 + Math.sin(a) * r); } x.closePath(); x.fill();
+    x.fillStyle = '#fff'; x.font = FONT(900, 34); x.textAlign = 'center'; x.fillText('Merry', w / 2, 235); x.fillText('Christmas', w / 2, 278);
+    x.fillStyle = 'rgba(255,255,255,0.8)'; for (let i = 0; i < 26; i++) { x.beginPath(); x.arc((i * 71) % w, (i * 113) % h, 3, 0, 7); x.fill(); } });
+  const insideTex = canvasTex(256, 352, (x, w, h) => { x.fillStyle = '#14060a'; rr(x, 0, 0, w, h, 18); x.fill(); x.strokeStyle = '#ff3344'; x.lineWidth = 8; rr(x, 12, 12, w - 24, h - 24, 12); x.stroke();
+    x.fillStyle = '#ff4455'; x.font = FONT(900, 120); x.textAlign = 'center'; x.fillText('⚠', w / 2, 190); x.fillStyle = '#ffd0d0'; x.font = FONT(800, 30); x.fillText('hidden code', w / 2, 260); x.fillText('inside', w / 2, 298); });
+  const W = 0.62, H = 0.85;
+  const back = new THREE.Mesh(new THREE.PlaneGeometry(W, H), new THREE.MeshBasicMaterial({ map: insideTex, side: THREE.DoubleSide, toneMapped: false })); back.position.x = W / 2; g.add(back);
+  const hinge = new THREE.Group(); g.add(hinge);
+  const cover = new THREE.Mesh(new THREE.PlaneGeometry(W, H), new THREE.MeshBasicMaterial({ map: coverTex, side: THREE.FrontSide, toneMapped: false, color: new THREE.Color(0.85, 0.85, 0.85) })); cover.position.set(W / 2, 0, 0.004); hinge.add(cover);
+  const coverBack = new THREE.Mesh(new THREE.PlaneGeometry(W, H), new THREE.MeshBasicMaterial({ color: new THREE.Color(0x8a0f22), side: THREE.FrontSide, toneMapped: false })); coverBack.rotation.y = Math.PI; coverBack.position.set(W / 2, 0, 0.002); hinge.add(coverBack);
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: softDot(), color: new THREE.Color(0xff3344), transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); halo.scale.setScalar(1.6); halo.position.set(W / 2, 0, -0.05); g.add(halo);
+  g.children.forEach((c) => (c.position.x -= W / 2)); hinge.position.x = -W / 2;
+  g.userData.open = (a, t) => { hinge.rotation.y = -a * 2.6; halo.material.opacity = a * (0.55 + 0.15 * Math.sin(t * 7)); };
+  return g;
+}
+// sparkle trail that follows a moving point. tick(t, pos|null)
+function sparkTrail(scene, N) {
+  const pts = new Float32Array(N * 3).fill(-99), g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pts, 3));
+  const m = new THREE.PointsMaterial({ color: new THREE.Color(YEL).multiplyScalar(1.6), size: 0.07, map: softDot(), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false });
+  scene.add(new THREE.Points(g, m)); const hist = [];
+  return { tick(t, pos) { if (pos) hist.unshift([pos.x, pos.y, pos.z, t]); while (hist.length > N) hist.pop(); for (let i = 0; i < N; i++) { const h = hist[i]; if (!h || t - h[3] > 0.6) { pts.set([0, -99, 0], i * 3); continue; } const j = (i * 37 % 11) / 11 - 0.5; pts.set([h[0] + j * 0.12, h[1] - (t - h[3]) * 0.4 + j * 0.08, h[2]], i * 3); } g.attributes.position.needsUpdate = true; m.opacity = 0.9; } };
+}
+
 // ---------- TV / set-top box / router props (22 Dec 2026, Airtel virtual-IPTV reel). Generic, no logos. ----------
 // Smart-TV home screen: "LIVE" row of channel tiles + an apps row; a focus ring hops across the tiles.
 function tvScreen(o = {}) {
@@ -1525,6 +1580,119 @@ const BUILDERS = {
         const ai = easeOut((lt - aAt) / 0.7); ab.visible = lt > aAt; ab.position.set(lerp(0, 0.2, ai), lerp(1.55, 2.85, ai), lerp(0, 0.35, ai)); ab.scale.setScalar(lerp(0.05, 1, ai)); ab.material.opacity = ai;
         qb.quaternion.copy(camera.quaternion); ab.quaternion.copy(camera.quaternion);
         if (prop) { prop.rotation.y = lt * 0.3; prop.position.y = Math.sin(lt * 1.4) * 0.03; }
+      },
+    };
+  },
+
+  // ---------- AirDrop scenes (27 Dec 2026, Christmas-card AirDrop reel). Generic devices, no logos. ----------
+  // airdropcard: a laptop fires a glowing Christmas card along an arc to a phone; the card lands, unfolds, the phone's padlock
+  // springs open and the phone turns red with alarm rings. opts {flyAt, landAt, openAt, camFrom, camTo}
+  airdropcard(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const lap = makeMiniLaptop(); lap.position.set(-0.85, 0.02, -0.7); lap.rotation.y = 0.5; scene.add(lap);
+    const ph = makeLockPhone(); ph.position.set(0.75, 1.15, 0.1); ph.rotation.y = -0.35; scene.add(ph);
+    const card = makeXmasCard(); scene.add(card);
+    const trail = sparkTrail(scene, 70);
+    const rings = [0, 1, 2].map(() => { const m = new THREE.Mesh(new THREE.TorusGeometry(0.9, 0.015, 8, 96), new THREE.MeshBasicMaterial({ color: new THREE.Color(0xff3344).multiplyScalar(2.2), transparent: true, opacity: 0, toneMapped: false })); m.position.copy(ph.position); m.rotation.y = -0.35; scene.add(m); return m; });
+    const flyAt = o.flyAt ?? 0.8, landAt = o.landAt ?? 2.6, openAt = o.openAt ?? 3.2;
+    const P0 = new THREE.Vector3(-0.85, 1.0, -0.4), P2 = new THREE.Vector3(0.65, 1.45, 0.55), P1 = new THREE.Vector3(-0.1, 3.0, 0.3);
+    const curve = new THREE.QuadraticBezierCurve3(P0, P1, P2);
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt); lap.userData.tick(lt);
+        const f = ease(clamp((lt - flyAt) / (landAt - flyAt)));
+        const pos = curve.getPoint(f); card.position.copy(pos); card.visible = lt > flyAt - 0.3;
+        card.scale.setScalar(lt < flyAt ? easeOut((lt - flyAt + 0.3) / 0.3) * 0.7 : lerp(0.7, 0.85, f));
+        card.rotation.set(Math.sin(lt * 2) * 0.15, lerp(0.6, -0.3, f) + (1 - f) * lt * 1.5 * (f < 1 ? 1 : 0), Math.sin(lt * 3) * 0.1 * (1 - f));
+        if (lt > landAt) { const s = easeOut((lt - landAt) / 0.6); card.position.set(lerp(P2.x, -0.1, s), lerp(P2.y, 2.55, s), lerp(P2.z, 1.2, s)); card.scale.setScalar(lerp(0.85, 1.05, s)); card.rotation.set(0, lerp(-0.3, 0.05, s), 0); }
+        card.userData.open(ease(clamp((lt - openAt) / 0.7)), lt);
+        trail.tick(lt, f > 0 && f < 1 ? pos : null);
+        const brk = clamp((lt - openAt - 0.3) / 0.4); ph.userData.set(brk, lt);
+        rings.forEach((m, i) => { const k = ((lt * 0.9 + i / 3) % 1); m.scale.setScalar(0.6 + k * 1.6); m.material.opacity = brk * (1 - k) * 0.8; });
+        const p = ease(lt / dur), a = lerp((o.camFrom ?? -25) * Math.PI / 180, (o.camTo ?? 18) * Math.PI / 180, p), r = lerp(8.4, 7.4, p);
+        camera.position.set(Math.sin(a) * r, lerp(2.6, 2.2, p), Math.cos(a) * r); camera.lookAt(0, 1.6, 0);
+      },
+    };
+  },
+
+  // disguise: a holographic phone outline wraps around the laptop like a mask; a 'Contacts Only' gate scans it, turns green
+  // and lets the card glide through to the phone. opts {maskAt, scanAt, passAt, gateText}
+  disguise(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const lap = makeMiniLaptop(); lap.position.set(-1.2, 0.02, 0); lap.rotation.y = 0.35; lap.scale.setScalar(0.8); scene.add(lap);
+    const holo = new THREE.Group(); holo.position.set(-1.2, 1.35, 0.35); scene.add(holo);
+    const hm = new THREE.LineBasicMaterial({ color: new THREE.Color(TH.c3 ?? BLUE).multiplyScalar(2.2), transparent: true, opacity: 0, toneMapped: false });
+    const hp = new THREE.LineSegments(new THREE.EdgesGeometry(new RoundedBoxGeometry(0.9, 1.85, 0.12, 3, 0.14)), hm); holo.add(hp);
+    const hfill = new THREE.Mesh(new RoundedBoxGeometry(0.9, 1.85, 0.12, 3, 0.14), new THREE.MeshBasicMaterial({ color: new THREE.Color(TH.c3 ?? BLUE).multiplyScalar(0.7), transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); holo.add(hfill);
+    const scan = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 0.03), glow(TH.c3 ?? BLUE, 3)); scan.position.z = 0.08; holo.add(scan);
+    const tag = label(o.maskText || 'Your iPhone?', { size: 46, dot: TH.a1, scale: 0.003 }); tag.position.set(-1.0, 2.6, 0.6); scene.add(tag);
+    // gate
+    const gate = new THREE.Group(); gate.position.set(0.15, 0, 0.2); scene.add(gate);
+    const gMat = glossy(0x2a2a36, { metal: 0.8, rough: 0.3 });
+    for (const s of [-1, 1]) { const pil = new THREE.Mesh(new RoundedBoxGeometry(0.08, 2.6, 0.08, 2, 0.03), gMat); pil.position.set(0, 1.3, s * 0.85); gate.add(pil); }
+    const top = new THREE.Mesh(new RoundedBoxGeometry(0.08, 0.08, 1.78, 2, 0.03), gMat); top.position.set(0, 2.6, 0); gate.add(top);
+    gate.rotation.y = -0.2;
+    const beamMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(0xff3344), transparent: true, opacity: 0.22, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false });
+    const beam = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 2.4), beamMat); beam.position.set(0, 1.3, 0); beam.rotation.y = Math.PI / 2; gate.add(beam);
+    const gtxt = label(o.gateText || 'Contacts Only', { size: 44, dot: '#ff4455', scale: 0.0028 }); gtxt.position.set(0.15, 3.05, 0.25); scene.add(gtxt);
+    const okTxt = label('Trusted ✓', { size: 44, dot: '#33dd77', scale: 0.0028 }); okTxt.position.set(0.15, 3.05, 0.25); scene.add(okTxt);
+    const ph = makeLockPhone(); ph.position.set(1.25, 1.1, -0.1); ph.rotation.y = -0.5; ph.scale.setScalar(0.8); scene.add(ph);
+    const card = makeXmasCard(); card.scale.setScalar(0.55); scene.add(card);
+    const maskAt = o.maskAt ?? 0.6, scanAt = o.scanAt ?? 2.4, passAt = o.passAt ?? 4.2;
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt); lap.userData.tick(lt);
+        const m = easeOut(clamp((lt - maskAt) / 0.8));
+        hm.opacity = m * (0.85 + 0.15 * Math.sin(lt * 9)); hfill.material.opacity = m * 0.18; holo.scale.setScalar(lerp(1.5, 1, m)); holo.rotation.y = 0.35 + (1 - m) * 1.5;
+        scan.position.y = Math.sin(lt * 2.4) * 0.85; scan.visible = m > 0.1; tag.material.opacity = clamp((lt - maskAt - 0.5) / 0.4);
+        const sc = clamp((lt - scanAt) / 0.8); beamMat.color.set(0xff3344).lerp(new THREE.Color(0x33dd77), sc); beamMat.opacity = 0.18 + 0.08 * Math.sin(lt * 7) + sc * 0.08;
+        gtxt.material.opacity = 1 - clamp((lt - scanAt - 0.3) / 0.3); okTxt.material.opacity = clamp((lt - scanAt - 0.3) / 0.3);
+        const f = ease(clamp((lt - passAt) / 1.6));
+        card.visible = lt > passAt - 0.3; card.position.set(lerp(-1.1, 1.15, f), 1.45 + Math.sin(f * Math.PI) * 0.6, lerp(0.5, -0.05, f)); card.rotation.set(0, lerp(0.8, -0.5, f), Math.sin(lt * 3) * 0.1);
+        card.userData.open(clamp((lt - passAt - 1.7) / 0.6), lt);
+        ph.userData.set(clamp((lt - passAt - 2.0) / 0.4), lt);
+        const p = ease(lt / dur), a = lerp(-0.12, 0.22, p), r = lerp(10.6, 9.6, p);
+        camera.position.set(Math.sin(a) * r, lerp(2.9, 2.4, p), Math.cos(a) * r); camera.lookAt(0, 1.5, 0);
+        tag.quaternion.copy(camera.quaternion);
+      },
+    };
+  },
+
+  // rearphone: a generic phone on a turntable turns round to show a small second screen on its back next to two big lenses;
+  // the rear screen wakes and cycles a clock / selfie-countdown. opts {wakeAt, chipText}
+  rearphone(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(38);
+    const ph = new THREE.Group(); ph.position.y = 1.65; scene.add(ph);
+    ph.add(new THREE.Mesh(new RoundedBoxGeometry(1.5, 3.1, 0.18, 6, 0.2), glossy(0x23232e, { metal: 0.85, rough: 0.22 })));
+    const front = new THREE.Mesh(new THREE.PlaneGeometry(1.36, 2.9), new THREE.MeshBasicMaterial({ map: canvasTex(270, 580, (x, w, h) => { const g = x.createLinearGradient(0, 0, w, h); g.addColorStop(0, TH.a1); g.addColorStop(1, '#101030'); x.fillStyle = g; x.fillRect(0, 0, w, h); }), toneMapped: false, color: new THREE.Color(0.6, 0.6, 0.6) }));
+    front.position.z = 0.095; ph.add(front);
+    const island = new THREE.Mesh(new RoundedBoxGeometry(1.28, 0.95, 0.08, 4, 0.18), glossy(0x30303e, { metal: 0.95, rough: 0.18 })); island.position.set(0, 0.92, -0.12); ph.add(island);
+    for (const [dx, dy, r] of [[-0.36, 1.08, 0.2], [-0.36, 0.7, 0.17]]) {
+      const ring = new THREE.Mesh(new THREE.CylinderGeometry(r + 0.04, r + 0.04, 0.06, 40), glossy(0xb8b8c8, { metal: 1, rough: 0.15 })); ring.rotation.x = Math.PI / 2; ring.position.set(dx, dy, -0.17); ph.add(ring);
+      const lens = new THREE.Mesh(new THREE.CylinderGeometry(r, r, 0.07, 40), new THREE.MeshPhysicalMaterial({ color: 0x05050c, metalness: 1, roughness: 0.04, clearcoat: 1 })); lens.rotation.x = Math.PI / 2; lens.position.set(dx, dy, -0.185); ph.add(lens);
+    }
+    const rtex = canvasTex(360, 480, () => {});
+    const rs = new THREE.Mesh(new THREE.PlaneGeometry(0.62, 0.82), new THREE.MeshBasicMaterial({ map: rtex, toneMapped: false })); rs.rotation.y = Math.PI; rs.position.set(0.25, 0.92, -0.165); ph.add(rs);
+    const drawRear = (t, on) => { const { x } = rtex.userData, w = 360, h = 480; x.fillStyle = '#050508'; x.fillRect(0, 0, w, h); if (on <= 0) return;
+      x.globalAlpha = on; const mode = Math.floor(t / 2.2) % 2;
+      if (mode === 0) { x.fillStyle = '#fff'; x.font = FONT(900, 120); x.textAlign = 'center'; x.fillText('7:07', w / 2, 210); x.fillStyle = TH.a1; x.font = FONT(800, 40); x.fillText('JAN 7', w / 2, 290); x.fillStyle = 'rgba(255,255,255,0.75)'; rr(x, 40, 350, w - 80, 80, 30); x.fill(); x.fillStyle = '#111'; x.font = FONT(800, 34); x.fillText('🔔 1 notification', w / 2, 402); }
+      else { const n = 3 - Math.floor((t % 2.2) / 0.73); x.strokeStyle = TH.a1; x.lineWidth = 14; x.beginPath(); x.arc(w / 2, h / 2, 130, 0, 7); x.stroke(); x.fillStyle = '#fff'; x.font = FONT(900, 170); x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(String(Math.max(1, n)), w / 2, h / 2 + 6); x.textBaseline = 'alphabetic'; x.font = FONT(800, 34); x.fillText('SELFIE', w / 2, 70); }
+      x.globalAlpha = 1; rtex.needsUpdate = true; };
+    const glowS = new THREE.Sprite(new THREE.SpriteMaterial({ map: softDot(), color: new THREE.Color(SAF), transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); glowS.scale.setScalar(1.6); glowS.position.set(0.25, 0.92, -0.3); ph.add(glowS);
+    const plinth = new THREE.Mesh(new THREE.CylinderGeometry(1.15, 1.22, 0.1, 64), glossy(0x1a1a26, { metal: 0.8, rough: 0.25 })); plinth.position.y = 0.0; scene.add(plinth);
+    const plRing = new THREE.Mesh(new THREE.TorusGeometry(1.17, 0.012, 8, 128), glow(SAF, 2)); plRing.rotation.x = Math.PI / 2; plRing.position.y = 0.06; scene.add(plRing);
+    const wakeAt = o.wakeAt ?? 1.6;
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt);
+        const turn = ease(clamp(lt / (wakeAt + 0.2)));
+        ph.rotation.y = lerp(0.5, Math.PI - 0.35, turn) + Math.sin(lt * 0.6) * 0.12; ph.position.y = 1.65 + Math.sin(lt * 1.3) * 0.04;
+        const on = clamp((lt - wakeAt) / 0.4); drawRear(lt - wakeAt, on); glowS.material.opacity = on * (0.35 + 0.1 * Math.sin(lt * 4));
+        plRing.rotation.z = lt * 0.5;
+        const p = ease(lt / dur); camera.position.set(lerp(1.4, -0.9, p), lerp(2.3, 2.0, p), lerp(9.4, 8.4, p)); camera.lookAt(0, 1.55, 0);
       },
     };
   },

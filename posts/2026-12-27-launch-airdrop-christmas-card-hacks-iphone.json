@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-27",
+ "time": "19:00",
+ "slot": "7pm",
+ "type": "reel",
+ "format": "launch",
+ "embed_reel": true,
+ "category": "Tech News",
+ "emoji": "🎄",
+ "headline": "A Christmas card just *took over* an iPhone, with *zero taps*",
+ "sub": "Researchers showed an AirDrop bug that let a laptop pose as your own iPhone; Apple's fix is iOS 27.3.1. Plus: Gemini Skills, and the Xiaomi 18 Pro's India date.",
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "On 24 December, security firm Calif published a video of a laptop sending a fake Christmas card over AirDrop to an iPhone 18 Pro on iOS 27.3. The card, a booby-trapped PDF, opened on its own with no tap. Calif says it then took control of the test phone, but those last steps haven't been verified by anyone else, and there's no sign of real attacks."
+   ]
+  },
+  {
+   "heading": "How it works",
+   "points": [
+    "*A certificate bug*: Apple's certificate check skipped a malformed first certificate and accepted the next, genuine one, which belonged to someone else",
+    "*Posing as your phone*: so the laptop passed as one of the owner's own devices, and AirDrop opens files from your own devices automatically",
+    "*Contacts Only didn't help*: the forged identity passed that filter too"
+   ]
+  },
+  {
+   "heading": "Why it matters",
+   "paragraphs": [
+    "Apple's iOS 27.3.1, out since 21 December, fixes the bug (iPhone XS and XR get it in iOS 18.7.13). Update every device on your Apple Account in Settings > General > Software Update. On a device you can't update, set AirDrop to Receiving Off."
+   ],
+   "quote": "If one of your devices is hacked, the attacker can jump from it to all your other devices.",
+   "by": "Stefan Esser, Calif (via AndroidPure)"
+  },
+  {
+   "heading": "The catch",
+   "paragraphs": [
+    "It was a lab demo. But Calif says related tricks still work after the update: an attacker who has already hacked one of your devices could reuse its AirDrop identity against the others, and a separate, undisclosed bug reportedly lets a passing stranger collect that identity. Apple hadn't commented publicly as of 25 December."
+   ]
+  },
+  {
+   "heading": "Also new",
+   "points": [
+    "*Gemini Skills*: Google has replaced Gems with skills, saved instructions you use in any Gemini chat by typing / and the skill's name. Old Gems were converted. Skills are for over-18s on personal Google Accounts, with up to 100 active at once (Google Gemini Help, MLQ.ai)",
+    "*Xiaomi 18 Pro*: with a second screen on its back for notifications and selfies, it launches in India on 7 January with a 6,000mAh battery and Snapdragon 8 Elite Gen 6. Leaks put it at ₹1.6–1.7 lakh, unconfirmed (Gizbot, Techaeris)"
+   ]
+  }
+ ],
+ "question": "Do you leave *AirDrop* on all the time?",
+ "sources": [
+  {
+   "name": "AllAboutCookies — Your iPhone's AirDrop privacy setting didn't stop a zero-click hack, researcher finds (25 Dec 2026)",
+   "url": "https://allaboutcookies.org/iphone-airdrop-contacts-only-hack"
+  },
+  {
+   "name": "AndroidPure — iPhone AirDrop zero-click attack shown: get iOS 27.3.1 (25 Dec 2026)",
+   "url": "https://www.androidpure.com/iphone-airdrop-zero-click-attack-calif/"
+  },
+  {
+   "name": "Nacionale — Can someone AirDrop a file to your iPhone without a tap? (25 Dec 2026)",
+   "url": "https://www.nacionale.com/en/articles/can-someone-airdrop-file-iphone-without-tap-ios-27-3-1-certificate-flaw-calif"
+  },
+  {
+   "name": "Pasquale Pillitteri — AirDrop zero-click attack hits iPhone even with Contacts Only (25 Dec 2026)",
+   "url": "https://pasqualepillitteri.it/en/news/47064/airdrop-zero-click-attack-iphone-contacts-only"
+  },
+  {
+   "name": "Apple — Apple security releases (iOS 27.3.1, 21 Dec 2026)",
+   "url": "https://support.apple.com/en-us/100100"
+  },
+  {
+   "name": "Google Gemini Help — About the transition from Gems to skills",
+   "url": "https://support.google.com/gemini/answer/18560919"
+  },
+  {
+   "name": "Google Gemini Help — Create & manage skills for Gemini Apps",
+   "url": "https://support.google.com/gemini/answer/17094296"
+  },
+  {
+   "name": "MLQ.ai — Google swaps Gemini Gems for skills, free for adult personal accounts (26 Dec 2026)",
+   "url": "https://mlq.ai/news/google-swaps-gemini-gems-for-skills-free-for-adult-personal-accounts/"
+  },
+  {
+   "name": "Emergent — Google replaces Gemini Gems with Skills for all users (27 Dec 2026)",
+   "url": "https://emergent.sh/news/google-replaces-gemini-gems-skills"
+  },
+  {
+   "name": "Gizbot — Phones launching in January 2027: iQOO 16, Xiaomi 18 Pro and more (27 Dec 2026)",
+   "url": "https://www.gizbot.com/mobile/news/phones-launching-january-2027-india-iqoo-16-xiaomi-18-pro-redmi-list-130675.html"
+  },
+  {
+   "name": "Techaeris — 2027 Android flagships: Xiaomi adds, Samsung subtracts (27 Dec 2026)",
+   "url": "https://techaeris.com/2026/12/27/2027-android-flagships/"
+  }
+ ],
+ "captions": {
+  "instagram": "A Christmas card just took over an iPhone, with zero taps 🎄📱\n\nSecurity firm Calif showed it on 24 December, as a lab test on an iPhone 18 Pro.\nHow it worked: a bug let their laptop pretend to be the owner's own iPhone. AirDrop trusts your own devices, so the card, a booby-trapped PDF, opened by itself, even with AirDrop set to Contacts Only. Calif says it then took control of the test phone (those last steps haven't been checked by anyone else yet).\nWhy it matters to you: Apple fixed the main bug in iOS 27.3.1, out since 21 December. Update now in Settings > General > Software Update. Can't update? Set AirDrop to Receiving Off.\nThe catch: it was a demo, not a real attack, but Calif says some related tricks still work even after the update.\n\nAlso new:\n🧠 Google's Gemini swapped Gems for Skills: save your instructions once, then type / and the skill's name in any chat (adults 18+ on personal accounts)\n📱 The Xiaomi 18 Pro, with a second screen on its back, launches in India on 7 January; leaks put it at ₹1.6–1.7 lakh, not confirmed\n\nDo you leave AirDrop on all the time? 👇 Send this to the friend who never updates their iPhone.\n\nSources: Calif via AllAboutCookies, AndroidPure and Nacionale; Apple; Google Gemini Help; MLQ.ai; Gizbot; Techaeris\nVoiceover is AI-generated.\nFollow @aaj__tech for the tech that matters\n\n#tech #ai #technews #aajtech #iphone #cybersecurity #airdrop #ios",
+  "facebook": "A Christmas card just took over an iPhone, with zero taps 🎄📱\n\nSecurity firm Calif showed it on 24 December, as a lab test on an iPhone 18 Pro.\nHow it worked: a bug let their laptop pretend to be the owner's own iPhone. AirDrop trusts your own devices, so the card, a booby-trapped PDF, opened by itself, even with AirDrop set to Contacts Only. Calif says it then took control of the test phone (those last steps haven't been checked by anyone else yet).\nWhy it matters to you: Apple fixed the main bug in iOS 27.3.1, out since 21 December. Update now in Settings > General > Software Update. Can't update? Set AirDrop to Receiving Off.\nThe catch: it was a demo, not a real attack, but Calif says some related tricks still work even after the update.\n\nAlso new:\n🧠 Google's Gemini swapped Gems for Skills: save your instructions once, then type / and the skill's name in any chat (adults 18+ on personal accounts)\n📱 The Xiaomi 18 Pro, with a second screen on its back, launches in India on 7 January; leaks put it at ₹1.6–1.7 lakh, not confirmed\n\nDo you leave AirDrop on all the time? 👇 Send this to the friend who never updates their iPhone.\n\nSources: Calif via AllAboutCookies, AndroidPure and Nacionale; Apple; Google Gemini Help; MLQ.ai; Gizbot; Techaeris\nVoiceover is AI-generated.\nFollow @aaj__tech for the tech that matters\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-27-launch-airdrop-christmas-card-hacks-iphone.html",
+  "threads": "A Christmas card just took over an iPhone, with zero taps 🎄\n\nResearchers showed an AirDrop bug that let a laptop pose as your own iPhone. Apple's fix is iOS 27.3.1, so update now. Plus: Gemini Skills and the Xiaomi 18 Pro's India date.\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-27-launch-airdrop-christmas-card-hacks-iphone.html",
+  "linkedin": "A Christmas card just took over an iPhone, with zero taps.\n\nSecurity firm Calif showed a lab demo where a certificate bug let a laptop pose as the owner's own iPhone, so AirDrop opened a booby-trapped PDF automatically, even on Contacts Only. Apple fixed the main bug in iOS 27.3.1 (21 Dec); Calif says related tricks still work. Plus: Gemini Skills, and the Xiaomi 18 Pro's India launch on 7 January.\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-27-launch-airdrop-christmas-card-hacks-iphone.html\n\n#Cybersecurity #iPhone #AI"
+ }
+}
