@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-29",
+ "time": "13:00",
+ "slot": "1pm",
+ "type": "post",
+ "category": "AI News",
+ "emoji": "📉",
+ "headline": "OpenAI's growth has reportedly *stalled* and its *$1 trillion IPO* is wobbling",
+ "sub": "Revenue stuck near $50 billion a year while costs keep climbing, the FT reports.",
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "OpenAI's revenue growth has slowed and its fourth-quarter results fell short of internal targets, the Financial Times reported this week. Some prospective IPO investors are reportedly having second thoughts, because revenue does not yet justify a valuation of more than $1 trillion.",
+    "The Wall Street Journal had already reported on 3 December that OpenAI's annualized revenue barely moved in November, staying at about $50 billion, while its internal outlook had expected it to be 20% higher."
+   ]
+  },
+  {
+   "heading": "By the numbers",
+   "points": [
+    "*$50 billion*: OpenAI's reported annualized revenue, flat in November",
+    "*$13.5 billion*: what it reportedly spent in its latest quarter",
+    "*$1.25 trillion*: the valuation of its November funding, below the $1.4 trillion it had targeted",
+    "*About $600 billion*: planned spending on computing infrastructure through 2030",
+    "*First half of 2027*: the new IPO target, after filing paperwork in June for a 2026 listing"
+   ]
+  },
+  {
+   "heading": "Why it matters",
+   "paragraphs": [
+    "OpenAI is the poster child of the AI boom, so a slowdown here is watched by everyone building or investing in AI. Investors reportedly want it to cut costs and prove it can earn money from its huge user base. President Greg Brockman told staff that revenue now comes before user numbers, and OpenAI plans to grow advertising, custom AI models and chip sales. ChatGPT ads alone bring in about $3 billion a year, the WSJ reported."
+   ],
+   "quote": "Our most important business metric will be top-line revenue, which also is driven by efficiency",
+   "by": "Greg Brockman, OpenAI (via Financial Times)"
+  },
+  {
+   "heading": "The catch",
+   "paragraphs": [
+    "These figures come from leaked reports, not official accounts, since OpenAI is still a private company. OpenAI has pushed back before, telling the FT that its annualized revenue run rate grew more than 70% in the third quarter."
+   ]
+  }
+ ],
+ "question": "Is the AI boom *slowing down* or just catching its breath?",
+ "sources": [
+  {
+   "name": "SiliconANGLE — Stalled growth and soaring costs reportedly threaten OpenAI's $1T IPO plan, citing the Financial Times (28 Dec 2026)",
+   "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/"
+  },
+  {
+   "name": "Investing.com via Yahoo Finance — OpenAI revenue growth slows as Q4 results miss targets, FT reports (27 Dec 2026)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html"
+  },
+  {
+   "name": "PYMNTS — OpenAI Revenue Hits $50 Billion Wall Ahead of Potential IPO, citing the WSJ (4 Dec 2026)",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-annualized-revenue-stalls-50-billion-dollars-before-potential-ipo/"
+  }
+ ],
+ "carousel": {
+  "category": "AI News",
+  "date": "29 Dec 2026",
+  "emoji": "📉",
+  "headline": "OpenAI's growth has reportedly *stalled* and its *$1 trillion IPO* is wobbling",
+  "sub": "Revenue stuck near $50B a year while costs climb",
+  "source": "Financial Times",
+  "sources": "Financial Times, WSJ",
+  "slides": [
+   {
+    "type": "points",
+    "tag": "What happened",
+    "title": "Why IPO investors are *nervous*",
+    "points": [
+     "Q4 results reportedly missed internal targets",
+     "Revenue barely moved in November",
+     "Some investors are having second thoughts",
+     "IPO target slips to the first half of 2027"
+    ]
+   },
+   {
+    "type": "stats",
+    "tag": "By the numbers",
+    "title": "The *$50 billion* wall",
+    "stats": [
+     [
+      "$50B",
+      "yearly revenue run rate, flat in November"
+     ],
+     [
+      "$13.5B",
+      "spent in a single quarter"
+     ],
+     [
+      "$1.25T",
+      "November valuation, below its $1.4T goal"
+     ]
+    ]
+   },
+   {
+    "type": "quote",
+    "tag": "The new focus",
+    "quote": "Our most important business metric will be top-line revenue, which also is driven by efficiency",
+    "by": "Greg Brockman, OpenAI president (via FT)"
+   },
+   {
+    "type": "text",
+    "tag": "The catch",
+    "title": "These are *leaks*",
+    "body": "OpenAI is private, so these numbers come from reports, not official accounts. OpenAI has told the FT its revenue run rate grew over 70% in Q3, and it is betting on ads, custom AI models and chip sales.",
+    "red": true
+   }
+  ],
+  "question": "Is the AI boom *slowing down* or just catching its breath?"
+ },
+ "captions": {
+  "instagram": "OpenAI's growth has reportedly stalled, and its $1 trillion IPO is wobbling 📉\n\nOpenAI's fourth-quarter results reportedly fell short of internal targets, and some would-be IPO investors are having second thoughts, the Financial Times reports. Annualized revenue was stuck around $50 billion in November, per the WSJ, while OpenAI reportedly spent $13.5 billion in a single quarter.\n\nThe IPO is now aimed at the first half of 2027. President Greg Brockman told staff revenue is now the most important metric, with bets on ads, custom AI models and chip sales. OpenAI has said its run rate grew over 70% in Q3.\n\nIs the AI boom slowing down, or just catching its breath? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Financial Times, WSJ (via SiliconANGLE, Investing.com, PYMNTS)\n\n#AajTech #OpenAI #ChatGPT #IPO #AI #ArtificialIntelligence #AINews #SamAltman #Startups #TechNews #TechNewsIndia #AIBubble #Business",
+  "facebook": "OpenAI's growth has reportedly stalled, and its $1 trillion IPO is wobbling 📉\n\nOpenAI's fourth-quarter results reportedly fell short of internal targets, and some would-be IPO investors are having second thoughts, the Financial Times reports. Annualized revenue was stuck around $50 billion in November, per the WSJ, while OpenAI reportedly spent $13.5 billion in a single quarter.\n\nThe IPO is now aimed at the first half of 2027. President Greg Brockman told staff revenue is now the most important metric, with bets on ads, custom AI models and chip sales. OpenAI has said its run rate grew over 70% in Q3.\n\nIs the AI boom slowing down, or just catching its breath?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-29-openai-growth-stalls-trillion-ipo-wobbles.html",
+  "threads": "OpenAI's growth has reportedly stalled 📉\n\nRevenue stuck near $50B a year, Q4 missed internal targets and $13.5B spent in one quarter, per the FT and WSJ. The $1 trillion IPO is now aimed at early 2027.\n\nIs the AI boom slowing down, or just catching its breath?\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-29-openai-growth-stalls-trillion-ipo-wobbles.html\n\n#OpenAI #AI",
+  "linkedin": "OpenAI's revenue growth has reportedly stalled: annualized revenue sat near $50B in November (WSJ) and Q4 missed internal targets (Financial Times), while the company reportedly spent $13.5B in a single quarter.\n\nSome prospective IPO investors are reportedly rethinking a $1T+ valuation, and the listing is now aimed at H1 2027. Greg Brockman told staff top-line revenue and efficiency now come first.\n\nFor builders, the signal is clear: even at the top of the AI market, the focus is shifting from user growth to unit economics.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-29-openai-growth-stalls-trillion-ipo-wobbles.html\n\n#AI #OpenAI #Startups"
+ }
+}
