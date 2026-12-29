@@ -1,0 +1,46 @@
+{
+ "voice_source": "Kokoro on Ashima's Mac (default voice and speed, file reel-2026-12-29)",
+ "theme": "neon-grid",
+ "note": "Voice sped up 8% (atempo 1.08) in the cloud. Theme neon-grid (pick-theme's choice; never used before, not in the last 3 reels). New scene types: fitband (a generic screenless band turning on a plinth, green sensor windows pulsing with a heartbeat), bandsensors (close-up under the pod: sensor beams feed heart, moon, stress-wave and recovery-ring icons) and billshred (monthly membership bills fall into a shredder while the band turns beside it). chatorb got bubbleW/lookY options. One screen-free reel. Music at mix.py default 0.32. Hero launched 23-24 Dec (holiday week with few launches; coverage continued to 27 Dec).",
+ "shots": [
+  "Hook/launch: a screenless band turns on a glowing plinth, green sensor windows pulsing with a heartbeat",
+  "Price: big 3D 10,000 counts up",
+  "How it works: camera under the pod; sensor beams shoot out to a heart, a sleep moon, a stress wave and a recovery ring",
+  "AI coach: a question bubble is swallowed by the AI orb, which answers",
+  "Why it matters: 'membership ₹/month' bills drop into a shredder and come out as strips while the band turns untouched",
+  "Catch: camera flies down a corridor of DEC / JAN / FEB 2027 monoliths to 'shipping starts'",
+  "Codex: a cloud with the AI orb drops code blocks that stack into an app",
+  "WhatsApp: messages stream past and one opens into a 'Media shared with you' card",
+  "Outro: 3D aaj. logo"
+ ],
+ "lines": [
+  "This fitness band has no screen, and no monthly fee.",
+  "It's the Gabit Band, from the Indian startup behind the Gabit smart ring. Pre-orders are open at ten thousand rupees.",
+  "You just wear it. Its sensors track your heart rate, sleep, stress and recovery, and the battery lasts over eighteen days.",
+  "Then an AI coach in the app explains your numbers, and you can log Indian meals just by speaking.",
+  "Bands like Whoop come with a paid membership. Here, the AI coach is included, with no subscription.",
+  "The catch? It only ships in February, there's no GPS, and nobody outside the company has tested its accuracy yet.",
+  "Two more launches worth knowing.",
+  "In ChatGPT on your iPhone, Codex can now build an iPhone app and show you a live preview, on paid plans.",
+  "And WhatsApp is testing one place for all the photos, videos and links people send you.",
+  "Send this to the friend who's tired of paying for fitness apps. Follow Aaj Tech for the tech that matters."
+ ],
+ "sources": [
+  "https://yourstory.com/2026/12/gabit-launches-new-health-and-fitness-wearable-gabit-band",
+  "https://inc42.com/buzz/gabit-enters-fitness-band-segment-with-subscription-free-tracker/",
+  "https://www.digit.in/news/wearable-devices/gabit-band-launched-in-india-screenless-fitness-tracker-offers-ai-health-coaching-without-a-subscription.html",
+  "https://gizmochina.com/2026/12/27/gabit-band-screenless-fitness-tracker-launched-specs-price/",
+  "https://www.geekman.in/gabit-band-price-india/",
+  "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+  "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android/",
+  "https://www.macobserver.com/news/whatsapp-is-testing-a-new-hub-for-recent-photos-videos-and-links-on-iphone/"
+ ],
+ "share_scores": {
+  "Gabit Band (wow 3, India 5, useful 4)": 12,
+  "WhatsApp shared-media hub (2+5+4)": 11,
+  "Codex iPhone app previews (4+3+3)": 10,
+  "Nothing Phone (4c) India launch (skipped: quick launch on 26 Dec)": 0,
+  "Claude desktop fraud-test removal (not a launch)": 7
+ },
+ "covered_topics_checked": "Instagram @aaj__tech grid (Chrome 81fd1734, signed in as aaj__tech) scrolled to the oldest post (2 Dec) and all reel captions/alt texts read; photo posts matched to repo posts/; all 34 inbox/done reel-*.txt and explainer-*.txt Kokoro scripts; repo posts/ and media/ incl. all launch reels' quick launches; today's 1 PM post (OpenAI growth stalls). aajlog not read (built-in browser not used). No earlier coverage of Gabit, Codex app previews or WhatsApp's media hub found."
+}

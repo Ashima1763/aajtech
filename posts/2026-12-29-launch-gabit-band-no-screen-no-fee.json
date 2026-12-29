@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-29",
+ "time": "19:00",
+ "slot": "7pm",
+ "type": "reel",
+ "format": "launch",
+ "embed_reel": true,
+ "category": "Gadgets",
+ "emoji": "⌚",
+ "headline": "This fitness band has *no screen*, and *no monthly fee*",
+ "sub": "Indian startup Gabit opens pre-orders for its screenless Gabit Band at ₹10,000, with an AI coach and no subscription. Plus: Codex previews iPhone apps in ChatGPT, and WhatsApp tests a hub for shared media.",
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Gabit, the Indian health startup known for its smart ring, has launched the Gabit Band, a fitness band with no display at all. Pre-orders are open only on Gabit's website at an introductory ₹10,000, against an MRP of ₹13,500, and early buyers also get ₹2,000 in Gabit Coins to spend in its store. The first batch is limited, and shipping starts in February 2027. Gabit was founded in 2022 by former Zomato co-founder Gaurav Gupta and Arpana Shahi."
+   ]
+  },
+  {
+   "heading": "How it works",
+   "points": [
+    "*Just wear it*: optical heart-rate sensors, a skin-temperature sensor and a six-axis motion sensor sit under a plain pod on a woven strap, and everything shows up in the phone app (Android and iPhone)",
+    "*What it tracks*: heart rate, HRV, SpO2, breathing rate, skin temperature, sleep stages, recovery, stress, workouts, VO2 max estimates and women's health, according to Gabit",
+    "*AI coach*: an assistant called PEP in the app explains metrics like HRV and recovery and suggests habits, and you can log meals, including Indian dishes, by voice",
+    "*Battery*: Gabit claims more than 18 days from its 210mAh cell; it's 5 ATM water resistant and weighs 26 g with the strap"
+   ]
+  },
+  {
+   "heading": "Why it matters",
+   "paragraphs": [
+    "Screenless bands are about wearing a tracker all day and night without another screen buzzing at you. The bigger pitch is price: Inc42 notes that WHOOP bundles its bands with paid memberships, while Gabit says its band and AI coach need no subscription at all."
+   ],
+   "quote": "From day one, we've looked at health as an ecosystem problem, not a product problem.",
+   "by": "Gaurav Gupta, Gabit (via YourStory)"
+  },
+  {
+   "heading": "The catch",
+   "paragraphs": [
+    "You're paying now for a band that ships in February. There's no screen and no built-in GPS, so runners need their phone for routes, and it stores only about seven days of data, so you have to sync weekly. The 18-day battery and the health numbers are company claims: Geekman points out that nobody outside Gabit has tested its accuracy yet."
+   ]
+  },
+  {
+   "heading": "Also new",
+   "points": [
+    "*Build an iPhone app from your phone*: OpenAI added live iPhone and iPad app previews to Codex Cloud. In ChatGPT on iPhone you describe an app, and a live preview appears next to the chat that you can try and tweak. It's for Plus, Pro and Business users; the preview supports only part of SwiftUI, and installing the real app still needs a Mac with Xcode (9to5Mac)",
+    "*WhatsApp's shared-media hub*: WhatsApp is testing 'Media shared with you', one place for the photos, videos and links you receive in chats, groups and communities. It's with some beta testers on Android and iPhone for now, with more accounts promised over the coming weeks (WABetaInfo, Mac Observer)"
+   ]
+  }
+ ],
+ "question": "Would you pick a *screenless band* over a smartwatch?",
+ "sources": [
+  {
+   "name": "YourStory — Gabit launches new health and fitness wearable, Gabit Band (23 Dec 2026)",
+   "url": "https://yourstory.com/2026/12/gabit-launches-new-health-and-fitness-wearable-gabit-band"
+  },
+  {
+   "name": "Inc42 — Gabit enters fitness band segment with subscription-free tracker (24 Dec 2026)",
+   "url": "https://inc42.com/buzz/gabit-enters-fitness-band-segment-with-subscription-free-tracker/"
+  },
+  {
+   "name": "Digit — Gabit Band launched in India: screenless fitness tracker offers AI health coaching without a subscription (24 Dec 2026)",
+   "url": "https://www.digit.in/news/wearable-devices/gabit-band-launched-in-india-screenless-fitness-tracker-offers-ai-health-coaching-without-a-subscription.html"
+  },
+  {
+   "name": "Gizmochina — Gabit Band screenless fitness tracker launched: specs, price (27 Dec 2026)",
+   "url": "https://gizmochina.com/2026/12/27/gabit-band-screenless-fitness-tracker-launched-specs-price/"
+  },
+  {
+   "name": "Geekman — Gabit Band launched at ₹10,000: no screen, no subscription and 18-day battery, but you wait till February (26 Dec 2026)",
+   "url": "https://www.geekman.in/gabit-band-price-india/"
+  },
+  {
+   "name": "9to5Mac — Codex Cloud adds iPhone and iPad app previews (28 Dec 2026)",
+   "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+  },
+  {
+   "name": "WABetaInfo — WhatsApp is rolling out a hub for recent chat media on Android (28 Dec 2026)",
+   "url": "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android/"
+  },
+  {
+   "name": "The Mac Observer — WhatsApp is testing a new hub for recent photos, videos and links on iPhone (28 Dec 2026)",
+   "url": "https://www.macobserver.com/news/whatsapp-is-testing-a-new-hub-for-recent-photos-videos-and-links-on-iphone/"
+  }
+ ],
+ "captions": {
+  "instagram": "This fitness band has no screen, and no monthly fee ⌚🚫\n\nGabit, the Indian startup behind the Gabit smart ring, just opened pre-orders for the Gabit Band at ₹10,000 (MRP ₹13,500).\n\nYou just wear it. Its sensors track heart rate, HRV, SpO2, sleep, stress and recovery, and Gabit claims 18+ days of battery. An AI coach called PEP in the app explains your numbers, and you can log Indian meals just by speaking.\n\nWhy it matters to you: bands like Whoop come with a paid membership. Here the AI coach is included, with no subscription.\n\nThe catch: it only ships in February 2027, there's no GPS, and nobody outside the company has tested its accuracy yet.\n\nAlso new:\n📱 In ChatGPT on iPhone, Codex can now build an iPhone app and show a live preview (Plus, Pro and Business plans).\n🖼️ WhatsApp is testing \"Media shared with you\", one place for the photos, videos and links people send you (beta).\n\nWould you pick a screenless band over a smartwatch? 👇\n\nSources: YourStory, Inc42, Digit, Gizmochina, Geekman, 9to5Mac, WABetaInfo, Mac Observer.\nVoiceover is AI-generated.\nFollow @aaj__tech for the tech that matters\n\n#tech #ai #technews #aajtech #fitnesstracker #wearables #madeinindia #chatgpt",
+  "facebook": "This fitness band has no screen, and no monthly fee ⌚🚫\n\nGabit, the Indian startup behind the Gabit smart ring, just opened pre-orders for the Gabit Band at ₹10,000 (MRP ₹13,500).\n\nYou just wear it. Its sensors track heart rate, HRV, SpO2, sleep, stress and recovery, and Gabit claims 18+ days of battery. An AI coach called PEP in the app explains your numbers, and you can log Indian meals just by speaking.\n\nWhy it matters to you: bands like Whoop come with a paid membership. Here the AI coach is included, with no subscription.\n\nThe catch: it only ships in February 2027, there's no GPS, and nobody outside the company has tested its accuracy yet.\n\nAlso new:\n📱 In ChatGPT on iPhone, Codex can now build an iPhone app and show a live preview (Plus, Pro and Business plans).\n🖼️ WhatsApp is testing \"Media shared with you\", one place for the photos, videos and links people send you (beta).\n\nWould you pick a screenless band over a smartwatch? 👇\n\nSources: YourStory, Inc42, Digit, Gizmochina, Geekman, 9to5Mac, WABetaInfo, Mac Observer.\nVoiceover is AI-generated.\nFollow @aaj__tech for the tech that matters\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-29-launch-gabit-band-no-screen-no-fee.html",
+  "threads": "This fitness band has no screen, and no monthly fee ⌚ India's Gabit Band is up for pre-order at ₹10,000, with an AI coach included and no subscription. Plus: Codex live iPhone app previews in ChatGPT, and WhatsApp tests a hub for shared media.\nhttps://ashima1763.github.io/aajtech/articles/2026-12-29-launch-gabit-band-no-screen-no-fee.html",
+  "linkedin": "This fitness band has no screen, and no monthly fee.\n\nIndian startup Gabit opened pre-orders for the Gabit Band at ₹10,000: heart rate, HRV, sleep and recovery tracking, 18+ days of claimed battery, and an AI coach with no subscription. It ships in February 2027. Also: OpenAI added live iPhone app previews to Codex in ChatGPT, and WhatsApp is testing a hub for shared media.\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-29-launch-gabit-band-no-screen-no-fee.html\n\n#Technology #Wearables #AI"
+ }
+}

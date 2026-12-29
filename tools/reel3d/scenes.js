@@ -1558,7 +1558,7 @@ const BUILDERS = {
       const tex = canvasTex(1024, H, (x, W, Hh) => { rr(x, 8, 8, W - 16, Hh - 16, 56); x.fillStyle = mine ? 'rgba(245,245,250,0.97)' : 'rgba(16,16,32,0.94)'; x.fill(); x.lineWidth = 6; x.strokeStyle = mine ? 'rgba(255,255,255,1)' : TH.a1; x.stroke();
         x.fillStyle = mine ? '#141420' : '#ffffff'; x.font = FONT(800, 62); x.textAlign = 'left'; x.textBaseline = 'middle'; lines.forEach((l, i) => x.fillText(l, 60, 60 + 40 + i * 78)); });
       const m = new THREE.Mesh(new THREE.PlaneGeometry(w, w * H / 1024), new THREE.MeshBasicMaterial({ map: tex, transparent: true, toneMapped: false, side: THREE.DoubleSide, depthWrite: false })); scene.add(m); return m; };
-    const qb = bubble(o.q || 'Is she drinking more\nwater than usual?', 2.0, true), ab = bubble(o.a || 'Yes: about 30% more\nthan her normal week.', 2.0, false);
+    const BW = o.bubbleW ?? 2.0, qb = bubble(o.q || 'Is she drinking more\nwater than usual?', BW, true), ab = bubble(o.a || 'Yes: about 30% more\nthan her normal week.', BW, false);
     let prop = null; if (o.prop !== 'none') { prop = SHAPES.bowl(); prop.children[1].material = new THREE.MeshStandardMaterial({ color: 0x4cb8ff, roughness: 0.15, metalness: 0.1, emissive: 0x0b3050 }); prop.position.set(0, 0.0, 0.3); prop.scale.setScalar(0.9); scene.add(prop); }
     const N = 60, sp = new Float32Array(N * 3), sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(sp, 3));
     scene.add(new THREE.Points(sg, new THREE.PointsMaterial({ color: YEL, size: 0.06, map: softDot(), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })));
@@ -1569,7 +1569,7 @@ const BUILDERS = {
       update(lt, dur) {
         env.tick(lt); orb.userData.tick(lt * (lt > qAt + 1.1 && lt < aAt ? 2.2 : 1));
         const p = ease(lt / dur), ang = lerp(0.3, -0.25, p);
-        camera.position.set(Math.sin(ang) * lerp(6.4, 5.6, p), lerp(2.2, 1.9, p), Math.cos(ang) * lerp(6.4, 5.6, p)); camera.lookAt(0, 1.6, 0);
+        camera.position.set(Math.sin(ang) * lerp(6.4, 5.6, p), lerp(2.2, 1.9, p) + (o.lookY ?? 1.6) - 1.6, Math.cos(ang) * lerp(6.4, 5.6, p)); camera.lookAt(0, o.lookY ?? 1.6, 0); // lookY (29 Dec): raise to keep the answer bubble below the header
         // question: slides in from the left, hangs, then shrinks into the orb
         const qi = easeOut((lt - qAt) / 0.6), qo = ease((lt - qAt - 1.6) / 0.7);
         qb.visible = lt > qAt && qo < 1; qb.position.set(lerp(lerp(-2.4, -0.25, qi), 0, qo), lerp(2.75, 1.55, qo), lerp(0.4, 0, qo)); qb.scale.setScalar(lerp(1, 0.05, qo) * (0.85 + 0.15 * qi)); qb.material.opacity = qi;
@@ -1827,6 +1827,113 @@ const BUILDERS = {
     };
   },
 
+  // ---------- fitness band scenes (29 Dec 2026, Gabit Band reel). Generic screenless band, no logos. ----------
+  // fitband: a screenless fitness band stands on a glowing plinth and turns; the sensor windows under the pod pulse green with the
+  // heartbeat and pulse rings spread from the pod. opts {spin, camFrom, camTo, rFrom, rTo, pulseAt, bpm}
+  fitband(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const band = makeBand(); band.position.set(0, 1.25, 0); scene.add(band);
+    const plinth = new THREE.Mesh(new THREE.CylinderGeometry(1.05, 1.12, 0.1, 64), glossy(0x1a1a26, { metal: 0.8, rough: 0.25 })); plinth.position.y = 0.04; scene.add(plinth);
+    const plRing = new THREE.Mesh(new THREE.TorusGeometry(1.08, 0.012, 8, 128), glow(SAF, 2)); plRing.rotation.x = Math.PI / 2; plRing.position.y = 0.1; scene.add(plRing);
+    const beam = new THREE.Mesh(new THREE.CylinderGeometry(0.75, 1.0, 1.2, 48, 1, true), new THREE.MeshBasicMaterial({ color: new THREE.Color(SAF).multiplyScalar(0.5), transparent: true, opacity: 0.1, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); beam.position.y = 0.7; scene.add(beam);
+    const pings = [0, 1, 2].map(() => { const m = new THREE.Mesh(new THREE.TorusGeometry(0.75, 0.012, 8, 96), new THREE.MeshBasicMaterial({ color: new THREE.Color(0x3dff8a).multiplyScalar(2), transparent: true, opacity: 0, toneMapped: false })); m.position.copy(band.position); scene.add(m); return m; });
+    const bpm = (o.bpm || 72) / 60, pulseAt = o.pulseAt ?? 0.6;
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt); const p = ease(lt / dur);
+        band.rotation.y = (o.spin ?? 0.45) * lt - 0.6; band.position.y = 1.25 + Math.sin(lt * 1.1) * 0.05; band.rotation.z = Math.sin(lt * 0.7) * 0.05;
+        const on = clamp((lt - pulseAt) / 0.4), beat = beatShape(lt * bpm);
+        band.userData.tick(lt, on * (0.35 + beat));
+        pings.forEach((m, i) => { const k = ((lt * 0.6 + i / 3) % 1); m.scale.setScalar(0.85 + k * 0.7); m.material.opacity = on * (1 - k) * 0.35; m.position.y = band.position.y; m.quaternion.copy(camera.quaternion); });
+        beam.material.opacity = 0.08 + on * 0.05 + beat * 0.04;
+        const a = lerp((o.camFrom ?? 30) * Math.PI / 180, (o.camTo ?? -20) * Math.PI / 180, p), r = lerp(o.rFrom ?? 6.4, o.rTo ?? 5.0, p);
+        camera.position.set(Math.sin(a) * r, lerp(2.3, 1.75, p), Math.cos(a) * r); camera.lookAt(0, 1.25, 0);
+      },
+    };
+  },
+
+  // bandsensors: close-up under the band's pod: its green sensor windows light up and send beams out to 3D icons that pop in one by one
+  // around the band (heart, sleep moon, stress wave, recovery ring). opts {icons:['heart','moon','wave','ring'], iconAt:[...]}
+  bandsensors(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(42);
+    const band = makeBand(); band.position.set(0, 1.5, 0); band.rotation.set(0, 0, 0); scene.add(band);
+    const icons = (o.icons || ['heart', 'moon', 'wave', 'ring']).map((k, i, arr) => {
+      const g = makeHealthIcon(k); const a = -Math.PI / 2 + (i - (arr.length - 1) / 2) * 0.95; g.userData.a = a; scene.add(g);
+      const lg = new THREE.BufferGeometry(); lg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(6), 3));
+      const line = new THREE.Line(lg, new THREE.LineBasicMaterial({ color: new THREE.Color(0x3dff8a).multiplyScalar(1.8), transparent: true, opacity: 0, toneMapped: false })); scene.add(line); g.userData.line = line;
+      const dot = new THREE.Mesh(new THREE.SphereGeometry(0.035, 10, 8), glow(0x3dff8a, 3)); scene.add(dot); g.userData.dot = dot;
+      return g;
+    });
+    const iconAt = o.iconAt || [0.8, 1.6, 2.4, 3.2];
+    const src = new THREE.Vector3();
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt); const p = ease(lt / dur);
+        band.rotation.y = lerp(-0.5, 0.5, p); band.rotation.x = lerp(0.1, -0.05, p); band.position.y = 1.5 + Math.sin(lt * 1.2) * 0.04;
+        const beat = beatShape(lt * 1.2); band.userData.tick(lt, 0.4 + beat);
+        band.userData.sensor.getWorldPosition(src);
+        icons.forEach((g, i) => {
+          const s = easeOut(clamp((lt - iconAt[i]) / 0.5)), a = g.userData.a + Math.sin(lt * 0.5) * 0.06;
+          const R = 1.45; g.position.set(Math.cos(a) * R * 0.9, 1.5 + 1.05 - Math.abs(i - (icons.length - 1) / 2) * 0.32 + Math.sin(lt * 1.5 + i) * 0.04, 0.25 + Math.sin(a) * 0.2);
+          g.position.y = 1.5 + [0.8, 1.05, 1.05, 0.8, 0.95][i % 5] + Math.sin(lt * 1.5 + i) * 0.04;
+          g.position.x = (i - (icons.length - 1) / 2) * 0.6;
+          g.scale.setScalar(Math.max(0.001, s) * (1 + (g.userData.kind === 'heart' ? beat * 0.25 : 0)));
+          g.rotation.y = Math.sin(lt * 0.9 + i) * 0.4; g.userData.tick?.(lt);
+          const pos = g.userData.line.geometry.attributes.position; pos.setXYZ(0, src.x, src.y, src.z); pos.setXYZ(1, g.position.x, g.position.y - 0.25, g.position.z); pos.needsUpdate = true;
+          g.userData.line.material.opacity = s * 0.7;
+          const k = ((lt * 0.9 + i * 0.25) % 1); g.userData.dot.position.lerpVectors(src, new THREE.Vector3(g.position.x, g.position.y - 0.25, g.position.z), k); g.userData.dot.visible = s > 0.5;
+        });
+        const a = lerp(0.35, -0.3, p), r = lerp(6.0, 5.1, p);
+        camera.position.set(Math.sin(a) * r, lerp(1.2, 1.5, p), Math.cos(a) * r); camera.lookAt(0, 1.85, 0);
+      },
+    };
+  },
+
+  // billshred: monthly membership bills drop one by one into a glowing shredder and come out as falling strips, while the band
+  // turns on a small plinth beside it untouched. opts {billText, gap, firstAt, n}
+  billshred(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(42);
+    const SX = -0.5, shred = new THREE.Group(); shred.position.set(SX, 0, 0); scene.add(shred);
+    const body = new THREE.Mesh(new RoundedBoxGeometry(1.3, 0.9, 0.7, 4, 0.08), glossy(0x1d1d2a, { metal: 0.75, rough: 0.3 })); body.position.y = 0.45; shred.add(body);
+    const slot = new THREE.Mesh(new THREE.BoxGeometry(1.0, 0.03, 0.08), glow(SAF, 3)); slot.position.set(0, 0.905, 0); shred.add(slot);
+    const teeth = new THREE.Mesh(new THREE.BoxGeometry(1.0, 0.04, 0.05), glow(YEL, 1.5)); teeth.position.set(0, 0.02, 0.37); shred.add(teeth);
+    const billTex = canvasTex(400, 480, (x, w, h) => { x.fillStyle = '#f4f4f8'; rr(x, 0, 0, w, h, 26); x.fill(); x.fillStyle = TH.a1; rr(x, 0, 0, w, 90, 26); x.fill(); x.fillRect(0, 50, w, 40);
+      x.fillStyle = '#ffffff'; x.font = FONT(900, 44); x.textAlign = 'center'; x.fillText('MEMBERSHIP', w / 2, 62);
+      x.fillStyle = '#0a0a14'; x.font = FONT(900, 74); x.fillText(o.billText || '₹ / month', w / 2, 230);
+      x.fillStyle = '#8a8aa0'; for (let i = 0; i < 4; i++) x.fillRect(60, 300 + i * 38, w - 120 - (i % 2) * 80, 14); });
+    const n = o.n ?? 5, gap = o.gap ?? 1.05, firstAt = o.firstAt ?? 0.3;
+    const bills = Array.from({ length: n }, () => { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.75, 0.9), new THREE.MeshBasicMaterial({ map: billTex, toneMapped: false, side: THREE.DoubleSide, transparent: true, color: new THREE.Color(0.8, 0.8, 0.8) })); scene.add(m); return m; });
+    const NS = 10, strips = bills.map(() => Array.from({ length: NS }, (_, j) => { const s = new THREE.Mesh(new THREE.PlaneGeometry(0.06, 0.5), new THREE.MeshBasicMaterial({ color: j % 3 ? 0xe8e8f0 : new THREE.Color(TH.c1), side: THREE.DoubleSide, transparent: true, toneMapped: false })); scene.add(s); return s; }));
+    const band = makeBand(); band.scale.setScalar(0.55); band.position.set(0.72, 1.05, 0.1); scene.add(band);
+    const ped = new THREE.Mesh(new THREE.CylinderGeometry(0.4, 0.45, 0.5, 48), glossy(0x1a1a26, { metal: 0.8, rough: 0.25 })); ped.position.set(0.72, 0.25, 0.1); scene.add(ped);
+    const pedRing = new THREE.Mesh(new THREE.TorusGeometry(0.42, 0.012, 8, 96), glow(YEL, 2)); pedRing.rotation.x = Math.PI / 2; pedRing.position.set(0.72, 0.5, 0.1); scene.add(pedRing);
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt); const p = ease(lt / dur);
+        band.rotation.y = lt * 0.6; band.position.y = 1.05 + Math.sin(lt * 1.3) * 0.04; band.userData.tick(lt, 0.5 + beatShape(lt * 1.2));
+        let grind = 0;
+        bills.forEach((b, i) => {
+          const t0 = firstAt + i * gap, f = (lt - t0) / 0.9; // falling 0..1, then feeding 1..1.6
+          b.visible = f > 0 && f < 1.6;
+          const y = f < 1 ? lerp(3.3, 1.35, ease(f)) : lerp(1.35, 0.75, (f - 1) / 0.6);
+          b.position.set(SX + Math.sin(i * 2.1) * 0.05 * (1 - clamp(f)), y, 0); b.rotation.set(0, Math.sin(lt * 2 + i) * 0.25 * (1 - clamp(f)), Math.sin(i * 1.7) * 0.2 * (1 - clamp(f)));
+          // clip the part that is inside the shredder: shrink from the bottom
+          const inside = clamp((1.35 - y) / 0.9); b.scale.y = Math.max(0.001, 1 - inside); b.position.y = y + 0.45 * inside;
+          if (f > 1 && f < 1.6) grind = 1;
+          strips[i].forEach((s, j) => { const k = (lt - t0 - 0.9) / 1.2; s.visible = k > 0 && k < 1; const xx = SX - 0.33 + j * 0.073;
+            s.position.set(xx + Math.sin(j * 3.1 + lt * 3) * 0.03 * k, lerp(0.02, -0.9, k * k) , 0.42 + k * 0.25); s.rotation.set(k * (j % 2 ? 1.5 : -1.2), 0, Math.sin(j) * 0.4 * k); s.material.opacity = 1 - k; });
+        });
+        slot.material.color.set(SAF).multiplyScalar(2 + grind * 3 * (0.7 + 0.3 * Math.sin(lt * 30)));
+        body.position.x = grind ? Math.sin(lt * 60) * 0.008 : 0;
+        const a = lerp(0.15, -0.12, p), r = lerp(5.8, 5.1, p);
+        camera.position.set(Math.sin(a) * r + 0.1, lerp(2.3, 2.0, p), Math.cos(a) * r); camera.lookAt(0.1, 1.35, 0);
+      },
+    };
+  },
+
   outro(o, kit) {
     const scene = new THREE.Scene(), env = environment(scene, kit, { key: 0.9, envI: 0.12, rim: 30, ...o.env }), camera = cam(38);
     const grp = new THREE.Group(); grp.position.y = 1.7; scene.add(grp);
@@ -1851,6 +1958,50 @@ const BUILDERS = {
     };
   },
 };
+
+
+// ---------- fitness band (29 Dec 2026): generic screenless band, woven strap + plain pod, 9 green sensor windows underneath ----------
+function beatShape(x) { const u = ((x % 1) + 1) % 1; return Math.exp(-Math.pow((u - 0.1) / 0.035, 2)) + 0.45 * Math.exp(-Math.pow((u - 0.3) / 0.04, 2)); }
+function makeBand() {
+  const g = new THREE.Group();
+  const weave = canvasTex(256, 64, (x, w, h) => { x.fillStyle = '#2a2a36'; x.fillRect(0, 0, w, h); for (let i = -h; i < w; i += 10) { x.strokeStyle = 'rgba(255,255,255,0.12)'; x.lineWidth = 3; x.beginPath(); x.moveTo(i, 0); x.lineTo(i + h, h); x.stroke(); x.strokeStyle = 'rgba(0,0,0,0.35)'; x.beginPath(); x.moveTo(i + h, 0); x.lineTo(i, h); x.stroke(); } x.fillStyle = TH.a1; x.globalAlpha = 0.5; x.fillRect(0, h / 2 - 2, w, 4); });
+  weave.wrapS = weave.wrapT = THREE.RepeatWrapping; weave.repeat.set(10, 1);
+  const strap = new THREE.Mesh(new THREE.TorusGeometry(0.62, 0.055, 16, 120), new THREE.MeshStandardMaterial({ map: weave, roughness: 0.85, metalness: 0.05, color: 0xb8b8c8 }));
+  strap.scale.set(1, 0.82, 3.2); g.add(strap);
+  const pod = new THREE.Group(); pod.position.set(0, 0.62 * 0.82 + 0.02, 0); g.add(pod);
+  const shell = new THREE.Mesh(new RoundedBoxGeometry(0.62, 0.16, 0.36, 5, 0.07), glossy(0x30303c, { metal: 0.9, rough: 0.35 })); pod.add(shell);
+  const top = new THREE.Mesh(new RoundedBoxGeometry(0.56, 0.02, 0.3, 4, 0.01), new THREE.MeshStandardMaterial({ color: 0x15151c, roughness: 0.75, metalness: 0.2 })); top.position.y = 0.08; pod.add(top); // matte top: no screen
+  const accent = new THREE.Mesh(new THREE.BoxGeometry(0.64, 0.012, 0.37), glow(SAF, 1.4)); accent.position.y = -0.02; pod.add(accent);
+  const leds = [];
+  for (let i = 0; i < 9; i++) { const r = i === 4 ? 0 : 0.075, a = (i < 4 ? i : i - 1) * Math.PI / 4; const m = new THREE.Mesh(new THREE.CircleGeometry(0.022, 16), glow(0x3dff8a, 1)); m.rotation.x = Math.PI / 2; m.position.set(Math.cos(a) * r * 1.4, -0.082, Math.sin(a) * r); pod.add(m); leds.push(m); }
+  const sensor = new THREE.Object3D(); sensor.position.set(0, -0.1, 0); pod.add(sensor);
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: softDot(), color: 0x3dff8a, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); halo.scale.setScalar(0.55); halo.position.set(0, -0.1, 0); pod.add(halo);
+  g.userData.sensor = sensor;
+  g.userData.tick = (t, k) => { leds.forEach((m, i) => m.material.color.set(0x3dff8a).multiplyScalar(0.3 + k * (2.2 + 0.4 * Math.sin(t * 5 + i)))); halo.material.opacity = clamp(k) * 0.55; };
+  return g;
+}
+// small 3D health icons for bandsensors
+function makeHealthIcon(kind) {
+  const g = new THREE.Group(); g.userData.kind = kind;
+  const ext = (shape, mat, d = 0.08) => { const m = new THREE.Mesh(new THREE.ExtrudeGeometry(shape, { depth: d, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.015, bevelSegments: 3 }), mat); m.geometry.center(); return m; };
+  if (kind === 'heart') {
+    const s = new THREE.Shape(); s.moveTo(0, -0.2); s.bezierCurveTo(-0.06, -0.13, -0.22, -0.04, -0.22, 0.07); s.bezierCurveTo(-0.22, 0.17, -0.13, 0.22, -0.07, 0.22); s.bezierCurveTo(-0.02, 0.22, 0, 0.19, 0, 0.15); s.bezierCurveTo(0, 0.19, 0.02, 0.22, 0.07, 0.22); s.bezierCurveTo(0.13, 0.22, 0.22, 0.17, 0.22, 0.07); s.bezierCurveTo(0.22, -0.04, 0.06, -0.13, 0, -0.2);
+    g.add(ext(s, new THREE.MeshStandardMaterial({ color: 0xff3b5c, emissive: 0x6a0e22, roughness: 0.35 })));
+  } else if (kind === 'moon') {
+    const s = new THREE.Shape(); s.absarc(0, 0, 0.2, Math.PI * 0.35, Math.PI * 1.65, false); s.absarc(0.1, 0, 0.17, Math.PI * 1.55, Math.PI * 0.45, true);
+    g.add(ext(s, new THREE.MeshStandardMaterial({ color: 0xbfc8ff, emissive: 0x2a3070, roughness: 0.4 })));
+  } else if (kind === 'wave') {
+    const pts = []; for (let i = 0; i <= 40; i++) { const u = i / 40; pts.push(new THREE.Vector3(-0.25 + u * 0.5, Math.sin(u * Math.PI * 4) * 0.09 * (1 - Math.abs(u - 0.5)), 0)); }
+    const tube = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 60, 0.025, 8), new THREE.MeshStandardMaterial({ color: new THREE.Color(YEL), emissive: new THREE.Color(YEL).multiplyScalar(0.25), roughness: 0.4 }));
+    g.add(tube); g.userData.tick = (t) => { tube.rotation.x = Math.sin(t * 2) * 0.3; };
+  } else { // ring: recovery gauge filling up
+    g.add(new THREE.Mesh(new THREE.TorusGeometry(0.17, 0.03, 10, 64), new THREE.MeshStandardMaterial({ color: 0x2a2a3a, roughness: 0.6 })));
+    const arc = new THREE.Mesh(new THREE.TorusGeometry(0.17, 0.04, 10, 64, Math.PI * 1.5), new THREE.MeshStandardMaterial({ color: 0x3dff8a, emissive: 0x0f5a2c, roughness: 0.35 })); arc.rotation.z = Math.PI / 2; g.add(arc);
+    g.userData.tick = (t) => { arc.scale.setScalar(1); arc.rotation.z = Math.PI / 2 + Math.sin(t) * 0.1; };
+  }
+  const disc = new THREE.Mesh(new THREE.CircleGeometry(0.34, 48), new THREE.MeshBasicMaterial({ map: softDot(), color: new THREE.Color(SAF).multiplyScalar(0.6), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); disc.position.z = -0.08; g.add(disc);
+  return g;
+}
 
 // small primitive props used by `signal`
 const SHAPES = {

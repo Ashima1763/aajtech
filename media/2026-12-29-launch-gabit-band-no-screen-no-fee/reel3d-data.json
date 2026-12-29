@@ -1,0 +1,449 @@
+{
+ "date": "29 Dec 2026",
+ "theme": "neon-grid",
+ "end": 58.9,
+ "fps": 30,
+ "renderScale": 0.6667,
+ "headline": "This fitness band has *no screen*, and *no monthly fee*",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 8.05,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "Gabit via YourStory, Inc42, Digit, Gizmochina",
+   "type": "fitband",
+   "opts": {
+    "camFrom": 35,
+    "camTo": -25,
+    "pulseAt": 1.0
+   },
+   "chips": [
+    [
+     "No screen · no subscription",
+     1.2
+    ],
+    [
+     "Gabit Band · India",
+     4.2
+    ]
+   ]
+  },
+  {
+   "start": 8.05,
+   "end": 10.89,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "Gabit via YourStory, Inc42, Digit, Gizmochina",
+   "type": "counter",
+   "opts": {
+    "from": 0,
+    "to": 10000,
+    "countDur": 1.6,
+    "size": 0.5
+   },
+   "chips": [
+    [
+     "₹10,000 pre-order",
+     0.5
+    ],
+    [
+     "MRP ₹13,500 later",
+     1.5
+    ]
+   ]
+  },
+  {
+   "start": 10.89,
+   "end": 18.64,
+   "label": "02 · HOW IT WORKS",
+   "src": "Gabit via YourStory, Inc42, Digit, Gizmochina",
+   "type": "bandsensors",
+   "opts": {
+    "iconAt": [
+     1.4,
+     2.2,
+     3.0,
+     3.8
+    ]
+   },
+   "chips": [
+    [
+     "Heart rate · HRV · SpO2 · sleep",
+     1.5
+    ],
+    [
+     "18+ day battery (company claim)",
+     5.2
+    ]
+   ]
+  },
+  {
+   "start": 18.64,
+   "end": 24.25,
+   "label": "02 · HOW IT WORKS",
+   "src": "Gabit via YourStory, Inc42, Digit, Gizmochina",
+   "type": "chatorb",
+   "opts": {
+    "q": "What does my\nrecovery score mean?",
+    "a": "Here's what changed,\nand one habit to try.",
+    "qAt": 0.2,
+    "aAt": 2.3,
+    "prop": "none",
+    "lookY": 2.15,
+    "bubbleW": 1.7
+   },
+   "chips": [
+    [
+     "AI coach in the app",
+     0.6
+    ],
+    [
+     "Voice meal logging, Indian dishes",
+     2.8
+    ]
+   ]
+  },
+  {
+   "start": 24.25,
+   "end": 30.48,
+   "label": "03 · WHY IT MATTERS",
+   "src": "Gabit via YourStory, Inc42, Digit, Gizmochina",
+   "type": "billshred",
+   "opts": {
+    "billText": "₹ / month",
+    "gap": 1.1,
+    "firstAt": 0.2,
+    "n": 5
+   },
+   "chips": [
+    [
+     "Whoop: paid membership",
+     0.4
+    ],
+    [
+     "Gabit: no subscription",
+     2.9
+    ]
+   ]
+  },
+  {
+   "start": 30.48,
+   "end": 38.29,
+   "label": "04 · THE CATCH",
+   "src": "Gabit via YourStory, Inc42, Digit, Gizmochina, Geekman",
+   "type": "timeline",
+   "opts": {
+    "items": [
+     {
+      "top": "DEC 2026",
+      "emoji": "🛒",
+      "lines": [
+       "Pre-orders",
+       "open"
+      ]
+     },
+     {
+      "top": "JAN 2027",
+      "emoji": "⏳",
+      "lines": [
+       "Still",
+       "waiting"
+      ]
+     },
+     {
+      "top": "FEB 2027",
+      "emoji": "📦",
+      "lines": [
+       "Shipping",
+       "starts"
+      ],
+      "hl": true
+     }
+    ]
+   },
+   "chips": [
+    [
+     "Ships February 2027",
+     1.0
+    ],
+    [
+     "No GPS · no screen",
+     2.9
+    ],
+    [
+     "Accuracy not yet tested outside",
+     4.5
+    ]
+   ]
+  },
+  {
+   "start": 38.29,
+   "end": 47.18,
+   "label": "05 · ALSO NEW",
+   "src": "OpenAI via 9to5Mac",
+   "type": "cloudforge",
+   "opts": {
+    "codeText": "</>",
+    "dropAt": 2.4,
+    "gap": 0.18
+   },
+   "chips": [
+    [
+     "Codex in ChatGPT · iPhone",
+     2.2
+    ],
+    [
+     "Plus, Pro, Business plans",
+     5.0
+    ],
+    [
+     "Installing still needs a Mac",
+     7.0
+    ]
+   ]
+  },
+  {
+   "start": 47.18,
+   "end": 52.25,
+   "label": "06 · ALSO NEW",
+   "src": "WABetaInfo, The Tech Outlook, Mac Observer",
+   "type": "envelopes",
+   "opts": {
+    "findAt": 1.3,
+    "cardTitle": "Media shared with you",
+    "cardLines": [
+     "Photos · Videos",
+     "Links"
+    ]
+   },
+   "chips": [
+    [
+     "WhatsApp beta · some testers",
+     0.4
+    ]
+   ]
+  },
+  {
+   "start": 52.25,
+   "end": 58.9,
+   "label": "07 · FOLLOW",
+   "src": "Aaj Tech",
+   "type": "outro",
+   "opts": {},
+   "chips": []
+  }
+ ],
+ "captions": [
+  [
+   0.32,
+   "This fitness band"
+  ],
+  [
+   1.18,
+   "has no screen, and"
+  ],
+  [
+   2.1,
+   "no monthly fee."
+  ],
+  [
+   3.69,
+   "It's the Gabit Band,"
+  ],
+  [
+   4.92,
+   "from the Indian"
+  ],
+  [
+   5.62,
+   "startup behind the"
+  ],
+  [
+   6.46,
+   "Gabit smart ring."
+  ],
+  [
+   8.05,
+   "Pre-orders are"
+  ],
+  [
+   8.99,
+   "open at ₹10,000."
+  ],
+  [
+   10.89,
+   "You just wear it."
+  ],
+  [
+   12.39,
+   "Its sensors track"
+  ],
+  [
+   13.29,
+   "your heart rate, sleep,"
+  ],
+  [
+   14.5,
+   "stress and recovery,"
+  ],
+  [
+   15.9,
+   "and the battery lasts"
+  ],
+  [
+   17.09,
+   "over 18 days."
+  ],
+  [
+   18.64,
+   "Then an AI"
+  ],
+  [
+   19.11,
+   "coach in the app"
+  ],
+  [
+   19.87,
+   "explains your numbers,"
+  ],
+  [
+   21.26,
+   "and you can"
+  ],
+  [
+   21.8,
+   "log Indian meals"
+  ],
+  [
+   22.57,
+   "just by speaking."
+  ],
+  [
+   24.25,
+   "Bands like Whoop come"
+  ],
+  [
+   25.11,
+   "with a paid membership."
+  ],
+  [
+   26.86,
+   "Here, the AI"
+  ],
+  [
+   27.46,
+   "coach is included,"
+  ],
+  [
+   28.64,
+   "with no subscription."
+  ],
+  [
+   30.48,
+   "The catch?"
+  ],
+  [
+   31.78,
+   "It only"
+  ],
+  [
+   32.18,
+   "ships in February,"
+  ],
+  [
+   33.49,
+   "there's no GPS,"
+  ],
+  [
+   34.81,
+   "and nobody outside"
+  ],
+  [
+   35.63,
+   "the company has tested"
+  ],
+  [
+   36.63,
+   "its accuracy yet."
+  ],
+  [
+   38.29,
+   "Two more"
+  ],
+  [
+   38.63,
+   "launches worth knowing."
+  ],
+  [
+   40.44,
+   "In ChatGPT"
+  ],
+  [
+   41.06,
+   "on your iPhone,"
+  ],
+  [
+   42.34,
+   "Codex can now"
+  ],
+  [
+   43.0,
+   "build an iPhone"
+  ],
+  [
+   43.77,
+   "app and show you"
+  ],
+  [
+   44.58,
+   "a live preview,"
+  ],
+  [
+   45.6,
+   "on paid plans."
+  ],
+  [
+   47.18,
+   "And WhatsApp is"
+  ],
+  [
+   47.88,
+   "testing one place for"
+  ],
+  [
+   48.86,
+   "all the photos,"
+  ],
+  [
+   49.86,
+   "videos and links"
+  ],
+  [
+   50.66,
+   "people send you."
+  ],
+  [
+   52.25,
+   "Send this to"
+  ],
+  [
+   52.83,
+   "the friend who's"
+  ],
+  [
+   53.59,
+   "tired of paying"
+  ],
+  [
+   54.31,
+   "for fitness apps."
+  ],
+  [
+   55.92,
+   "Follow Aaj Tech for"
+  ],
+  [
+   56.74,
+   "the tech that matters."
+  ]
+ ]
+}
