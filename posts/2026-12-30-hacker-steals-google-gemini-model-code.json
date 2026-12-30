@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-30",
+ "time": "13:00",
+ "slot": "1pm",
+ "type": "post",
+ "category": "AI News",
+ "emoji": "🔓",
+ "headline": "A hacker just *stole code* from Google's *Gemini* AI models",
+ "sub": "The break-in hit a Google cloud testing environment over Christmas, Alphabet told US regulators.",
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Google says an unknown attacker broke into a cloud testing environment that hosted its Gemini models and copied code from two of them, Gemini 4 Hydrogen and Gemini 4 Carbon (Reuters, 29 December).",
+    "The intrusion happened on 24 and 25 December. Google says the attacker exploited a vulnerability \"involving an employee credential\", and that it has since blocked the attacker's access. Alphabet disclosed the incident in a Google blog post and in a filing with the US Securities and Exchange Commission."
+   ]
+  },
+  {
+   "heading": "By the numbers",
+   "points": [
+    "*2* Gemini 4 models hit: Hydrogen and Carbon",
+    "*24–25 December*: the two days of the break-in",
+    "*Nearly 2%*: how far Alphabet shares fell at one point on Tuesday, before paring losses (Reuters)"
+   ]
+  },
+  {
+   "heading": "Why it matters",
+   "paragraphs": [
+    "Security experts quoted by Reuters say frontier AI labs have become prime targets, and the most valuable prize would be a model's weights, the trained numbers that make it work. Google says it has seen repeated attempts to access or copy the code of AI models from Google and other AI companies. Reuters also notes that French AI firm Mistral reported a security incident affecting its testing environments two days earlier; it is not known whether the two are linked."
+   ],
+   "quote": "Model weights are considered the crown jewels of the AI trade.",
+   "by": "Juan Andres Guerrero-Saade, SentinelOne (via Reuters)"
+  },
+  {
+   "heading": "The catch",
+   "paragraphs": [
+    "Google has not said how much code was taken, or whether any weights were included. In its filing, Alphabet says it found no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data. The attacker has not been identified; Google says it is working with law enforcement, and the FBI is reportedly investigating."
+   ]
+  }
+ ],
+ "question": "Is your AI provider's *security* something you think about?",
+ "sources": [
+  {
+   "name": "Reuters — Google says attacker stole code of two Gemini AI models in testing environment breach (29 Dec 2026, via Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129"
+  },
+  {
+   "name": "ABC News (Reuters) — Google says hacker stole code of two Gemini AI models in data breach (30 Dec 2026)",
+   "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
+  },
+  {
+   "name": "Yahoo Finance — Google says hacker stole code from 2 Gemini AI models (29 Dec 2026)",
+   "url": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html"
+  }
+ ],
+ "carousel": {
+  "category": "AI News",
+  "date": "30 Dec 2026",
+  "emoji": "🔓",
+  "headline": "A hacker just *stole code* from Google's *Gemini* AI models",
+  "sub": "A Christmas break-in hit Google's cloud testing environment",
+  "source": "Reuters",
+  "sources": "Reuters, Yahoo Finance",
+  "slides": [
+   {
+    "type": "points",
+    "tag": "What happened",
+    "title": "How the *break-in* worked",
+    "points": [
+     "A flaw tied to an employee login",
+     "Way into a cloud testing environment",
+     "Code copied from two Gemini 4 models",
+     "Google says access is now blocked"
+    ]
+   },
+   {
+    "type": "stats",
+    "tag": "By the numbers",
+    "title": "A *Christmas* heist",
+    "stats": [
+     [
+      "2",
+      "Gemini 4 models: Hydrogen & Carbon"
+     ],
+     [
+      "24–25 Dec",
+      "the two days of the break-in"
+     ],
+     [
+      "~2%",
+      "Alphabet's share dip at one point"
+     ]
+    ]
+   },
+   {
+    "type": "quote",
+    "tag": "Why it matters",
+    "quote": "Model weights are considered the crown jewels of the AI trade.",
+    "by": "Guerrero-Saade, SentinelOne (via Reuters)"
+   },
+   {
+    "type": "text",
+    "tag": "The catch",
+    "title": "Still *unanswered*",
+    "body": "Google hasn't said how much code was taken, or whether weights were. It says no customer, user or training data was accessed. The attacker is unknown, and the FBI is reportedly investigating.",
+    "red": true
+   }
+  ],
+  "question": "Is your AI provider's *security* something you think about?"
+ },
+ "captions": {
+  "instagram": "A hacker just stole code from Google's Gemini AI models 🔓\n\nGoogle says an unknown attacker broke into a cloud testing environment on 24–25 December and copied code from two models, Gemini 4 Hydrogen and Gemini 4 Carbon. The way in: a vulnerability involving an employee credential. Access is now blocked.\n\nAlphabet told US regulators it found no sign that customer, user or training data was accessed. But Google hasn't said how much code was taken, or whether model weights, the \"crown jewels\" of AI, were included. Alphabet shares dipped nearly 2% at one point.\n\nIs your AI provider's security something you think about? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Reuters, Yahoo Finance\n\n#AajTech #Google #Gemini #GoogleGemini #AI #ArtificialIntelligence #Cybersecurity #DataBreach #Hacking #InfoSec #Alphabet #TechNews #TechNewsIndia #AINews",
+  "facebook": "A hacker just stole code from Google's Gemini AI models 🔓\n\nGoogle says an unknown attacker broke into a cloud testing environment on 24–25 December and copied code from two models, Gemini 4 Hydrogen and Gemini 4 Carbon. The way in: a vulnerability involving an employee credential. Access is now blocked.\n\nAlphabet told US regulators it found no sign that customer, user or training data was accessed. But Google hasn't said how much code was taken, or whether model weights, the \"crown jewels\" of AI, were included. Alphabet shares dipped nearly 2% at one point.\n\nIs your AI provider's security something you think about?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-30-hacker-steals-google-gemini-model-code.html",
+  "threads": "A hacker just stole code from Google's Gemini AI models 🔓\n\nA Christmas break-in via an employee credential hit a cloud testing environment and copied code from Gemini 4 Hydrogen and Carbon. Google says no user data was touched, but hasn't said if model weights were taken.\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-30-hacker-steals-google-gemini-model-code.html\n\n#AI #Cybersecurity",
+  "linkedin": "Google says an attacker used a vulnerability involving an employee credential to break into a cloud testing environment on 24–25 December and copy code from two Gemini 4 models, Hydrogen and Carbon.\n\nAlphabet's SEC filing reports no signs of model tampering, insider involvement, or access to customer, user or training data. It hasn't said how much code was taken or whether weights were included.\n\nFor builders and security teams: frontier AI labs are now prime targets, and testing environments plus employee credentials are the soft spots to harden.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-30-hacker-steals-google-gemini-model-code.html\n\n#AI #Cybersecurity #Google"
+ }
+}
