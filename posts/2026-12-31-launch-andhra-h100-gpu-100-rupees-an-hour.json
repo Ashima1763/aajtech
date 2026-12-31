@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-31",
+  "time": "19:00",
+  "slot": "7pm",
+  "type": "reel",
+  "format": "launch",
+  "embed_reel": true,
+  "category": "AI News",
+  "emoji": "🖥️",
+  "headline": "A chip worth up to *$40,000*, now *₹100 an hour*",
+  "sub": "Andhra Pradesh's new AI Living Labs lets students, startups and researchers in the state rent a reserved Nvidia H100 for ₹100 an hour. Plus: Gemini reportedly tests offline chat, and WhatsApp's 2027 disco ball.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Andhra Pradesh has opened AI Living Labs, a state-led, not-for-profit platform unveiled by Chief Minister N. Chandrababu Naidu on 28 December. Students, startups and researchers in the state can rent a reserved Nvidia H100 GPU for ₹100 an hour, invoiced monthly, according to the portal's rate card reported by CNBC-TV18 and Business Today. IT Minister Nara Lokesh announced it on X on 30 December."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "points": [
+        "*Sign up and build in the cloud*: registration is at ailivinglabs.ap.gov.in, and the GPU, models and data sit in one signed-in workspace",
+        "*Hosted AI models*: chat, speech-to-text and OCR models including Gemma, Qwen, Sarvam and Indic OCR, with Telugu-first options, through an OpenAI-compatible API",
+        "*Government data*: 28 documented government data APIs, some open and some restricted"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "The H100 is the kind of data-centre chip used to train and run large AI models. Business Today, citing Together AI, says a single H100 can cost $25,000 to $40,000 to buy. Renting one by the hour means a student or a small startup can test an AI idea without owning that hardware."
+      ],
+      "quote": "AI should not be a privilege of a few big companies.",
+      "by": "Nara Lokesh, Andhra Pradesh IT Minister (via Business Today)"
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "It's for people in Andhra Pradesh. The GPU price isn't the whole bill: CPU (₹1,600 per core a month), memory (₹720 per GB a month), storage and managed clusters are charged separately, and AIM notes that project storage keeps billing until the project is removed. The courses, the marketplace for government departments and the community forum are still marked 'coming soon', and the free AI education from Class 6 is a plan for now."
+      ]
+    },
+    {
+      "heading": "Also new",
+      "points": [
+        "*Gemini without internet, reportedly*: Gadgets 360, citing an Android Authority APK teardown, reports that Google is testing an 'offline chat' option in the Gemini app that downloads a Gemma 4 model of about 2.6 GB to your phone. Google hasn't confirmed it, and it isn't live yet",
+        "*WhatsApp's 2027 disco ball*: react to any message with the 🎉 party popper and a disco ball with '2027' and confetti fills the chat, in personal and group chats on Android and iPhone. It's rolling out gradually and will go away after New Year (Economic Times)"
+      ]
+    }
+  ],
+  "question": "What would you build with an *H100* for ₹100 an hour?",
+  "sources": [
+    {
+      "name": "CNBC-TV18 — Andhra Pradesh launches AI Living Labs; students and startups can rent Nvidia H100 GPUs at ₹100/hour (30 Dec 2026)",
+      "url": "https://www.cnbctv18.com/technology/andhra-pradesh-launches-ai-living-labs-students-and-startups-can-rent-nvidia-h100-gpus-at-%E2%82%B9100-hour-20062828.htm"
+    },
+    {
+      "name": "Business Today — 'AI should not be a privilege': Andhra Pradesh offers Nvidia H100 GPU at just Rs 100 an hour (30 Dec 2026)",
+      "url": "https://www.businesstoday.in/india/story/ai-should-not-be-a-privilege-andhra-pradesh-offers-nvidia-h100-gpu-at-just-rs-100-an-hour-576392-2026-12-30"
+    },
+    {
+      "name": "India Today — Andhra Pradesh's AI push: Students can use Nvidia H100 GPUs for Rs 100 an hour (31 Dec 2026)",
+      "url": "https://www.indiatoday.in/education-today/news/story/andhra-pradesh-ai-living-labs-nvidia-h100-access-rs-100-hour-ai-education-class-6-3072383-2026-12-31"
+    },
+    {
+      "name": "Analytics India Magazine — Andhra Pradesh offers NVIDIA H100 GPUs at ₹100 an hour to students, startups (31 Dec 2026)",
+      "url": "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour"
+    },
+    {
+      "name": "Moneycontrol — Andhra Pradesh makes AI computing accessible for students and startups (30 Dec 2026)",
+      "url": "https://www.moneycontrol.com/news/business/startup/andhra-pradesh-makes-ai-computing-accessible-for-students-and-startups-offers-access-to-nvidia-h100-gpus-at-rs-100-an-hour-14113866.html"
+    },
+    {
+      "name": "Gadgets 360 — Google might soon let users chat with Gemini without internet connectivity (30 Dec 2026)",
+      "url": "https://www.gadgets360.com/ai/news/google-gemini-ai-offline-chat-feature-launch-soon-development-report-12529468"
+    },
+    {
+      "name": "Economic Times — How to get the WhatsApp disco ball for 2027 (30 Dec 2026)",
+      "url": "https://m.economictimes.com/news/new-updates/how-to-get-the-whatsapp-disco-ball-for-2027-whatsapp-rolls-out-special-new-year-animation-check-steps-to-activate-it-on-android-and-iphone/articleshow/137160688.cms"
+    }
+  ],
+  "captions": {
+    "instagram": "A chip worth up to $40,000, now ₹100 an hour 🖥️⚡\n\nAndhra Pradesh just launched AI Living Labs. Students, startups and researchers in the state can now rent a reserved Nvidia H100, a chip built to train and run big AI models, for ₹100 an hour.\n\nHow it works: you sign up at ailivinglabs.ap.gov.in and build in the cloud. You also get hosted AI models (Gemma, Qwen, Sarvam, including Telugu-first ones) and 28 government data APIs.\n\nWhy it matters to you: testing an AI idea no longer means buying hardware worth lakhs. Just an hourly bill.\n\nThe catch: it's only for people in Andhra Pradesh, storage, memory and CPUs are billed extra, and the courses are still \"coming soon\".\n\nAlso new:\n📴 Google is reportedly testing offline chat in Gemini, with a ~2.6 GB Gemma 4 model that works without internet (not launched yet).\n🪩 On WhatsApp, react with 🎉 to any message to see a 2027 disco ball. It's rolling out gradually for New Year.\n\nWhat would you build with an H100 for ₹100 an hour? 👇\n\nSources: CNBC-TV18, Business Today, India Today, Analytics India Magazine, Moneycontrol, Gadgets 360, Economic Times.\nVoiceover is AI-generated.\nFollow @aaj__tech for the tech that matters\n\n#tech #ai #technews #aajtech #nvidia #gpu #andhrapradesh #startupindia",
+    "facebook": "A chip worth up to $40,000, now ₹100 an hour 🖥️⚡\n\nAndhra Pradesh just launched AI Living Labs. Students, startups and researchers in the state can now rent a reserved Nvidia H100, a chip built to train and run big AI models, for ₹100 an hour.\n\nHow it works: you sign up at ailivinglabs.ap.gov.in and build in the cloud. You also get hosted AI models (Gemma, Qwen, Sarvam, including Telugu-first ones) and 28 government data APIs.\n\nWhy it matters to you: testing an AI idea no longer means buying hardware worth lakhs. Just an hourly bill.\n\nThe catch: it's only for people in Andhra Pradesh, storage, memory and CPUs are billed extra, and the courses are still \"coming soon\".\n\nAlso new:\n📴 Google is reportedly testing offline chat in Gemini, with a ~2.6 GB Gemma 4 model that works without internet (not launched yet).\n🪩 On WhatsApp, react with 🎉 to any message to see a 2027 disco ball. It's rolling out gradually for New Year.\n\nWhat would you build with an H100 for ₹100 an hour? 👇\n\nSources: CNBC-TV18, Business Today, India Today, Analytics India Magazine, Moneycontrol, Gadgets 360, Economic Times.\nVoiceover is AI-generated.\nFollow @aaj__tech for the tech that matters\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-31-launch-andhra-h100-gpu-100-rupees-an-hour.html\n\n#tech #ai #technews #aajtech",
+    "threads": "A chip worth up to $40,000, now ₹100 an hour ⚡ Andhra Pradesh's new AI Living Labs lets students, startups and researchers in the state rent a reserved Nvidia H100 by the hour. Plus: Gemini reportedly tests offline chat, and WhatsApp's 2027 disco ball.\nhttps://ashima1763.github.io/aajtech/articles/2026-12-31-launch-andhra-h100-gpu-100-rupees-an-hour.html",
+    "linkedin": "A chip worth up to $40,000, now ₹100 an hour.\n\nAndhra Pradesh has launched AI Living Labs: students, startups and researchers in the state can rent a reserved Nvidia H100 for ₹100 an hour, use hosted models (Gemma, Qwen, Sarvam, including Telugu-first ones) and build on 28 government data APIs. Storage, memory and CPU are billed separately, and courses are still marked \"coming soon\". Also: Google is reportedly testing offline chat in Gemini, and WhatsApp is rolling out a 2027 disco-ball reaction.\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-31-launch-andhra-h100-gpu-100-rupees-an-hour.html\n\n#AI #Startups #India"
+  }
+}

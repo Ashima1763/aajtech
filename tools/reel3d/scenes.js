@@ -1934,6 +1934,107 @@ const BUILDERS = {
     };
   },
 
+  // ---------- 31 Dec 2026 (Andhra Pradesh AI Living Labs reel) ----------
+  // gpucard: a generic data-centre GPU card (no logos) hovers and turns, its two fans spinning and an edge light pulsing; a price
+  // tag hangs under it and flips from the buy price to the rent price. opts {front:['$40,000','to buy'], back:['₹100 / hr','to rent'],
+  // flipAt, camFrom, camTo (deg)}
+  gpucard(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const card = new THREE.Group(); card.position.set(0, 2.15, 0); scene.add(card);
+    const shell = glossy(0x22232e, { metal: 0.85, rough: 0.25 });
+    const body = new THREE.Mesh(new RoundedBoxGeometry(2.5, 0.5, 1.05, 4, 0.06), shell); card.add(body);
+    // top shroud with two fan wells
+    const shroudTex = canvasTex(1024, 432, (x, w, h) => { x.fillStyle = '#15151f'; x.fillRect(0, 0, w, h);
+      x.strokeStyle = `rgba(${TH.r1},0.55)`; x.lineWidth = 6; for (let i = 0; i < 9; i++) { x.beginPath(); x.moveTo(470 + i * 10, 40); x.lineTo(430 + i * 10, h - 40); x.stroke(); }
+      x.fillStyle = '#0b0b12'; [[250, h / 2], [774, h / 2]].forEach(([cx, cy]) => { x.beginPath(); x.arc(cx, cy, 190, 0, 7); x.fill(); }); });
+    const top = new THREE.Mesh(new THREE.PlaneGeometry(2.42, 1.0), new THREE.MeshStandardMaterial({ map: shroudTex, roughness: 0.35, metalness: 0.6 })); top.rotation.x = -Math.PI / 2; top.position.y = 0.252; card.add(top);
+    const fans = [-0.59, 0.59].map((fx) => {
+      const f = new THREE.Group(); f.position.set(fx, 0.27, 0); card.add(f);
+      const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.05, 32), glossy(0x30313f, { metal: 0.9 })); f.add(hub);
+      const cap = new THREE.Mesh(new THREE.CircleGeometry(0.07, 32), glow(SAF, 1.6)); cap.rotation.x = -Math.PI / 2; cap.position.y = 0.03; f.add(cap);
+      for (let k = 0; k < 9; k++) { const b = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.012, 0.11), glossy(0x3a3b4c, { metal: 0.7, rough: 0.35 })); b.position.set(Math.cos(k / 9 * Math.PI * 2) * 0.24, 0, Math.sin(k / 9 * Math.PI * 2) * 0.24); b.rotation.set(0.45, -k / 9 * Math.PI * 2, 0); f.add(b); }
+      const ring = new THREE.Mesh(new THREE.TorusGeometry(0.43, 0.014, 8, 96), glow(SAF, 1.4)); ring.rotation.x = Math.PI / 2; f.add(ring);
+      return f;
+    });
+    // glowing edge strip, side heatsink fins and gold connector fingers
+    const strip = new THREE.Mesh(new THREE.BoxGeometry(2.3, 0.04, 0.02), glow(SAF, 2.5)); strip.position.set(0, 0.12, 0.53); card.add(strip);
+    for (let i = 0; i < 26; i++) { const fin = new THREE.Mesh(new THREE.BoxGeometry(0.02, 0.3, 0.98), glossy(0x8d8fa3, { metal: 1, rough: 0.3 })); fin.position.set(-1.12 + i * 0.09, -0.05, 0); card.add(fin); }
+    const pcb = new THREE.Mesh(new THREE.BoxGeometry(2.3, 0.05, 0.9), glossy(0x0f2a1c, { metal: 0.2, rough: 0.5 })); pcb.position.y = -0.27; card.add(pcb);
+    const gold = new THREE.Mesh(new THREE.BoxGeometry(1.2, 0.06, 0.06), glossy(0xd4a648, { metal: 1, rough: 0.2 })); gold.position.set(-0.2, -0.3, 0.47); card.add(gold);
+    const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: softDot(), color: new THREE.Color(SAF).multiplyScalar(0.6), transparent: true, opacity: 0.35, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); halo.scale.set(5, 2.4, 1); halo.position.set(0, 2.15, -0.8); scene.add(halo);
+    // price tag: two single-sided faces back to back, hung on a string under the card
+    const tagFace = (big, small, hl) => canvasTex(560, 400, (x, w, h) => { x.fillStyle = hl ? TH.a1 : '#f2f2f6'; rr(x, 6, 6, w - 12, h - 12, 46); x.fill();
+      x.fillStyle = hl ? '#ffffff' : '#0a0a14'; x.beginPath(); x.arc(70, 70, 24, 0, 7); x.fill();
+      x.textAlign = 'center'; x.font = FONT(900, big.length > 6 ? 96 : 116); x.fillText(big, w / 2 + 14, 230);
+      x.font = FONT(800, 54); x.fillStyle = hl ? 'rgba(255,255,255,0.9)' : '#5a5a70'; x.fillText(small, w / 2 + 14, 320); });
+    const F = o.front || ['$40,000', 'to buy'], B = o.back || ['₹100 / hr', 'to rent'];
+    const tag = new THREE.Group(); tag.position.set(0.15, 1.0, 0.35); scene.add(tag); tag.scale.setScalar(0.85);
+    const mk = (tex) => new THREE.Mesh(new THREE.PlaneGeometry(1.4, 1.0), new THREE.MeshBasicMaterial({ map: tex, toneMapped: false, color: new THREE.Color(0.92, 0.92, 0.92) }));
+    const fr = mk(tagFace(F[0], F[1], false)); tag.add(fr); const bk = mk(tagFace(B[0], B[1], true)); bk.rotation.y = Math.PI; tag.add(bk);
+    const str = new THREE.Mesh(new THREE.CylinderGeometry(0.006, 0.006, 0.75, 6), glow(0xdddde8, 1)); scene.add(str);
+    const flipAt = o.flipAt ?? 2.2;
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt); const p = ease(lt / dur);
+        card.rotation.y = lerp(-0.55, 0.35, p) + Math.sin(lt * 0.8) * 0.05; card.rotation.x = 0.42 + Math.sin(lt * 0.6) * 0.04; card.position.y = 2.15 + Math.sin(lt * 1.1) * 0.05;
+        fans.forEach((f, i) => { f.rotation.y = lt * (9 + i * 1.3); });
+        strip.material.color.set(SAF).multiplyScalar(1.6 + 1.2 * (0.5 + 0.5 * Math.sin(lt * 3)));
+        const fl = ease((lt - flipAt) / 0.7), pop = clamp((lt - flipAt - 0.55) / 0.3);
+        tag.rotation.y = fl * Math.PI + Math.sin(lt * 1.6) * 0.12 * (1 - fl * 0.5); tag.rotation.z = Math.sin(lt * 1.3) * 0.05;
+        tag.scale.setScalar(0.85 * (1 + Math.sin(pop * Math.PI) * 0.12));
+        tag.position.y = 1.0 + Math.sin(lt * 1.1) * 0.04; str.position.set(tag.position.x, tag.position.y + 0.85, tag.position.z - 0.1);
+        halo.material.opacity = 0.25 + 0.15 * fl;
+        const a = lerp((o.camFrom ?? 25) * Math.PI / 180, (o.camTo ?? -15) * Math.PI / 180, p), r = lerp(6.6, 5.4, p);
+        camera.position.set(Math.sin(a) * r, lerp(2.6, 2.1, p), Math.cos(a) * r); camera.lookAt(0, 1.45, 0);
+      },
+    };
+  },
+
+  // discoball: a party popper pops, confetti bursts out and falls, a mirror disco ball spins with light beams sweeping, and an
+  // extruded year rises under it. opts {year:'2027', popAt, yearAt}
+  discoball(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, { envI: 0.6, ...o.env }), camera = cam(42);
+    const ballG = new THREE.Group(); ballG.position.set(0.25, 2.4, 0); scene.add(ballG);
+    const ballGeo = new THREE.SphereGeometry(0.62, 28, 18).toNonIndexed(); const cols = []; const r0 = rng(9);
+    for (let i = 0; i < ballGeo.attributes.position.count / 3; i++) { const k = 0.75 + r0() * 0.35; for (let j = 0; j < 3; j++) cols.push(k, k, Math.min(1, k * 1.04)); }
+    ballGeo.setAttribute('color', new THREE.Float32BufferAttribute(cols, 3));
+    const ball = new THREE.Mesh(ballGeo, new THREE.MeshStandardMaterial({ color: 0xe8ecff, metalness: 1, roughness: 0.08, flatShading: true, vertexColors: true, envMapIntensity: 1.6 })); ballG.add(ball);
+    const grid = new THREE.Mesh(new THREE.SphereGeometry(0.625, 28, 18), new THREE.MeshBasicMaterial({ color: 0x05050a, wireframe: true, transparent: true, opacity: 0.55 })); ballG.add(grid);
+    const chain = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 3, 6), glossy(0xb8bccc, { metal: 1 })); chain.position.set(0.25, 2.4 + 0.62 + 1.5, 0); scene.add(chain);
+    const ballHalo = new THREE.Sprite(new THREE.SpriteMaterial({ map: softDot(), color: new THREE.Color(SAF), transparent: true, opacity: 0.45, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); ballHalo.scale.setScalar(3.2); ballG.add(ballHalo);
+    // sweeping light beams
+    const beams = Array.from({ length: 7 }, (_, i) => { const m = new THREE.Mesh(new THREE.ConeGeometry(0.16, 3.2, 16, 1, true), new THREE.MeshBasicMaterial({ color: new THREE.Color(i % 2 ? YEL : SAF).multiplyScalar(0.6), transparent: true, opacity: 0.16, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); m.geometry.translate(0, -1.6, 0); m.rotation.order = 'YXZ'; ballG.add(m); return m; });
+    // party popper (emoji sprite)
+    const popTex = canvasTex(256, 256, (x, w, h) => { x.font = '200px "Noto Color Emoji"'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('🎉', w / 2, h / 2 + 10); });
+    const popper = new THREE.Sprite(new THREE.SpriteMaterial({ map: popTex, transparent: true, depthWrite: false, toneMapped: false })); popper.position.set(-0.95, 1.35, 0.6); scene.add(popper);
+    // confetti: deterministic burst from the popper, then flutter down
+    const N = 240, r = rng(21), palette = [SAF, YEL, BLUE, 0xff4fa3, 0x3dff8a, 0xffffff];
+    const conf = Array.from({ length: N }, (_, i) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.07, 0.11), new THREE.MeshBasicMaterial({ color: new THREE.Color(palette[i % palette.length]).multiplyScalar(1.15), side: THREE.DoubleSide, toneMapped: false })); scene.add(m);
+      const ang = 0.35 + r() * 1.25; return { m, vx: Math.cos(ang) * (1.2 + r() * 2.4), vy: 2.2 + r() * 3.0, vz: (r() - 0.5) * 1.6, ph: r() * 6.28, sp: 3 + r() * 5, delay: r() * 0.25, drift: (r() - 0.5) * 0.6 }; });
+    // the year
+    const yg = new TextGeometry(o.year || '2027', { font: kit.font, size: 0.42, depth: 0.16, curveSegments: 6, bevelEnabled: true, bevelThickness: 0.03, bevelSize: 0.018, bevelSegments: 3 }); yg.center();
+    const year = new THREE.Mesh(yg, numMats()); scene.add(year);
+    const popAt = o.popAt ?? 0.4, yearAt = o.yearAt ?? 1.0;
+    return {
+      scene, camera, illustration: false,
+      update(lt, dur) {
+        env.tick(lt); const p = ease(lt / dur);
+        ball.rotation.y = lt * 0.9; grid.rotation.y = lt * 0.9; ballG.position.y = 2.4 + Math.sin(lt * 1.2) * 0.03;
+        beams.forEach((b, i) => { b.rotation.y = lt * 0.8 + i * (Math.PI * 2 / beams.length); b.rotation.x = Math.PI * 0.62 + Math.sin(lt * 0.9 + i) * 0.25; b.material.opacity = 0.1 + 0.08 * (0.5 + 0.5 * Math.sin(lt * 4 + i * 1.7)); });
+        const pk = clamp((lt - popAt + 0.3) / 0.3); popper.scale.setScalar(Math.max(0.001, 0.62 * easeOut(pk) * (1 + 0.25 * Math.exp(-Math.max(0, lt - popAt) * 6)))); popper.material.rotation = -0.3 + Math.sin(lt * 2) * 0.08;
+        conf.forEach((c) => { const t = lt - popAt - c.delay; c.m.visible = t > 0; if (t <= 0) return;
+          const tb = Math.min(t, 0.6), tf = Math.max(0, t - 0.6);
+          const x = -0.95 + c.vx * tb * (1 - tb * 0.6) + c.drift * tf + Math.sin(c.ph + t * 2.2) * 0.12 * Math.min(1, tf);
+          const y = 1.35 + c.vy * tb - 3.2 * tb * tb - 0.55 * tf; const z = 0.6 + c.vz * tb;
+          c.m.position.set(x, Math.max(-0.5, y), z); c.m.rotation.set(c.ph + t * c.sp, c.ph * 2 + t * c.sp * 0.7, t * 2); });
+        const ya = easeOut((lt - yearAt) / 0.8); year.visible = ya > 0; year.position.set(0.25, lerp(0.6, 1.3, ya), 0.25); year.scale.setScalar(Math.max(0.001, ya)); year.rotation.y = Math.sin(lt * 0.9) * 0.3;
+        const a = lerp(0.35, -0.25, p), R = lerp(6.2, 5.3, p);
+        camera.position.set(Math.sin(a) * R, lerp(1.0, 1.9, p), Math.cos(a) * R); camera.lookAt(0.1, lerp(1.55, 1.7, p), 0);
+      },
+    };
+  },
+
   outro(o, kit) {
     const scene = new THREE.Scene(), env = environment(scene, kit, { key: 0.9, envI: 0.12, rim: 30, ...o.env }), camera = cam(38);
     const grp = new THREE.Group(); grp.position.y = 1.7; scene.add(grp);

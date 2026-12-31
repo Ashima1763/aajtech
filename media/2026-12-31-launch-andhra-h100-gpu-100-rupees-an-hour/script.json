@@ -1,0 +1,48 @@
+{
+ "voice_source": "Kokoro on Ashima's Mac (default voice and speed, file reel-2026-12-31)",
+ "theme": "deep-space",
+ "note": "Voice sped up 8% (atempo 1.08) in the cloud. Theme deep-space (pick-theme's choice; never used before, not in the last 3 reels). New scene types: gpucard (a generic two-fan data-centre GPU card turning with spinning fans, with a price tag that flips from '$40,000 to buy' to '₹100 / hr to rent') and discoball (a party popper bursts confetti, a mirror ball spins with sweeping light beams, '2027' rises). signal used with srcShape orb; no screen scenes. Music at mix.py default 0.32. This 7 PM run fired late (scheduled 30 Dec 18:25 IST, ran 31 Dec 14:10 IST) and is filed under 31 Dec.",
+ "shots": [
+  "Hook: a GPU card turns, fans spinning; its price tag '$40,000 to buy' flips to '₹100 / hr to rent'",
+  "Launch: point-cloud Earth turns and zooms to a glowing Andhra Pradesh marker",
+  "H100: a glowing processor with 'H100' on the die, pulses racing along its traces",
+  "How it works: the AI orb beams data arcs out to 'Billed by the hour', '28 govt data APIs' and 'Hosted AI models'",
+  "Why it matters: a big 3D 100 counts up, 'rupees an hour'",
+  "Catch: camera flies past monoliths ONLY IN Andhra Pradesh / EXTRA COST storage, memory, CPU / COURSES coming soon",
+  "Gemini offline: a 'No internet. Can you still help?' bubble is swallowed by the AI orb, which answers 'Yes. I'm running on your phone.'",
+  "WhatsApp: a party popper bursts confetti, a disco ball spins and 2027 rises",
+  "Outro: 3D aaj. logo"
+ ],
+ "lines": [
+  "This AI chip costs up to forty thousand dollars. Now you can rent it for a hundred rupees an hour.",
+  "Andhra Pradesh just opened AI Living Labs. Students, startups and researchers in the state can rent a reserved Nvidia H one hundred, a chip built to train big AI models.",
+  "You sign up online and build in the cloud. You also get hosted AI models, including Telugu-first ones, and twenty-eight government data A P Is.",
+  "So your AI idea no longer needs hardware worth lakhs. Just an hourly bill.",
+  "The catch? It's only for people in Andhra Pradesh. Storage, memory and C P Us cost extra, and the courses are still coming soon.",
+  "Two more launches worth knowing.",
+  "Google is reportedly testing offline chat in Gemini, with a two point six gigabyte model that works without internet.",
+  "And on WhatsApp, react with the party popper emoji to see a twenty twenty-seven disco ball. It's rolling out now.",
+  "Send this to the friend who wants to build AI. Follow Aaj Tech for the tech that matters."
+ ],
+ "sources": [
+  "https://www.cnbctv18.com/technology/andhra-pradesh-launches-ai-living-labs-students-and-startups-can-rent-nvidia-h100-gpus-at-%E2%82%B9100-hour-20062828.htm",
+  "https://www.businesstoday.in/india/story/ai-should-not-be-a-privilege-andhra-pradesh-offers-nvidia-h100-gpu-at-just-rs-100-an-hour-576392-2026-12-30",
+  "https://www.indiatoday.in/education-today/news/story/andhra-pradesh-ai-living-labs-nvidia-h100-access-rs-100-hour-ai-education-class-6-3072383-2026-12-31",
+  "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour",
+  "https://www.moneycontrol.com/news/business/startup/andhra-pradesh-makes-ai-computing-accessible-for-students-and-startups-offers-access-to-nvidia-h100-gpus-at-rs-100-an-hour-14113866.html",
+  "https://www.gadgets360.com/ai/news/google-gemini-ai-offline-chat-feature-launch-soon-development-report-12529468",
+  "https://m.economictimes.com/news/new-updates/how-to-get-the-whatsapp-disco-ball-for-2027-whatsapp-rolls-out-special-new-year-animation-check-steps-to-activate-it-on-android-and-iphone/articleshow/137160688.cms"
+ ],
+ "share_scores": {
+  "Andhra Pradesh AI Living Labs, H100 at ₹100/hr (wow 4, India 5, useful 4)": 13,
+  "WhatsApp 2027 disco ball (2+5+4)": 11,
+  "Gemini offline chat, reportedly testing (4+5+2)": 11,
+  "ByteDance SeedWorld (4+2+1, enterprise waitlist only)": 7,
+  "Grok 5 beta (3+2+1, select users, weak sources)": 6,
+  "Hermes Mobile app (2+2+2)": 6,
+  "Nothing Phone (4c) (skipped: quick launch 26 Dec)": 0,
+  "Codex iPhone app previews (skipped: quick launch 29 Dec)": 0,
+  "Google Connected Apps India (skipped: hero 24 Dec)": 0
+ },
+ "covered_topics_checked": "Instagram @aaj__tech grid (Chrome 81fd1734, signed in as aaj__tech; e3fad4b3 not connected) scrolled to the oldest post (2 Dec), all 63 posts: reel captions from alt text, photo posts read from their cover headlines and matched to repo posts/; all 36 inbox/done reel-*.txt and explainer-*.txt Kokoro scripts plus today's explainer-2026-12-31 (why WhatsApp doesn't crash at New Year: a different story from the disco-ball feature); repo posts/ and media/ incl. all launch reels' quick launches; today's 1 PM post (PlayStation AI training). aajlog: not present in this Chrome's localStorage."
+}

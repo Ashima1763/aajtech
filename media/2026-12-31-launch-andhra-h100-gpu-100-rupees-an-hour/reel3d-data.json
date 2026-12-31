@@ -1,0 +1,467 @@
+{
+ "date": "31 Dec 2026",
+ "theme": "deep-space",
+ "end": 62.58,
+ "fps": 30,
+ "renderScale": 0.6667,
+ "headline": "A chip worth up to *$40,000*, now *₹100 an hour*",
+ "captions": [
+  [
+   0.32,
+   "This AI chip"
+  ],
+  [
+   0.91,
+   "costs up to"
+  ],
+  [
+   1.45,
+   "$40,000."
+  ],
+  [
+   3.38,
+   "Now you can"
+  ],
+  [
+   4.07,
+   "rent it for"
+  ],
+  [
+   4.76,
+   "₹100 an hour."
+  ],
+  [
+   6.42,
+   "Andhra Pradesh just opened"
+  ],
+  [
+   7.81,
+   "AI Living Labs."
+  ],
+  [
+   9.37,
+   "Students, startups and researchers"
+  ],
+  [
+   10.96,
+   "in the state"
+  ],
+  [
+   11.81,
+   "can rent a"
+  ],
+  [
+   12.47,
+   "reserved Nvidia H100,"
+  ],
+  [
+   14.28,
+   "a chip built to"
+  ],
+  [
+   15.15,
+   "train big AI models."
+  ],
+  [
+   17.1,
+   "You sign up"
+  ],
+  [
+   17.62,
+   "online and build"
+  ],
+  [
+   18.38,
+   "in the cloud."
+  ],
+  [
+   19.81,
+   "You also get"
+  ],
+  [
+   20.53,
+   "hosted AI models,"
+  ],
+  [
+   21.81,
+   "including Telugu-first ones,"
+  ],
+  [
+   23.5,
+   "and 28"
+  ],
+  [
+   23.92,
+   "government data APIs."
+  ],
+  [
+   26.16,
+   "So your AI"
+  ],
+  [
+   26.72,
+   "idea no longer needs"
+  ],
+  [
+   27.83,
+   "hardware worth lakhs."
+  ],
+  [
+   29.76,
+   "Just an hourly bill."
+  ],
+  [
+   31.66,
+   "The catch?"
+  ],
+  [
+   32.95,
+   "It's only for people"
+  ],
+  [
+   33.91,
+   "in Andhra Pradesh."
+  ],
+  [
+   35.52,
+   "Storage, memory and"
+  ],
+  [
+   36.75,
+   "CPUs cost extra,"
+  ],
+  [
+   38.11,
+   "and the courses are"
+  ],
+  [
+   38.87,
+   "still coming soon."
+  ],
+  [
+   40.38,
+   "Two more"
+  ],
+  [
+   40.73,
+   "launches worth knowing."
+  ],
+  [
+   42.56,
+   "Google is reportedly testing"
+  ],
+  [
+   44.15,
+   "offline chat in Gemini,"
+  ],
+  [
+   45.86,
+   "with a 2.6"
+  ],
+  [
+   46.5,
+   "GB model that"
+  ],
+  [
+   47.33,
+   "works without internet."
+  ],
+  [
+   49.69,
+   "And on WhatsApp,"
+  ],
+  [
+   50.72,
+   "react with the"
+  ],
+  [
+   51.55,
+   "party popper emoji"
+  ],
+  [
+   52.61,
+   "to see a"
+  ],
+  [
+   53.08,
+   "2027 disco ball."
+  ],
+  [
+   54.87,
+   "It's rolling out now."
+  ],
+  [
+   56.57,
+   "Send this to"
+  ],
+  [
+   57.17,
+   "the friend who wants"
+  ],
+  [
+   58.16,
+   "to build AI."
+  ],
+  [
+   59.6,
+   "Follow Aaj Tech for"
+  ],
+  [
+   60.42,
+   "the tech that matters."
+  ]
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 6.42,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "CNBC-TV18, Business Today, India Today, AIM, Moneycontrol",
+   "type": "gpucard",
+   "opts": {
+    "front": [
+     "$40,000",
+     "to buy · up to"
+    ],
+    "back": [
+     "₹100 / hr",
+     "to rent"
+    ],
+    "flipAt": 3.2,
+    "camFrom": 28,
+    "camTo": -14
+   },
+   "chips": [
+    [
+     "Nvidia H100 · up to $40,000 to buy",
+     0.5
+    ],
+    [
+     "Now ₹100 an hour to rent",
+     3.6
+    ]
+   ]
+  },
+  {
+   "start": 6.42,
+   "end": 11.81,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "CNBC-TV18, Business Today, India Today, AIM, Moneycontrol",
+   "type": "globe",
+   "opts": {
+    "lit": [
+     [
+      16.5,
+      80.6,
+      "Andhra Pradesh",
+      0.42
+     ]
+    ],
+    "rotFrom": -200,
+    "rotTo": -168,
+    "camFrom": 11.0,
+    "camTo": 7.6
+   },
+   "chips": [
+    [
+     "AI Living Labs · launched 28 Dec",
+     0.4
+    ],
+    [
+     "Students · startups · researchers",
+     3.0
+    ]
+   ]
+  },
+  {
+   "start": 11.81,
+   "end": 17.1,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "CNBC-TV18, Business Today, India Today, AIM, Moneycontrol",
+   "type": "chip",
+   "opts": {
+    "dieText": "H100"
+   },
+   "chips": [
+    [
+     "A reserved H100, just for you",
+     0.3
+    ],
+    [
+     "Built to train and run big AI models",
+     2.6
+    ]
+   ]
+  },
+  {
+   "start": 17.1,
+   "end": 26.16,
+   "label": "02 · HOW IT WORKS",
+   "src": "CNBC-TV18, Business Today, India Today, AIM, Moneycontrol",
+   "type": "signal",
+   "opts": {
+    "srcShape": "orb",
+    "targets": [
+     {
+      "shape": "calendar",
+      "label": "Billed by the hour",
+      "at": 0.9
+     },
+     {
+      "shape": "mail",
+      "label": "28 govt data APIs",
+      "at": 6.5
+     },
+     {
+      "shape": "box",
+      "label": "Hosted AI models",
+      "at": 2.8
+     }
+    ],
+    "labelScale": 0.0029,
+    "stagger": 0.32
+   },
+   "chips": [
+    [
+     "Sign up · build in the cloud",
+     0.3
+    ],
+    [
+     "Gemma, Qwen, Sarvam · Telugu-first",
+     4.7
+    ]
+   ]
+  },
+  {
+   "start": 26.16,
+   "end": 31.66,
+   "label": "03 · WHY IT MATTERS",
+   "src": "CNBC-TV18, Business Today, India Today, AIM, Moneycontrol",
+   "type": "counter",
+   "opts": {
+    "from": 0,
+    "to": 100,
+    "countDur": 1.4,
+    "size": 0.95,
+    "sub": "rupees an hour"
+   },
+   "chips": [
+    [
+     "No hardware worth lakhs",
+     0.3
+    ],
+    [
+     "Just an hourly bill",
+     3.6
+    ]
+   ]
+  },
+  {
+   "start": 31.66,
+   "end": 40.38,
+   "label": "04 · THE CATCH",
+   "src": "CNBC-TV18, Business Today, India Today, AIM, Moneycontrol",
+   "type": "timeline",
+   "opts": {
+    "items": [
+     {
+      "top": "ONLY IN",
+      "emoji": "📍",
+      "lines": [
+       "Andhra",
+       "Pradesh"
+      ]
+     },
+     {
+      "top": "EXTRA COST",
+      "emoji": "💾",
+      "lines": [
+       "Storage,",
+       "memory, CPU"
+      ]
+     },
+     {
+      "top": "COURSES",
+      "emoji": "📚",
+      "lines": [
+       "Coming",
+       "soon"
+      ],
+      "hl": true
+     }
+    ]
+   },
+   "chips": [
+    [
+     "Only for people in Andhra Pradesh",
+     1.2
+    ],
+    [
+     "CPU ₹1,600/core · memory ₹720/GB a month",
+     4.2
+    ]
+   ]
+  },
+  {
+   "start": 40.38,
+   "end": 49.69,
+   "label": "05 · ALSO NEW",
+   "src": "Gadgets 360, via Android Authority",
+   "type": "chatorb",
+   "opts": {
+    "q": "No internet.\nCan you still help?",
+    "a": "Yes. I'm running\non your phone.",
+    "qAt": 2.0,
+    "aAt": 4.9,
+    "prop": "none",
+    "lookY": 2.1,
+    "bubbleW": 1.75
+   },
+   "chips": [
+    [
+     "Gemini · offline chat (reportedly testing)",
+     2.2
+    ],
+    [
+     "Gemma 4 model · ~2.6 GB download",
+     5.6
+    ],
+    [
+     "Not launched yet",
+     7.6
+    ]
+   ]
+  },
+  {
+   "start": 49.69,
+   "end": 56.57,
+   "label": "06 · ALSO NEW",
+   "src": "Economic Times",
+   "type": "discoball",
+   "opts": {
+    "year": "2027",
+    "popAt": 1.9,
+    "yearAt": 2.9
+   },
+   "chips": [
+    [
+     "WhatsApp: react 🎉 to any message",
+     1.0
+    ],
+    [
+     "Rolling out gradually · temporary",
+     5.2
+    ]
+   ]
+  },
+  {
+   "start": 56.57,
+   "end": 62.58,
+   "label": "07 · FOLLOW",
+   "src": "Aaj Tech",
+   "type": "outro",
+   "opts": {},
+   "chips": []
+  }
+ ]
+}
