@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-31",
+ "time": "14:30",
+ "slot": "1pm",
+ "type": "post",
+ "category": "Big Tech",
+ "emoji": "🎮",
+ "headline": "PlayStation can now *train AI* on your data, with *no clear opt-out*",
+ "sub": "The new privacy policy took effect in September. Players were only told around Christmas.",
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Sony has rolled out a new global privacy policy for PlayStation that lets it use players' personal information to develop and train \"artificial intelligence and machine learning models\", The Verge reports. The policy merges older region-specific versions into one global document.",
+    "The catch is the timing. The changes took effect on 29 September 2026, but Sony only emailed PlayStation users about them around Christmas, nearly three months later. Archived copies of the policy show the AI sections were quietly added in September, according to The Verge."
+   ]
+  },
+  {
+   "heading": "By the numbers",
+   "points": [
+    "*29 September 2026*: the date the new policy took effect",
+    "*~3 months*: the gap before players got the email",
+    "*125 million*: PlayStation's monthly active users this summer (TNW)"
+   ]
+  },
+  {
+   "heading": "Why it matters",
+   "paragraphs": [
+    "The personal information Sony collects can include names, email and physical addresses, date of birth and billing details, The Verge says, and PC Gamer notes the policy's definition also covers things like voice and text messages and gameplay recordings. The policy does not spell out which of this data could go into AI training, and Sony has not confirmed whether player data is already being used that way. Sony's email framed the update as making the policy \"more consistent and easier to understand\"."
+   ],
+   "quote": "No action is needed from you for these changes to take effect.",
+   "by": "Sony's email to PlayStation users (via The Verge)"
+  },
+  {
+   "heading": "The catch",
+   "paragraphs": [
+    "There is no clear opt-out. PlayStation's privacy settings let you limit personalised ads, data sharing and voice transcripts, but the policy does not say that keeps your data out of AI training (TNW). Players in the UK, EEA and Switzerland can object to some uses of their data through a form. The Verge and other outlets have asked Sony about an opt-out and had no answer at the time of writing."
+   ]
+  }
+ ],
+ "question": "Should apps need your *yes* before training AI on your data?",
+ "sources": [
+  {
+   "name": "The Verge — PlayStation has been training AI on your personal data for months (29 Dec 2026)",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+  },
+  {
+   "name": "The Next Web — PlayStation tells players months later that it can train AI on their data (29 Dec 2026)",
+   "url": "https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out"
+  },
+  {
+   "name": "PC Gamer — Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data (29 Dec 2026)",
+   "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/"
+  }
+ ],
+ "carousel": {
+  "category": "Big Tech",
+  "date": "31 Dec 2026",
+  "emoji": "🎮",
+  "headline": "PlayStation can now *train AI* on your data, with *no clear opt-out*",
+  "sub": "The policy changed in September. Players were told at Christmas.",
+  "source": "The Verge",
+  "sources": "The Verge, TNW, PC Gamer",
+  "slides": [
+   {
+    "type": "points",
+    "tag": "What happened",
+    "title": "The *quiet* update",
+    "points": [
+     "One new global PlayStation privacy policy",
+     "Lets Sony use personal data to train AI",
+     "Took effect on 29 September",
+     "Players only got the email at Christmas"
+    ]
+   },
+   {
+    "type": "stats",
+    "tag": "By the numbers",
+    "title": "Told *three months* late",
+    "stats": [
+     [
+      "29 Sept",
+      "the day the policy took effect"
+     ],
+     [
+      "~3 months",
+      "before players were emailed"
+     ],
+     [
+      "125M",
+      "monthly PlayStation users (TNW)"
+     ]
+    ]
+   },
+   {
+    "type": "quote",
+    "tag": "Sony's email",
+    "quote": "No action is needed from you for these changes to take effect.",
+    "by": "Sony, to PlayStation users (via The Verge)"
+   },
+   {
+    "type": "text",
+    "tag": "The catch",
+    "title": "Can you *say no*?",
+    "body": "There's no clear opt-out. Settings can limit ads and voice transcripts, but the policy doesn't say that keeps data out of AI. Sony hasn't said if player data is already used.",
+    "red": true
+   }
+  ],
+  "question": "Should apps need your *yes* before training AI on your data?"
+ },
+ "captions": {
+  "instagram": "Sony can now train AI on your PlayStation data, and there's no clear opt-out 🎮\n\nPlayStation's new global privacy policy lets Sony use players' personal information to develop and train \"artificial intelligence and machine learning models\". It took effect on 29 September 2026, but players only got the email around Christmas, nearly three months later.\n\nThe email says \"no action is needed\". Privacy settings can limit ads and voice transcripts, but the policy doesn't say that keeps your data out of AI training, and Sony hasn't confirmed whether player data is already being used.\n\nShould apps need your yes before training AI on your data? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: The Verge, TNW, PC Gamer\n\n#AajTech #PlayStation #Sony #PS5 #Gaming #AI #ArtificialIntelligence #Privacy #DataPrivacy #AITraining #TechNews #TechNewsIndia #AINews #GamersOfIndia",
+  "facebook": "Sony can now train AI on your PlayStation data, and there's no clear opt-out 🎮\n\nPlayStation's new global privacy policy lets Sony use players' personal information to develop and train \"artificial intelligence and machine learning models\". It took effect on 29 September 2026, but players only got the email around Christmas, nearly three months later.\n\nThe email says \"no action is needed\". Privacy settings can limit ads and voice transcripts, but the policy doesn't say that keeps your data out of AI training, and Sony hasn't confirmed whether player data is already being used.\n\nShould apps need your yes before training AI on your data?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-31-playstation-can-train-ai-on-your-data.html",
+  "threads": "Sony can now train AI on your PlayStation data, with no clear opt-out 🎮\n\nThe new privacy policy took effect on 29 Sept, but players were only emailed around Christmas. Sony hasn't said if player data is already being used.\n\nhttps://ashima1763.github.io/aajtech/articles/2026-12-31-playstation-can-train-ai-on-your-data.html\n\n#AI #PlayStation",
+  "linkedin": "Sony's new global PlayStation privacy policy lets it use personal information to develop and train AI and machine learning models. It took effect on 29 September 2026; users were emailed nearly three months later, with \"no action is needed\".\n\nThere is no clear opt-out, and the policy doesn't say which data could be used for training.\n\nFor product and data teams: quiet consent changes for AI training keep triggering backlash. Clear notice and a real opt-out are becoming the baseline users expect.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2026-12-31-playstation-can-train-ai-on-your-data.html\n\n#AI #DataPrivacy #Gaming"
+ }
+}
