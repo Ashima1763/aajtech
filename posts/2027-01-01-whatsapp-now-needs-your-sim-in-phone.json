@@ -1,0 +1,108 @@
+{
+ "date": "2027-01-01",
+ "time": "20:45",
+ "slot": "1pm",
+ "type": "post",
+ "category": "Apps",
+ "emoji": "📲",
+ "headline": "WhatsApp now needs your *SIM* inside your phone, starting *today*",
+ "sub": "India's SIM binding rule for messaging apps kicks in on 1 January 2027.",
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "From today, messaging apps like WhatsApp and Telegram can create new accounts in India only with SIM binding, under directions from the Department of Telecommunications (DoT). SIM binding means the app checks that the SIM card of your registered mobile number is actually inside the phone running the app.",
+    "Accounts that already existed on 31 December 2026 will be checked in a \"graded, automated manner\", DoT said in a statement reported by PTI. WhatsApp has already started notifying users to verify their SIM, Business Standard reports, citing Moneycontrol."
+   ]
+  },
+  {
+   "heading": "By the numbers",
+   "points": [
+    "*1 January 2027*: new accounts need SIM binding",
+    "*28 November 2025*: when DoT first issued the directions",
+    "*Zero*: SIMs needed in your laptop for WhatsApp Web"
+   ]
+  },
+  {
+   "heading": "Why it matters",
+   "paragraphs": [
+    "The government says the rule is meant to stop people from registering an account with a SIM and then using that number without the SIM to commit crimes. Business Standard's explainer links it to scams run over messaging apps, including investment, trading, lending and task-based frauds. Laptops and desktops keep working: the web version can still be used once it is linked to the phone that has the SIM."
+   ],
+   "quote": "Effective 1st January 2027, the app providers are required to create new user accounts only with SIM binding",
+   "by": "Department of Telecommunications (via PTI, Business Standard)"
+  },
+  {
+   "heading": "The catch",
+   "paragraphs": [
+    "People who have changed phones, swapped SIMs or use dual-SIM phones may be affected, Business Standard says. If the right SIM isn't in the phone, users will get in-app notifications. Apps may then restrict use in phases and finally log out an account that doesn't comply, after giving it \"adequate opportunity\", DoT said."
+   ]
+  }
+ ],
+ "question": "Will SIM binding actually *stop scams* on WhatsApp?",
+ "sources": [
+  {
+   "name": "Business Standard (PTI) — WhatsApp, Telegram to enforce SIM binding for new accounts from Jan 1: DoT (13 Dec 2026)",
+   "url": "https://www.business-standard.com/amp/india-news/whatsapp-telegram-to-enforce-sim-binding-for-new-accounts-from-jan-1-dot-126121200831_1.html"
+  },
+  {
+   "name": "Business Standard — WhatsApp begins SIM binding: What users need to know before January 1, 2027 (18 Dec 2026)",
+   "url": "https://www.business-standard.com/technology/tech-news/whatsapp-begins-sim-binding-what-users-need-to-know-before-january-1-2027-126121800318_1.html"
+  },
+  {
+   "name": "Business Standard — Explained: What is SIM binding and what does it mean for consumers? (11 Dec 2026)",
+   "url": "https://www.business-standard.com/technology/tech-news/explained-what-is-sim-binding-and-what-does-it-mean-for-consumers-126121100757_1.html"
+  }
+ ],
+ "carousel": {
+  "category": "Apps",
+  "date": "1 Jan 2027",
+  "emoji": "📲",
+  "headline": "WhatsApp now needs your *SIM* inside your phone, starting *today*",
+  "sub": "India's SIM binding rule for messaging apps starts on 1 January.",
+  "source": "Business Standard",
+  "sources": "Business Standard, PTI",
+  "slides": [
+   {
+    "type": "points",
+    "tag": "What happened",
+    "title": "The *new rule*",
+    "points": [
+     "New accounts need the SIM inside the phone",
+     "Covers WhatsApp, Telegram and other messaging apps",
+     "Existing accounts get checked in phases",
+     "Ordered by India's telecom department (DoT)"
+    ]
+   },
+   {
+    "type": "stats",
+    "tag": "By the numbers",
+    "title": "A rule *13 months* in the making",
+    "stats": [
+     ["1 Jan", "new accounts need SIM binding"],
+     ["28 Nov 2025", "when DoT first ordered it"],
+     ["0", "SIMs needed in your laptop"]
+    ]
+   },
+   {
+    "type": "quote",
+    "tag": "DoT says",
+    "quote": "Effective 1st January 2027, the app providers are required to create new user accounts only with SIM binding",
+    "by": "Department of Telecommunications (via PTI)"
+   },
+   {
+    "type": "text",
+    "tag": "The catch",
+    "title": "Switched *phones*?",
+    "body": "Changed phones, swapped SIMs or use dual-SIM? Keep your WhatsApp number's SIM in the phone. Apps will warn you in-app, may then limit features, and can finally log out accounts that don't comply.",
+    "red": true
+   }
+  ],
+  "question": "Will SIM binding actually *stop scams* on WhatsApp?"
+ },
+ "captions": {
+  "instagram": "WhatsApp now needs your SIM inside your phone, starting today 📲\n\nFrom 1 January 2027, messaging apps like WhatsApp and Telegram can create new accounts in India only with SIM binding: the app checks that your registered number's SIM is actually in the phone. It's a Department of Telecommunications (DoT) order aimed at scammers who use numbers without the SIM.\n\nOld accounts will be checked in phases. If the right SIM isn't in your phone (new phone, swapped or dual SIM), you'll get in-app alerts, and accounts that don't comply can finally be logged out. WhatsApp Web on your laptop keeps working, linked to your phone.\n\nWill SIM binding actually stop scams on WhatsApp? 👇\n\nFollow @aaj__tech for aaj ki tech news, every day ⚡\nFull story: link in bio 🔗\nSource: Business Standard, PTI\n\n#AajTech #WhatsApp #SIMBinding #Telegram #DoT #CyberFraud #ScamAlert #DigitalIndia #TechNews #TechNewsIndia #Apps #CyberSecurity #NewRules2027 #India",
+  "facebook": "WhatsApp now needs your SIM inside your phone, starting today 📲\n\nFrom 1 January 2027, messaging apps like WhatsApp and Telegram can create new accounts in India only with SIM binding: the app checks that your registered number's SIM is actually in the phone. It's a Department of Telecommunications (DoT) order aimed at scammers who use numbers without the SIM.\n\nOld accounts will be checked in phases. If the right SIM isn't in your phone (new phone, swapped or dual SIM), you'll get in-app alerts, and accounts that don't comply can finally be logged out. WhatsApp Web on your laptop keeps working, linked to your phone.\n\nWill SIM binding actually stop scams on WhatsApp?\n\nFull story: https://ashima1763.github.io/aajtech/articles/2027-01-01-whatsapp-now-needs-your-sim-in-phone.html",
+  "threads": "WhatsApp now needs your SIM inside your phone 📲\n\nFrom today, new WhatsApp and Telegram accounts in India need SIM binding (DoT order). Old accounts get checked in phases; WhatsApp Web keeps working.\n\nhttps://ashima1763.github.io/aajtech/articles/2027-01-01-whatsapp-now-needs-your-sim-in-phone.html\n\n#WhatsApp #SIMBinding",
+  "linkedin": "From 1 January 2027, messaging apps in India, including WhatsApp and Telegram, can create new accounts only with SIM binding: the app must check that the registered number's SIM is in the device.\n\nThe Department of Telecommunications says existing accounts will be checked in a graded, automated way, with phased restrictions and eventual logout for non-compliant accounts.\n\nFor product and trust-and-safety teams: identity is moving from a one-time OTP to a continuous device check. Expect more onboarding friction, and more support tickets from dual-SIM and phone-switching users.\n\nFull story: https://ashima1763.github.io/aajtech/articles/2027-01-01-whatsapp-now-needs-your-sim-in-phone.html\n\n#WhatsApp #CyberSecurity #DigitalIndia"
+ }
+}
