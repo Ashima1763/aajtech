@@ -1,0 +1,46 @@
+{
+ "voice_source": "vidIQ backup (voice Liam, TX3LPaxmHKxFdv7VOQHJ, 14 credits). Kokoro not used: Ashima's Mac was not reachable over the device bridge on repeated tries (06:00–06:20 UTC), so the script could not be dropped in kokoro-voice/inbox.",
+ "theme": "sunset",
+ "note": "Voice sped up 8% (atempo 1.08) in the cloud; timings from the vidIQ per-line starts divided by 1.08, cross-checked with silencedetect. Theme sunset (pick-theme's choice; never used before, not in the last 3 reels). New scene types: translator (a generic 8-inch offline translator on a kickstand, greeting bubbles in English, Tamil, Urdu, Nepali, Spanish and French pop out and orbit it) and offgrid (the translator under a glass dome with the AI orb; a Wi-Fi symbol, a SIM card and a Bluetooth rune fly in, hit the dome and get a red 'no' sign). Music at mix.py default 0.32. This 7 PM run fired late (scheduled 1 Jan 18:25 IST, ran 2 Jan ~11:30 IST) and is filed under 2 Jan.",
+ "shots": [
+  "Hook: a generic translator turns on its stand while greeting bubbles in six scripts pop out and orbit it",
+  "Launch: point-cloud Earth turns and zooms to a glowing 'CES · Las Vegas' marker",
+  "How it works: the translator under a glass dome with the AI orb inside; Wi-Fi, SIM and Bluetooth symbols fly in, bounce off the dome, and get red 'no' signs",
+  "Why it matters: camera flies past monoliths ON A FLIGHT / IN THE MOUNTAINS / ABROAD, NO DATA / PRIVATE, wiped after each session",
+  "Catch: a big 3D $899 counts up; chips: no subscription, ships July, accuracy tested only into Japanese",
+  "Grok 5: a glowing processor with '5' on the die, pulses racing along its traces",
+  "vivo T6 Lite: a glass battery fills as 6,500 mAh counts up",
+  "Outro: 3D aaj. logo"
+ ],
+ "lines": [
+  "This translator speaks thirty-four languages, and it never goes online.",
+  "It's the Pocketalk Z, from Japan's Pocketalk. It will be shown at CES in Las Vegas next week.",
+  "Speech recognition and translation both run inside the device. There's no Wi-Fi, no SIM and no Bluetooth.",
+  "So it works on a flight, in the mountains, or abroad with no data. Your conversation never goes to the cloud, and it's wiped after every session.",
+  "The catch? It costs eight hundred ninety-nine dollars, it only ships in July, and its accuracy tests so far only checked text translated into Japanese.",
+  "Two more launches worth knowing.",
+  "Grok five is out in beta. Ultra subscribers get it now, and anyone can apply to test it.",
+  "And the vivo T six Lite launches in India on January fifth, with a six thousand five hundred milliamp-hour battery.",
+  "Send this to the friend who travels with no data. Follow Aaj Tech for the tech that matters."
+ ],
+ "sources": [
+  "https://www.techrepublic.com/article/news-pocketalk-z-offline-ai-translation/",
+  "https://notebookcheck.net/New-AI-translator-promises-to-handle-34-languages-without-Wi-Fi-Bluetooth-or-cellular-connectivity.1492351.0.html",
+  "https://neowin.net/news/pocketalk-brings-translation-that-works-without-wi-fi-to-ces-2027",
+  "https://prnewswire.com/news-releases/pocketalk-returns-to-ces-with-three-new-translation-devices-302976158.html",
+  "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+  "https://gadgets.beebom.com/news/vivo-t6-lite-5g-launch-date-in-india-confirmed",
+  "https://www.gizmochina.com/2026/12/31/vivo-t6-lite-5g-january-5-launch-specifications/"
+ ],
+ "share_scores": {
+  "Pocketalk Z offline translator, 34 languages, no internet (wow 4, India 3, useful 3)": 10,
+  "Tesla Optimus Gen 3 football video (5+3+1; demo only, main article couldn't be read)": 9,
+  "Grok 5 beta (3+3+2; Ultra subscribers + apply)": 8,
+  "vivo T6 Lite 5G India 5 Jan (2+5+3; price not announced)": 10,
+  "Samsung AI companion reveal 4 Jan (3+3+1; product unknown)": 7,
+  "Gemini offline chat (skipped: quick launch 31 Dec)": 0,
+  "WhatsApp media hub test (skipped: quick launch 29 Dec)": 0,
+  "Pixel 11 price rise (not a launch)": 0
+ },
+ "covered_topics_checked": "Repo posts/ (all 74) and media/*/script.json (every kept launch reel's hero + quick launches); vidIQ social post list for Facebook Page + Threads, 25 Nov 2026 – 2 Jan 2027 (every post mirrored from Instagram, incl. 7:30 PM explainers); today's 1 PM slot not yet posted (1 Jan 1 PM = WhatsApp SIM binding). NOT run: Instagram grid in Chrome (Chrome extension not connected) and the kokoro-voice inbox/done scripts (Mac not reachable)."
+}

@@ -1,0 +1,84 @@
+{
+  "date": "2027-01-02",
+  "time": "12:30",
+  "slot": "7pm",
+  "type": "reel",
+  "format": "launch",
+  "embed_reel": true,
+  "category": "Gadgets",
+  "emoji": "🗣️",
+  "headline": "This translator speaks *34 languages*, and never goes *online*",
+  "sub": "Pocketalk's new Z runs its AI translator entirely on the device, with no Wi-Fi, SIM or Bluetooth. Plus: Grok 5 in beta, and the vivo T6 Lite's India date.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "paragraphs": [
+        "Japan's Pocketalk has announced the Pocketalk Z, an offline AI translator it will show at CES in Las Vegas (6–9 January). It claims two-way, real-time translation across 34 languages, including Tamil, Urdu, Nepali and Burmese, on an 8-inch screen, and it is planned to go on sale worldwide in July 2027 for $899, with no subscription, according to Pocketalk's announcement and reports by TechRepublic and Notebookcheck."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "points": [
+        "*Everything stays on the device*: speech recognition and translation run locally, so there is no Wi-Fi, cellular or Bluetooth connection, and no camera",
+        "*Nothing sent to the cloud*: Neowin notes conversations are not sent to the cloud, and TechRepublic says histories are deleted after each session",
+        "*Two microphone modes*: 360-degree pickup for a group, or directional for one speaker"
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Most translation apps need a data connection. A device that never goes online can keep working on a flight, in the mountains or abroad without a local SIM, and it suits places where conversations are confidential; Neowin says it is aimed at settings such as government agencies and medical institutions."
+      ]
+    },
+    {
+      "heading": "The catch",
+      "paragraphs": [
+        "At $899 it costs far more than a translation app, and it only ships in July. Notebookcheck points out that Pocketalk's accuracy tests covered just 30 text sentences per direction, translated into Japanese, which says nothing about accents, noise or people talking over each other. Specs may still change before release."
+      ]
+    },
+    {
+      "heading": "Also new",
+      "points": [
+        "*Grok 5 beta*: SpaceX has launched the Grok 5 beta. Ultra subscribers ($200 a month on grok.com) already have it, and others can apply at grok.com/grok-5-beta (9to5Mac)",
+        "*vivo T6 Lite 5G*: launches in India on 5 January at 12 PM via Flipkart, with a 6,500 mAh battery, 44W charging, a 120Hz display and IP65. vivo hasn't announced the price or chip yet (Beebom, Gizmochina)"
+      ]
+    }
+  ],
+  "question": "Would you pay *$899* for a translator that never goes online?",
+  "sources": [
+    {
+      "name": "TechRepublic — Pocketalk Z promises offline AI translation in 34 languages (28 Dec 2026)",
+      "url": "https://www.techrepublic.com/article/news-pocketalk-z-offline-ai-translation/"
+    },
+    {
+      "name": "Notebookcheck — New AI translator promises to handle 34 languages without Wi-Fi, Bluetooth or cellular connectivity (30 Dec 2026)",
+      "url": "https://notebookcheck.net/New-AI-translator-promises-to-handle-34-languages-without-Wi-Fi-Bluetooth-or-cellular-connectivity.1492351.0.html"
+    },
+    {
+      "name": "Neowin — Pocketalk brings translation that works without Wi-Fi to CES 2027 (23 Dec 2026)",
+      "url": "https://neowin.net/news/pocketalk-brings-translation-that-works-without-wi-fi-to-ces-2027"
+    },
+    {
+      "name": "Pocketalk via PR Newswire — Pocketalk returns to CES with three new translation devices (30 Dec 2026)",
+      "url": "https://prnewswire.com/news-releases/pocketalk-returns-to-ces-with-three-new-translation-devices-302976158.html"
+    },
+    {
+      "name": "9to5Mac — SpaceX launches Grok 5 beta, here's who can try it now (31 Dec 2026)",
+      "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+    },
+    {
+      "name": "Beebom — Vivo T6 Lite 5G launch date in India is confirmed for January 5 (31 Dec 2026)",
+      "url": "https://gadgets.beebom.com/news/vivo-t6-lite-5g-launch-date-in-india-confirmed"
+    },
+    {
+      "name": "Gizmochina — Vivo T6 Lite 5G is launching next week and here are its first details (31 Dec 2026)",
+      "url": "https://www.gizmochina.com/2026/12/31/vivo-t6-lite-5g-january-5-launch-specifications/"
+    }
+  ],
+  "captions": {
+    "instagram": "This translator speaks 34 languages, and it never goes online 🗣️📴\n\nIt's the Pocketalk Z, from Japan's Pocketalk, and it will be shown at CES in Las Vegas next week.\n\nHow it works: speech recognition and translation both run inside the device. No Wi-Fi, no SIM, no Bluetooth. Its languages include Tamil, Urdu and Nepali.\n\nWhy it matters to you: it works on a flight, in the mountains or abroad with no data, and your conversation never goes to the cloud. Histories are wiped after every session.\n\nThe catch: it costs $899, it only ships worldwide in July, and Pocketalk's own accuracy tests so far only checked text translated into Japanese.\n\nAlso new:\n🤖 Grok 5 is out in beta: Ultra subscribers get it now, and anyone can apply to test it.\n🔋 The vivo T6 Lite 5G launches in India on 5 January, with a 6,500 mAh battery and 44W charging.\n\nWould you pay $899 for a translator that never goes online? 👇\n\nSources: TechRepublic, Notebookcheck, Neowin, Pocketalk (PR Newswire), 9to5Mac, Beebom, Gizmochina.\nVoiceover is AI-generated.\nFollow @aaj__tech for the tech that matters\n\n#tech #ai #technews #aajtech #translator #ces2027 #gadgets #travel",
+    "facebook": "This translator speaks 34 languages, and it never goes online 🗣️📴\n\nIt's the Pocketalk Z, from Japan's Pocketalk, and it will be shown at CES in Las Vegas next week.\n\nHow it works: speech recognition and translation both run inside the device. No Wi-Fi, no SIM, no Bluetooth. Its languages include Tamil, Urdu and Nepali.\n\nWhy it matters to you: it works on a flight, in the mountains or abroad with no data, and your conversation never goes to the cloud. Histories are wiped after every session.\n\nThe catch: it costs $899, it only ships worldwide in July, and Pocketalk's own accuracy tests so far only checked text translated into Japanese.\n\nAlso new:\n🤖 Grok 5 is out in beta: Ultra subscribers get it now, and anyone can apply to test it.\n🔋 The vivo T6 Lite 5G launches in India on 5 January, with a 6,500 mAh battery and 44W charging.\n\nWould you pay $899 for a translator that never goes online? 👇\n\nSources: TechRepublic, Notebookcheck, Neowin, Pocketalk (PR Newswire), 9to5Mac, Beebom, Gizmochina.\nVoiceover is AI-generated.\nFollow @aaj__tech for the tech that matters\n\nFull story: https://ashima1763.github.io/aajtech/articles/2027-01-02-launch-pocketalk-z-offline-translator.html\n\n#tech #ai #technews #aajtech",
+    "threads": "This translator speaks 34 languages, and never goes online 🗣️📴 Pocketalk's new Z runs its AI entirely on the device: no Wi-Fi, no SIM, no Bluetooth. Plus: Grok 5 in beta, and the vivo T6 Lite's India date.\nhttps://ashima1763.github.io/aajtech/articles/2027-01-02-launch-pocketalk-z-offline-translator.html",
+    "linkedin": "This translator speaks 34 languages, and never goes online.\n\nPocketalk's new Z, shown at CES next week, runs speech recognition and translation entirely on the device, with no Wi-Fi, cellular or Bluetooth, and wipes histories after each session. $899, shipping from July 2027. Also: Grok 5 is in beta, and the vivo T6 Lite 5G launches in India on 5 January.\n\nhttps://ashima1763.github.io/aajtech/articles/2027-01-02-launch-pocketalk-z-offline-translator.html\n\n#AI #Gadgets #Privacy"
+  }
+}

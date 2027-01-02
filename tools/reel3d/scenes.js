@@ -569,6 +569,46 @@ function dissolver(obj, color, n = 500, seed = 3) {
 }
 
 // ---------- scene types ----------
+// ---------- offline translator props (2 Jan 2027). Generic, no logos. ----------
+// landscape 8-inch-style slab on a kickstand; the screen shows two waveforms and a swap arrow (no text). userData.tick(t)
+function makeTranslator() {
+  const g = new THREE.Group();
+  const body = new THREE.Mesh(new RoundedBoxGeometry(1.9, 1.3, 0.12, 6, 0.1), glossy(0xe9e6ef, { metal: 0.3, rough: 0.3 })); g.add(body);
+  const tex = canvasTex(760, 500, () => {}); const scr = new THREE.Mesh(new THREE.PlaneGeometry(1.72, 1.13), new THREE.MeshBasicMaterial({ map: tex, toneMapped: false })); scr.position.z = 0.062; g.add(scr);
+  const stand = new THREE.Mesh(new RoundedBoxGeometry(1.1, 0.9, 0.05, 3, 0.03), glossy(0xbcb8c6, { metal: 0.6 })); stand.position.set(0, -0.35, -0.3); stand.rotation.x = -0.55; g.add(stand);
+  const mic = new THREE.Mesh(new THREE.SphereGeometry(0.03, 12, 8), glow(SAF, 1.5)); mic.position.set(0, 0.6, 0.065); g.add(mic);
+  g.rotation.x = -0.12;
+  const draw = (t) => { const { x, c } = tex.userData, w = c.width, h = c.height;
+    x.fillStyle = '#0c0a14'; x.fillRect(0, 0, w, h);
+    [[h * 0.3, TH.a1, 0], [h * 0.72, TH.a2, 2]].forEach(([cy, col, ph]) => { x.strokeStyle = col; x.lineWidth = 7; x.lineCap = 'round'; x.beginPath();
+      for (let k = 0; k < 34; k++) { const xx = 70 + k * 18.5, amp = (0.25 + 0.75 * Math.abs(Math.sin(k * 0.7 + t * 5 + ph))) * 70 * (0.6 + 0.4 * Math.sin(t * 2 + k)); x.moveTo(xx, cy - amp / 2); x.lineTo(xx, cy + amp / 2); } x.stroke(); });
+    x.fillStyle = '#ffffff'; x.font = FONT(900, 70); x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('⇅', w - 60, h / 2); tex.needsUpdate = true; };
+  g.userData.tick = (t) => draw(t); draw(0);
+  return g;
+}
+// speech bubble sprite with a tail; base scale in userData.baseScale
+function speechBubble(text, col) {
+  const meas = document.createElement('canvas').getContext('2d'); meas.font = FONT(800, 70);
+  const w = Math.ceil(meas.measureText(text).width + 90), h = 170;
+  const tex = canvasTex(w, h, (x) => { x.fillStyle = 'rgba(250,248,252,0.96)'; rr(x, 4, 4, w - 8, h - 50, 40); x.fill(); x.beginPath(); x.moveTo(50, h - 50); x.lineTo(40, h - 6); x.lineTo(95, h - 50); x.fill();
+    x.lineWidth = 6; x.strokeStyle = col; rr(x, 4, 4, w - 8, h - 50, 40); x.stroke(); x.fillStyle = '#1a0f16'; x.font = FONT(800, 70); x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(text, w / 2, (h - 50) / 2 + 4); });
+  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthWrite: false, toneMapped: false, color: new THREE.Color(0.9, 0.9, 0.9) }));
+  s.scale.set(w * 0.0022, h * 0.0022, 1); s.userData.baseScale = s.scale.clone(); s.renderOrder = 10; return s;
+}
+function makeWifi() { const g = new THREE.Group(), m = glossy(0xf2f0f6, { metal: 0.2, rough: 0.3 });
+  [0.18, 0.34, 0.5].forEach((r) => { const a = new THREE.Mesh(new THREE.TorusGeometry(r, 0.045, 10, 40, Math.PI / 2), m); a.rotation.z = Math.PI / 4; a.position.y = -0.25; g.add(a); });
+  const d = new THREE.Mesh(new THREE.SphereGeometry(0.06, 16, 12), m); d.position.y = -0.25; g.add(d); return g; }
+function makeSim() { const g = new THREE.Group();
+  const s = new THREE.Shape(); s.moveTo(-0.28, -0.38); s.lineTo(0.28, -0.38); s.lineTo(0.28, 0.24); s.lineTo(0.14, 0.38); s.lineTo(-0.28, 0.38); s.lineTo(-0.28, -0.38);
+  const card = new THREE.Mesh(new THREE.ExtrudeGeometry(s, { depth: 0.04, bevelEnabled: true, bevelThickness: 0.01, bevelSize: 0.01, bevelSegments: 2 }), glossy(0xf2f0f6, { metal: 0.2, rough: 0.35 })); g.add(card);
+  const chip = new THREE.Mesh(new RoundedBoxGeometry(0.3, 0.24, 0.03, 2, 0.03), glossy(0xd4a648, { metal: 1, rough: 0.2 })); chip.position.set(0, -0.05, 0.05); g.add(chip); return g; }
+function makeBluetooth() { const g = new THREE.Group(), m = glossy(0xf2f0f6, { metal: 0.2, rough: 0.3 });
+  const P = [[-0.2, 0.2], [0.2, -0.18], [0, -0.38], [0, 0.38], [0.2, 0.18], [-0.2, -0.2]].map(([x, y]) => new THREE.Vector3(x, y, 0));
+  for (let i = 0; i < P.length - 1; i++) { const a = P[i], b = P[i + 1], len = a.distanceTo(b); const c = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, len, 12), m); c.position.copy(a).add(b).multiplyScalar(0.5); c.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.clone().sub(a).normalize()); g.add(c);
+    const j = new THREE.Mesh(new THREE.SphereGeometry(0.045, 12, 8), m); j.position.copy(b); g.add(j); } return g; }
+function makeCloud() { const g = new THREE.Group(), m = glossy(0xf2f0f6, { metal: 0.1, rough: 0.5 });
+  [[-0.22, 0, 0.2], [0.02, 0.1, 0.26], [0.25, -0.01, 0.19], [0, -0.08, 0.2]].forEach(([x, y, r]) => { const s = new THREE.Mesh(new THREE.SphereGeometry(r, 24, 16), m); s.position.set(x, y, 0); s.scale.z = 0.6; g.add(s); }); return g; }
+
 const BUILDERS = {
   // product: phone turntable with dolly-in
   phone(o, kit) {
@@ -2031,6 +2071,69 @@ const BUILDERS = {
         const ya = easeOut((lt - yearAt) / 0.8); year.visible = ya > 0; year.position.set(0.25, lerp(0.6, 1.3, ya), 0.25); year.scale.setScalar(Math.max(0.001, ya)); year.rotation.y = Math.sin(lt * 0.9) * 0.3;
         const a = lerp(0.35, -0.25, p), R = lerp(6.2, 5.3, p);
         camera.position.set(Math.sin(a) * R, lerp(1.0, 1.9, p), Math.cos(a) * R); camera.lookAt(0.1, lerp(1.55, 1.7, p), 0);
+      },
+    };
+  },
+
+  // ---------- offline translator (2 Jan 2027, Pocketalk Z reel). Generic device, no logos. ----------
+  // translator: a generic 8-inch offline translator on a kickstand turns slowly; greeting bubbles in different scripts pop out of it
+  // one by one and orbit it. opts {words:[...], at, gap, camFrom, camTo}
+  translator(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const dev = makeTranslator(); dev.position.y = 1.0; scene.add(dev);
+    const words = o.words || ['Hello', 'வணக்கம்', 'سلام', 'नमस्ते', 'Hola', 'Bonjour'];
+    const bubbles = words.map((w, i) => { const b = speechBubble(w, i % 2 ? TH.a2 : TH.a1); b.scale.multiplyScalar(0.9); scene.add(b); return b; });
+    const at = o.at ?? 0.6, gap = o.gap ?? 0.45;
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt); const p = ease(lt / dur); dev.userData.tick(lt);
+        dev.rotation.y = lerp(-0.5, 0.35, p) + Math.sin(lt * 0.7) * 0.05; dev.position.y = 1.0 + Math.sin(lt * 1.2) * 0.04;
+        bubbles.forEach((b, i) => { const a = easeOut((lt - at - i * gap) / 0.55), ang = i / bubbles.length * Math.PI * 2 + lt * 0.45;
+          const r = lerp(0.1, o.radius ?? 1.25, a), y = 1.45 + Math.sin(ang * 1.7 + i) * 0.5 + (i % 2 ? 0.45 : -0.1);
+          b.visible = a > 0; b.position.set(Math.cos(ang) * r, lerp(1.3, y, a), Math.sin(ang) * r * 0.75);
+          b.scale.copy(b.userData.baseScale).multiplyScalar(Math.max(0.001, a * (1 + Math.sin(a * Math.PI) * 0.15))); b.material.opacity = a; });
+        const a = lerp((o.camFrom ?? 30) * Math.PI / 180, (o.camTo ?? -12) * Math.PI / 180, p), R = lerp(8.4, 7.2, p);
+        camera.position.set(Math.sin(a) * R, lerp(2.4, 1.9, p), Math.cos(a) * R); camera.lookAt(0, 1.35, 0);
+      },
+    };
+  },
+
+  // offgrid: the translator sits under a glass dome with the AI orb glowing above it; a Wi-Fi symbol, a SIM card and a cloud fly in,
+  // hit the dome, get a red "no" sign and fall away. opts {hitAt:[t,t,t], names:[...]}
+  offgrid(o, kit) {
+    const scene = new THREE.Scene(), env = environment(scene, kit, o.env), camera = cam(40);
+    const dev = makeTranslator(); dev.scale.setScalar(0.72); dev.position.y = 0.55; scene.add(dev);
+    const orb = makeOrb(0.17); orb.position.set(0, 1.45, 0); scene.add(orb);
+    const domeM = new THREE.MeshPhysicalMaterial({ color: 0xffffff, transparent: true, opacity: 0.14, roughness: 0.04, metalness: 0, clearcoat: 1, side: THREE.DoubleSide, depthWrite: false });
+    const dome = new THREE.Mesh(new THREE.SphereGeometry(1.35, 64, 32, 0, Math.PI * 2, 0, Math.PI / 2), domeM); scene.add(dome);
+    const rim = new THREE.Mesh(new THREE.TorusGeometry(1.35, 0.025, 8, 120), glow(SAF, 1.8)); rim.rotation.x = Math.PI / 2; rim.position.y = 0.01; scene.add(rim);
+    const shock = new THREE.Mesh(new THREE.SphereGeometry(1.37, 48, 24, 0, Math.PI * 2, 0, Math.PI / 2), new THREE.MeshBasicMaterial({ color: new THREE.Color(YEL), transparent: true, opacity: 0, wireframe: true, toneMapped: false, depthWrite: false })); scene.add(shock);
+    const props = [makeWifi(), makeSim(), makeBluetooth()];
+    const names = o.names || ['No Wi-Fi', 'No SIM', 'No Bluetooth'];
+    const from = [new THREE.Vector3(-3.2, 2.6, 0.6), new THREE.Vector3(3.2, 2.2, 0.8), new THREE.Vector3(0.2, 4.2, 0.4)];
+    const hitP = [new THREE.Vector3(-0.9, 1.15, 0.5), new THREE.Vector3(0.9, 1.0, 0.55), new THREE.Vector3(0.05, 1.6, 0.55)];
+    const hitAt = o.hitAt || [0.9, 2.1, 3.3];
+    const items = props.map((pr, i) => { scene.add(pr);
+      const no = new THREE.Group(); const red = glow(0xff3b3b, 1.6); no.add(new THREE.Mesh(new THREE.TorusGeometry(0.36, 0.04, 12, 64), red)); const bar = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.07, 0.05), red); bar.rotation.z = -Math.PI / 4; no.add(bar); pr.add(no); no.position.z = 0.15;
+      const lb = label(names[i], { size: 44, dot: '#ff3b3b', scale: 0.0026 }); scene.add(lb);
+      return { pr, no, lb }; });
+    return {
+      scene, camera, illustration: true,
+      update(lt, dur) {
+        env.tick(lt); orb.userData.tick(lt); dev.userData.tick(lt); const p = ease(lt / dur);
+        dev.rotation.y = Math.sin(lt * 0.5) * 0.3;
+        let flash = 0;
+        items.forEach((it, i) => { const h = hitAt[i], fly = easeOut((lt - h + 0.9) / 0.9), after = Math.max(0, lt - h);
+          const pos = from[i].clone().lerp(hitP[i], fly);
+          if (after > 0) { const out = hitP[i].clone().sub(new THREE.Vector3(0, 0.8, 0)).normalize(); pos.add(out.multiplyScalar(Math.min(after, 0.5) * 1.1)); pos.y -= after * after * 0.35; }
+          it.pr.visible = lt > h - 0.9 && lt < h + 3.0; it.pr.position.copy(pos); it.pr.rotation.y = lt * 0.8 + i; it.pr.quaternion.slerp(camera.quaternion, 0.6);
+          const nb = easeOut(after / 0.25); it.no.scale.setScalar(Math.max(0.001, nb * (1 + 0.3 * Math.exp(-after * 8)))); it.no.visible = after > 0;
+          it.lb.visible = after > 0.1 && after < 3.0; it.lb.position.set(pos.x * 0.55, pos.y + 0.62, pos.z); it.lb.material.opacity = clamp((after - 0.1) / 0.3) * (1 - clamp((after - 2.5) / 0.5));
+          if (after > 0) flash = Math.max(flash, Math.exp(-after * 5)); });
+        shock.material.opacity = 0.35 * flash; domeM.opacity = 0.14 + 0.18 * flash; rim.material.color.set(flash > 0.2 ? YEL : SAF).multiplyScalar(1.6 + flash * 2);
+        const a = lerp(0.45, -0.3, p), R = lerp(8.0, 6.9, p);
+        camera.position.set(Math.sin(a) * R, lerp(2.9, 2.3, p), Math.cos(a) * R); camera.lookAt(0, 1.25, 0);
       },
     };
   },

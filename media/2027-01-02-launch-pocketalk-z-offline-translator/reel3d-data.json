@@ -1,0 +1,408 @@
+{
+ "date": "2 Jan 2027",
+ "theme": "sunset",
+ "end": 54.25,
+ "fps": 30,
+ "renderScale": 0.6667,
+ "headline": "This translator speaks *34 languages*, and never goes *online*",
+ "captions": [
+  [
+   0.12,
+   "This translator speaks"
+  ],
+  [
+   1.41,
+   "34 languages,"
+  ],
+  [
+   2.29,
+   "and it never"
+  ],
+  [
+   3.12,
+   "goes online."
+  ],
+  [
+   4.38,
+   "It's the Pocketalk Z,"
+  ],
+  [
+   5.63,
+   "from Japan's Pocketalk."
+  ],
+  [
+   6.98,
+   "It will be shown"
+  ],
+  [
+   8.0,
+   "at CES in Las Vegas"
+  ],
+  [
+   9.16,
+   "next week."
+  ],
+  [
+   10.33,
+   "Speech recognition and translation"
+  ],
+  [
+   12.26,
+   "both run inside"
+  ],
+  [
+   13.27,
+   "the device."
+  ],
+  [
+   14.1,
+   "There's no Wi-Fi,"
+  ],
+  [
+   15.21,
+   "no SIM"
+  ],
+  [
+   15.79,
+   "and no Bluetooth."
+  ],
+  [
+   17.32,
+   "So it works"
+  ],
+  [
+   18.01,
+   "on a flight,"
+  ],
+  [
+   18.75,
+   "in the mountains,"
+  ],
+  [
+   19.69,
+   "or abroad with no data."
+  ],
+  [
+   20.88,
+   "Your conversation never"
+  ],
+  [
+   22.06,
+   "goes to the cloud,"
+  ],
+  [
+   23.05,
+   "and it's wiped"
+  ],
+  [
+   23.86,
+   "after every session."
+  ],
+  [
+   25.35,
+   "The catch?"
+  ],
+  [
+   26.23,
+   "It costs $899,"
+  ],
+  [
+   27.34,
+   "it only ships"
+  ],
+  [
+   28.39,
+   "in July,"
+  ],
+  [
+   29.16,
+   "and its accuracy tests"
+  ],
+  [
+   30.71,
+   "so far only checked"
+  ],
+  [
+   32.09,
+   "text translated"
+  ],
+  [
+   33.25,
+   "into Japanese."
+  ],
+  [
+   34.78,
+   "Two more launches"
+  ],
+  [
+   35.49,
+   "worth knowing."
+  ],
+  [
+   36.52,
+   "Grok 5"
+  ],
+  [
+   37.03,
+   "is out in beta."
+  ],
+  [
+   37.91,
+   "Ultra subscribers"
+  ],
+  [
+   38.88,
+   "get it now,"
+  ],
+  [
+   39.59,
+   "and anyone can"
+  ],
+  [
+   40.43,
+   "apply to test it."
+  ],
+  [
+   41.82,
+   "And the vivo T6 Lite"
+  ],
+  [
+   43.35,
+   "launches in India"
+  ],
+  [
+   44.71,
+   "on 5 January,"
+  ],
+  [
+   45.83,
+   "with a 6,500 mAh"
+  ],
+  [
+   47.13,
+   "battery."
+  ],
+  [
+   48.37,
+   "Send this to the friend"
+  ],
+  [
+   49.62,
+   "who travels with no data."
+  ],
+  [
+   50.96,
+   "Follow Aaj Tech"
+  ],
+  [
+   51.87,
+   "for the tech that matters."
+  ]
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 4.26,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "TechRepublic, Notebookcheck, Neowin, Pocketalk",
+   "type": "translator",
+   "opts": {
+    "at": 0.4, "radius": 1.05,
+    "gap": 0.38
+   },
+   "chips": [
+    [
+     "34 languages",
+     0.9
+    ],
+    [
+     "No internet, at all",
+     2.6
+    ]
+   ]
+  },
+  {
+   "start": 4.26,
+   "end": 10.21,
+   "label": "01 / 07 · THE LAUNCH",
+   "src": "TechRepublic, Notebookcheck, Neowin, Pocketalk",
+   "type": "globe",
+   "opts": {
+    "lit": [
+     [
+      36.17,
+      -115.14,
+      "CES · Las Vegas",
+      0.42
+     ]
+    ],
+    "rotFrom": 0,
+    "rotTo": 26,
+    "camFrom": 11.0,
+    "camTo": 7.8
+   },
+   "chips": [
+    [
+     "Pocketalk Z · offline AI translator",
+     0.4
+    ],
+    [
+     "Shown at CES · 6–9 Jan",
+     3.2
+    ]
+   ]
+  },
+  {
+   "start": 10.21,
+   "end": 17.2,
+   "label": "02 · HOW IT WORKS",
+   "src": "TechRepublic, Notebookcheck, Neowin, Pocketalk",
+   "type": "offgrid",
+   "opts": {
+    "hitAt": [
+     4.1,
+     4.9,
+     5.7
+    ]
+   },
+   "chips": [
+    [
+     "Speech + translation run on the device",
+     0.3
+    ]
+   ]
+  },
+  {
+   "start": 17.2,
+   "end": 25.23,
+   "label": "03 · WHY IT MATTERS",
+   "src": "TechRepublic, Notebookcheck, Neowin, Pocketalk",
+   "type": "timeline",
+   "opts": {
+    "items": [
+     {
+      "top": "ON A",
+      "emoji": "✈️",
+      "lines": [
+       "Flight"
+      ]
+     },
+     {
+      "top": "IN THE",
+      "emoji": "🏔️",
+      "lines": [
+       "Mountains"
+      ]
+     },
+     {
+      "top": "ABROAD",
+      "emoji": "🌍",
+      "lines": [
+       "No data"
+      ]
+     },
+     {
+      "top": "PRIVATE",
+      "emoji": "🔒",
+      "lines": [
+       "Wiped after",
+       "each session"
+      ],
+      "hl": true
+     }
+    ]
+   },
+   "chips": [
+    [
+     "Tamil · Urdu · Nepali and more",
+     0.6
+    ],
+    [
+     "Nothing sent to the cloud",
+     4.6
+    ]
+   ]
+  },
+  {
+   "start": 25.23,
+   "end": 34.66,
+   "label": "04 · THE CATCH",
+   "src": "TechRepublic, Notebookcheck, Neowin, Pocketalk",
+   "type": "counter",
+   "opts": {
+    "from": 0,
+    "to": 899,
+    "prefix": "$",
+    "countDur": 1.4,
+    "size": 0.72
+   },
+   "chips": [
+    [
+     "$899 · no subscription",
+     1.0
+    ],
+    [
+     "Ships worldwide from July",
+     3.6
+    ],
+    [
+     "Accuracy tested only on text into Japanese",
+     6.0
+    ]
+   ]
+  },
+  {
+   "start": 34.66,
+   "end": 41.7,
+   "label": "05 · ALSO NEW",
+   "src": "9to5Mac",
+   "type": "chip",
+   "opts": {
+    "dieText": "5"
+   },
+   "chips": [
+    [
+     "Grok 5 · beta",
+     2.0
+    ],
+    [
+     "Ultra subscribers now · others can apply",
+     4.0
+    ]
+   ]
+  },
+  {
+   "start": 41.7,
+   "end": 48.25,
+   "label": "06 · ALSO NEW",
+   "src": "Beebom, Gizmochina",
+   "type": "battery",
+   "opts": {
+    "from": 0,
+    "to": 6500,
+    "suffix": " mAh",
+    "countDur": 2.2,
+    "size": 0.3
+   },
+   "chips": [
+    [
+     "vivo T6 Lite 5G · India launch 5 Jan",
+     0.4
+    ],
+    [
+     "6,500 mAh · 44W charging",
+     3.2
+    ]
+   ]
+  },
+  {
+   "start": 48.25,
+   "end": 54.25,
+   "label": "07 · FOLLOW",
+   "src": "Aaj Tech",
+   "type": "outro",
+   "opts": {},
+   "chips": []
+  }
+ ]
+}
